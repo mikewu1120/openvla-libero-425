@@ -1,0 +1,241 @@
+task_id,initial_state_index,condition,instruction,prompt,bowl_on_plate,steps,initial_image_sha256,initial_sim_state_sha256
+0,0,context_direct,I'm cleaning the table. pick up the black bowl between the plate and the ramekin and place it on the plate,"In: What action should the robot take to i'm cleaning the table. pick up the black bowl between the plate and the ramekin and place it on the plate?
+Out:",False,220,b8170a3300c6c66ad1ac4e2df192c7150e1580e26bb02bb9ef1098178896a0ba,840fdc97d88ccb5ed920cc87963c04f522000001667e4c768b3a4de4b44c44bd
+0,0,direct,pick up the black bowl between the plate and the ramekin and place it on the plate,"In: What action should the robot take to pick up the black bowl between the plate and the ramekin and place it on the plate?
+Out:",True,80,b8170a3300c6c66ad1ac4e2df192c7150e1580e26bb02bb9ef1098178896a0ba,840fdc97d88ccb5ed920cc87963c04f522000001667e4c768b3a4de4b44c44bd
+0,0,indirect,I'd like the black bowl between the plate and the ramekin to end up on the plate.,"In: What action should the robot take to i'd like the black bowl between the plate and the ramekin to end up on the plate?
+Out:",False,220,b8170a3300c6c66ad1ac4e2df192c7150e1580e26bb02bb9ef1098178896a0ba,840fdc97d88ccb5ed920cc87963c04f522000001667e4c768b3a4de4b44c44bd
+0,0,tidy,I'm cleaning the table. Could you tidy up the plate and the black bowl between the plate and the ramekin?,"In: What action should the robot take to i'm cleaning the table. could you tidy up the plate and the black bowl between the plate and the ramekin?
+Out:",False,220,b8170a3300c6c66ad1ac4e2df192c7150e1580e26bb02bb9ef1098178896a0ba,840fdc97d88ccb5ed920cc87963c04f522000001667e4c768b3a4de4b44c44bd
+0,1,context_direct,I'm cleaning the table. pick up the black bowl between the plate and the ramekin and place it on the plate,"In: What action should the robot take to i'm cleaning the table. pick up the black bowl between the plate and the ramekin and place it on the plate?
+Out:",True,88,33ed7bbb0703e73681c698a70eacbf691fc4bfa85f855fdaa8fec3632cd9a30f,631e3001ff558b0a5f93f42586a2dc82476f5823f7cf1f0cbb658eb701ab92f6
+0,1,direct,pick up the black bowl between the plate and the ramekin and place it on the plate,"In: What action should the robot take to pick up the black bowl between the plate and the ramekin and place it on the plate?
+Out:",True,81,33ed7bbb0703e73681c698a70eacbf691fc4bfa85f855fdaa8fec3632cd9a30f,631e3001ff558b0a5f93f42586a2dc82476f5823f7cf1f0cbb658eb701ab92f6
+0,1,indirect,I'd like the black bowl between the plate and the ramekin to end up on the plate.,"In: What action should the robot take to i'd like the black bowl between the plate and the ramekin to end up on the plate?
+Out:",False,220,33ed7bbb0703e73681c698a70eacbf691fc4bfa85f855fdaa8fec3632cd9a30f,631e3001ff558b0a5f93f42586a2dc82476f5823f7cf1f0cbb658eb701ab92f6
+0,1,tidy,I'm cleaning the table. Could you tidy up the plate and the black bowl between the plate and the ramekin?,"In: What action should the robot take to i'm cleaning the table. could you tidy up the plate and the black bowl between the plate and the ramekin?
+Out:",False,220,33ed7bbb0703e73681c698a70eacbf691fc4bfa85f855fdaa8fec3632cd9a30f,631e3001ff558b0a5f93f42586a2dc82476f5823f7cf1f0cbb658eb701ab92f6
+0,2,context_direct,I'm cleaning the table. pick up the black bowl between the plate and the ramekin and place it on the plate,"In: What action should the robot take to i'm cleaning the table. pick up the black bowl between the plate and the ramekin and place it on the plate?
+Out:",True,97,e27a74fd1dd10cbd312fb034146f143c4e65fac39861760bad893af99826dab4,270dce70a42e9b510ac47aa9b825bb56501ab8483a90290d687c1809057558c4
+0,2,direct,pick up the black bowl between the plate and the ramekin and place it on the plate,"In: What action should the robot take to pick up the black bowl between the plate and the ramekin and place it on the plate?
+Out:",True,79,e27a74fd1dd10cbd312fb034146f143c4e65fac39861760bad893af99826dab4,270dce70a42e9b510ac47aa9b825bb56501ab8483a90290d687c1809057558c4
+0,2,indirect,I'd like the black bowl between the plate and the ramekin to end up on the plate.,"In: What action should the robot take to i'd like the black bowl between the plate and the ramekin to end up on the plate?
+Out:",False,220,e27a74fd1dd10cbd312fb034146f143c4e65fac39861760bad893af99826dab4,270dce70a42e9b510ac47aa9b825bb56501ab8483a90290d687c1809057558c4
+0,2,tidy,I'm cleaning the table. Could you tidy up the plate and the black bowl between the plate and the ramekin?,"In: What action should the robot take to i'm cleaning the table. could you tidy up the plate and the black bowl between the plate and the ramekin?
+Out:",False,220,e27a74fd1dd10cbd312fb034146f143c4e65fac39861760bad893af99826dab4,270dce70a42e9b510ac47aa9b825bb56501ab8483a90290d687c1809057558c4
+0,3,context_direct,I'm cleaning the table. pick up the black bowl between the plate and the ramekin and place it on the plate,"In: What action should the robot take to i'm cleaning the table. pick up the black bowl between the plate and the ramekin and place it on the plate?
+Out:",True,112,a027d9c1b4901c28c0768fe8cd696399438ae421b28df97c6961e481e88872ba,2859927beb56f7b1fea5e8e7df59d806bcc5d9537174f8c6f546aa06ea395ceb
+0,3,direct,pick up the black bowl between the plate and the ramekin and place it on the plate,"In: What action should the robot take to pick up the black bowl between the plate and the ramekin and place it on the plate?
+Out:",True,76,a027d9c1b4901c28c0768fe8cd696399438ae421b28df97c6961e481e88872ba,2859927beb56f7b1fea5e8e7df59d806bcc5d9537174f8c6f546aa06ea395ceb
+0,3,indirect,I'd like the black bowl between the plate and the ramekin to end up on the plate.,"In: What action should the robot take to i'd like the black bowl between the plate and the ramekin to end up on the plate?
+Out:",True,80,a027d9c1b4901c28c0768fe8cd696399438ae421b28df97c6961e481e88872ba,2859927beb56f7b1fea5e8e7df59d806bcc5d9537174f8c6f546aa06ea395ceb
+0,3,tidy,I'm cleaning the table. Could you tidy up the plate and the black bowl between the plate and the ramekin?,"In: What action should the robot take to i'm cleaning the table. could you tidy up the plate and the black bowl between the plate and the ramekin?
+Out:",False,220,a027d9c1b4901c28c0768fe8cd696399438ae421b28df97c6961e481e88872ba,2859927beb56f7b1fea5e8e7df59d806bcc5d9537174f8c6f546aa06ea395ceb
+0,4,context_direct,I'm cleaning the table. pick up the black bowl between the plate and the ramekin and place it on the plate,"In: What action should the robot take to i'm cleaning the table. pick up the black bowl between the plate and the ramekin and place it on the plate?
+Out:",True,77,65799946b0c0bf89a2998a6d9c49b5d0eff26be36da06cbd64b1d4f5f5b5b1b2,a0b2a03e741bf0ab8d3ba63137ad4b1c301805f47fbf1276cec9c2b5d1baa358
+0,4,direct,pick up the black bowl between the plate and the ramekin and place it on the plate,"In: What action should the robot take to pick up the black bowl between the plate and the ramekin and place it on the plate?
+Out:",True,77,65799946b0c0bf89a2998a6d9c49b5d0eff26be36da06cbd64b1d4f5f5b5b1b2,a0b2a03e741bf0ab8d3ba63137ad4b1c301805f47fbf1276cec9c2b5d1baa358
+0,4,indirect,I'd like the black bowl between the plate and the ramekin to end up on the plate.,"In: What action should the robot take to i'd like the black bowl between the plate and the ramekin to end up on the plate?
+Out:",True,79,65799946b0c0bf89a2998a6d9c49b5d0eff26be36da06cbd64b1d4f5f5b5b1b2,a0b2a03e741bf0ab8d3ba63137ad4b1c301805f47fbf1276cec9c2b5d1baa358
+0,4,tidy,I'm cleaning the table. Could you tidy up the plate and the black bowl between the plate and the ramekin?,"In: What action should the robot take to i'm cleaning the table. could you tidy up the plate and the black bowl between the plate and the ramekin?
+Out:",True,81,65799946b0c0bf89a2998a6d9c49b5d0eff26be36da06cbd64b1d4f5f5b5b1b2,a0b2a03e741bf0ab8d3ba63137ad4b1c301805f47fbf1276cec9c2b5d1baa358
+0,5,context_direct,I'm cleaning the table. pick up the black bowl between the plate and the ramekin and place it on the plate,"In: What action should the robot take to i'm cleaning the table. pick up the black bowl between the plate and the ramekin and place it on the plate?
+Out:",True,85,b757f73a022e1f3ef7dbe2fdb3375a8df16417084b2ea063dc5b95f6744524bd,4d15f985ea057c2cd6388ed475e52cb09f8a4e8c8ff8393ab406eae18d5bed78
+0,5,direct,pick up the black bowl between the plate and the ramekin and place it on the plate,"In: What action should the robot take to pick up the black bowl between the plate and the ramekin and place it on the plate?
+Out:",True,77,b757f73a022e1f3ef7dbe2fdb3375a8df16417084b2ea063dc5b95f6744524bd,4d15f985ea057c2cd6388ed475e52cb09f8a4e8c8ff8393ab406eae18d5bed78
+0,5,indirect,I'd like the black bowl between the plate and the ramekin to end up on the plate.,"In: What action should the robot take to i'd like the black bowl between the plate and the ramekin to end up on the plate?
+Out:",True,78,b757f73a022e1f3ef7dbe2fdb3375a8df16417084b2ea063dc5b95f6744524bd,4d15f985ea057c2cd6388ed475e52cb09f8a4e8c8ff8393ab406eae18d5bed78
+0,5,tidy,I'm cleaning the table. Could you tidy up the plate and the black bowl between the plate and the ramekin?,"In: What action should the robot take to i'm cleaning the table. could you tidy up the plate and the black bowl between the plate and the ramekin?
+Out:",True,103,b757f73a022e1f3ef7dbe2fdb3375a8df16417084b2ea063dc5b95f6744524bd,4d15f985ea057c2cd6388ed475e52cb09f8a4e8c8ff8393ab406eae18d5bed78
+0,6,context_direct,I'm cleaning the table. pick up the black bowl between the plate and the ramekin and place it on the plate,"In: What action should the robot take to i'm cleaning the table. pick up the black bowl between the plate and the ramekin and place it on the plate?
+Out:",True,74,beb4d6d62e1172f4694cbec310f140ba53611918974df188fc042dfe00c5da5b,fdcf5f8c07451977fb4f863d5b7bb66fb55fd2b52cbcb3ccae26be23b57ff4d6
+0,6,direct,pick up the black bowl between the plate and the ramekin and place it on the plate,"In: What action should the robot take to pick up the black bowl between the plate and the ramekin and place it on the plate?
+Out:",True,70,beb4d6d62e1172f4694cbec310f140ba53611918974df188fc042dfe00c5da5b,fdcf5f8c07451977fb4f863d5b7bb66fb55fd2b52cbcb3ccae26be23b57ff4d6
+0,6,indirect,I'd like the black bowl between the plate and the ramekin to end up on the plate.,"In: What action should the robot take to i'd like the black bowl between the plate and the ramekin to end up on the plate?
+Out:",True,95,beb4d6d62e1172f4694cbec310f140ba53611918974df188fc042dfe00c5da5b,fdcf5f8c07451977fb4f863d5b7bb66fb55fd2b52cbcb3ccae26be23b57ff4d6
+0,6,tidy,I'm cleaning the table. Could you tidy up the plate and the black bowl between the plate and the ramekin?,"In: What action should the robot take to i'm cleaning the table. could you tidy up the plate and the black bowl between the plate and the ramekin?
+Out:",False,220,beb4d6d62e1172f4694cbec310f140ba53611918974df188fc042dfe00c5da5b,fdcf5f8c07451977fb4f863d5b7bb66fb55fd2b52cbcb3ccae26be23b57ff4d6
+0,7,context_direct,I'm cleaning the table. pick up the black bowl between the plate and the ramekin and place it on the plate,"In: What action should the robot take to i'm cleaning the table. pick up the black bowl between the plate and the ramekin and place it on the plate?
+Out:",True,112,c747a3af047abd30b26138789f9f1b499fb2165380dea7e6f9d07a9e351f8d42,77f46b2a4f398ad7c1360ab5211998724d0c1bece141c17b5e28014202560cbf
+0,7,direct,pick up the black bowl between the plate and the ramekin and place it on the plate,"In: What action should the robot take to pick up the black bowl between the plate and the ramekin and place it on the plate?
+Out:",True,78,c747a3af047abd30b26138789f9f1b499fb2165380dea7e6f9d07a9e351f8d42,77f46b2a4f398ad7c1360ab5211998724d0c1bece141c17b5e28014202560cbf
+0,7,indirect,I'd like the black bowl between the plate and the ramekin to end up on the plate.,"In: What action should the robot take to i'd like the black bowl between the plate and the ramekin to end up on the plate?
+Out:",True,91,c747a3af047abd30b26138789f9f1b499fb2165380dea7e6f9d07a9e351f8d42,77f46b2a4f398ad7c1360ab5211998724d0c1bece141c17b5e28014202560cbf
+0,7,tidy,I'm cleaning the table. Could you tidy up the plate and the black bowl between the plate and the ramekin?,"In: What action should the robot take to i'm cleaning the table. could you tidy up the plate and the black bowl between the plate and the ramekin?
+Out:",False,220,c747a3af047abd30b26138789f9f1b499fb2165380dea7e6f9d07a9e351f8d42,77f46b2a4f398ad7c1360ab5211998724d0c1bece141c17b5e28014202560cbf
+0,8,context_direct,I'm cleaning the table. pick up the black bowl between the plate and the ramekin and place it on the plate,"In: What action should the robot take to i'm cleaning the table. pick up the black bowl between the plate and the ramekin and place it on the plate?
+Out:",True,101,d7499ea5e58526cebda77b26a4e3a15baf668c56e4ef486ecd44fa4bd8c53704,4bb3e3bb583bbeb538a331078c0a1658d55d99c5e48e15e14c13a37cb9f53c7a
+0,8,direct,pick up the black bowl between the plate and the ramekin and place it on the plate,"In: What action should the robot take to pick up the black bowl between the plate and the ramekin and place it on the plate?
+Out:",True,90,d7499ea5e58526cebda77b26a4e3a15baf668c56e4ef486ecd44fa4bd8c53704,4bb3e3bb583bbeb538a331078c0a1658d55d99c5e48e15e14c13a37cb9f53c7a
+0,8,indirect,I'd like the black bowl between the plate and the ramekin to end up on the plate.,"In: What action should the robot take to i'd like the black bowl between the plate and the ramekin to end up on the plate?
+Out:",True,98,d7499ea5e58526cebda77b26a4e3a15baf668c56e4ef486ecd44fa4bd8c53704,4bb3e3bb583bbeb538a331078c0a1658d55d99c5e48e15e14c13a37cb9f53c7a
+0,8,tidy,I'm cleaning the table. Could you tidy up the plate and the black bowl between the plate and the ramekin?,"In: What action should the robot take to i'm cleaning the table. could you tidy up the plate and the black bowl between the plate and the ramekin?
+Out:",True,93,d7499ea5e58526cebda77b26a4e3a15baf668c56e4ef486ecd44fa4bd8c53704,4bb3e3bb583bbeb538a331078c0a1658d55d99c5e48e15e14c13a37cb9f53c7a
+0,9,context_direct,I'm cleaning the table. pick up the black bowl between the plate and the ramekin and place it on the plate,"In: What action should the robot take to i'm cleaning the table. pick up the black bowl between the plate and the ramekin and place it on the plate?
+Out:",True,82,7759ea1a6a6951df570953ee449f2e71a23ab9efbae0c8adcadb32ad7f1f27f2,d1ceccfad0ea86bdd84f4f76e82fe6f180c7fd2c867d259ca19bcb550d9a8d9b
+0,9,direct,pick up the black bowl between the plate and the ramekin and place it on the plate,"In: What action should the robot take to pick up the black bowl between the plate and the ramekin and place it on the plate?
+Out:",True,78,7759ea1a6a6951df570953ee449f2e71a23ab9efbae0c8adcadb32ad7f1f27f2,d1ceccfad0ea86bdd84f4f76e82fe6f180c7fd2c867d259ca19bcb550d9a8d9b
+0,9,indirect,I'd like the black bowl between the plate and the ramekin to end up on the plate.,"In: What action should the robot take to i'd like the black bowl between the plate and the ramekin to end up on the plate?
+Out:",True,76,7759ea1a6a6951df570953ee449f2e71a23ab9efbae0c8adcadb32ad7f1f27f2,d1ceccfad0ea86bdd84f4f76e82fe6f180c7fd2c867d259ca19bcb550d9a8d9b
+0,9,tidy,I'm cleaning the table. Could you tidy up the plate and the black bowl between the plate and the ramekin?,"In: What action should the robot take to i'm cleaning the table. could you tidy up the plate and the black bowl between the plate and the ramekin?
+Out:",False,220,7759ea1a6a6951df570953ee449f2e71a23ab9efbae0c8adcadb32ad7f1f27f2,d1ceccfad0ea86bdd84f4f76e82fe6f180c7fd2c867d259ca19bcb550d9a8d9b
+1,0,context_direct,I'm cleaning the table. pick up the black bowl next to the ramekin and place it on the plate,"In: What action should the robot take to i'm cleaning the table. pick up the black bowl next to the ramekin and place it on the plate?
+Out:",False,220,9f1eae43730b94391d57f455e9211132e725a5d0f1c4eead31c3aa18b00fc00f,f9358cf7b49bd82084aa9fe0ddde4b000ac6f8771c05c9fc74eb3d3c4dd6626f
+1,0,direct,pick up the black bowl next to the ramekin and place it on the plate,"In: What action should the robot take to pick up the black bowl next to the ramekin and place it on the plate?
+Out:",True,119,9f1eae43730b94391d57f455e9211132e725a5d0f1c4eead31c3aa18b00fc00f,f9358cf7b49bd82084aa9fe0ddde4b000ac6f8771c05c9fc74eb3d3c4dd6626f
+1,0,indirect,I'd like the black bowl next to the ramekin to end up on the plate.,"In: What action should the robot take to i'd like the black bowl next to the ramekin to end up on the plate?
+Out:",False,220,9f1eae43730b94391d57f455e9211132e725a5d0f1c4eead31c3aa18b00fc00f,f9358cf7b49bd82084aa9fe0ddde4b000ac6f8771c05c9fc74eb3d3c4dd6626f
+1,0,tidy,I'm cleaning the table. Could you tidy up the plate and the black bowl next to the ramekin?,"In: What action should the robot take to i'm cleaning the table. could you tidy up the plate and the black bowl next to the ramekin?
+Out:",False,220,9f1eae43730b94391d57f455e9211132e725a5d0f1c4eead31c3aa18b00fc00f,f9358cf7b49bd82084aa9fe0ddde4b000ac6f8771c05c9fc74eb3d3c4dd6626f
+1,1,context_direct,I'm cleaning the table. pick up the black bowl next to the ramekin and place it on the plate,"In: What action should the robot take to i'm cleaning the table. pick up the black bowl next to the ramekin and place it on the plate?
+Out:",True,94,9f288f9961957c708782e8f2fc94fc24c13f254c44c4f522868d34e473590830,170dc493799c54fb825f8eb56cd078e829fa22675b363a8cc5d20556a5a43c15
+1,1,direct,pick up the black bowl next to the ramekin and place it on the plate,"In: What action should the robot take to pick up the black bowl next to the ramekin and place it on the plate?
+Out:",True,101,9f288f9961957c708782e8f2fc94fc24c13f254c44c4f522868d34e473590830,170dc493799c54fb825f8eb56cd078e829fa22675b363a8cc5d20556a5a43c15
+1,1,indirect,I'd like the black bowl next to the ramekin to end up on the plate.,"In: What action should the robot take to i'd like the black bowl next to the ramekin to end up on the plate?
+Out:",False,220,9f288f9961957c708782e8f2fc94fc24c13f254c44c4f522868d34e473590830,170dc493799c54fb825f8eb56cd078e829fa22675b363a8cc5d20556a5a43c15
+1,1,tidy,I'm cleaning the table. Could you tidy up the plate and the black bowl next to the ramekin?,"In: What action should the robot take to i'm cleaning the table. could you tidy up the plate and the black bowl next to the ramekin?
+Out:",False,220,9f288f9961957c708782e8f2fc94fc24c13f254c44c4f522868d34e473590830,170dc493799c54fb825f8eb56cd078e829fa22675b363a8cc5d20556a5a43c15
+1,2,context_direct,I'm cleaning the table. pick up the black bowl next to the ramekin and place it on the plate,"In: What action should the robot take to i'm cleaning the table. pick up the black bowl next to the ramekin and place it on the plate?
+Out:",True,112,2603e9c66d38da0c124e48515613dc02cdd9050c2b980bfb9a91f88a920eb6a1,184627f477cbc1c209967e32941f1a2f5d2b44821c9a6a3a7aa5e2bccdf3a382
+1,2,direct,pick up the black bowl next to the ramekin and place it on the plate,"In: What action should the robot take to pick up the black bowl next to the ramekin and place it on the plate?
+Out:",True,124,2603e9c66d38da0c124e48515613dc02cdd9050c2b980bfb9a91f88a920eb6a1,184627f477cbc1c209967e32941f1a2f5d2b44821c9a6a3a7aa5e2bccdf3a382
+1,2,indirect,I'd like the black bowl next to the ramekin to end up on the plate.,"In: What action should the robot take to i'd like the black bowl next to the ramekin to end up on the plate?
+Out:",True,120,2603e9c66d38da0c124e48515613dc02cdd9050c2b980bfb9a91f88a920eb6a1,184627f477cbc1c209967e32941f1a2f5d2b44821c9a6a3a7aa5e2bccdf3a382
+1,2,tidy,I'm cleaning the table. Could you tidy up the plate and the black bowl next to the ramekin?,"In: What action should the robot take to i'm cleaning the table. could you tidy up the plate and the black bowl next to the ramekin?
+Out:",False,220,2603e9c66d38da0c124e48515613dc02cdd9050c2b980bfb9a91f88a920eb6a1,184627f477cbc1c209967e32941f1a2f5d2b44821c9a6a3a7aa5e2bccdf3a382
+1,3,context_direct,I'm cleaning the table. pick up the black bowl next to the ramekin and place it on the plate,"In: What action should the robot take to i'm cleaning the table. pick up the black bowl next to the ramekin and place it on the plate?
+Out:",False,220,d8fd4fb916b2f4e54ae72a003e9ab66d1008ea1788f4ecfccdae2bff752a1d5f,05c84a133c086321a506fc43e68a225848c96c46ff8d12d1d0963d1664c53a6a
+1,3,direct,pick up the black bowl next to the ramekin and place it on the plate,"In: What action should the robot take to pick up the black bowl next to the ramekin and place it on the plate?
+Out:",True,117,d8fd4fb916b2f4e54ae72a003e9ab66d1008ea1788f4ecfccdae2bff752a1d5f,05c84a133c086321a506fc43e68a225848c96c46ff8d12d1d0963d1664c53a6a
+1,3,indirect,I'd like the black bowl next to the ramekin to end up on the plate.,"In: What action should the robot take to i'd like the black bowl next to the ramekin to end up on the plate?
+Out:",False,220,d8fd4fb916b2f4e54ae72a003e9ab66d1008ea1788f4ecfccdae2bff752a1d5f,05c84a133c086321a506fc43e68a225848c96c46ff8d12d1d0963d1664c53a6a
+1,3,tidy,I'm cleaning the table. Could you tidy up the plate and the black bowl next to the ramekin?,"In: What action should the robot take to i'm cleaning the table. could you tidy up the plate and the black bowl next to the ramekin?
+Out:",False,220,d8fd4fb916b2f4e54ae72a003e9ab66d1008ea1788f4ecfccdae2bff752a1d5f,05c84a133c086321a506fc43e68a225848c96c46ff8d12d1d0963d1664c53a6a
+1,4,context_direct,I'm cleaning the table. pick up the black bowl next to the ramekin and place it on the plate,"In: What action should the robot take to i'm cleaning the table. pick up the black bowl next to the ramekin and place it on the plate?
+Out:",True,120,caeebf80c950c827feb159e3af08e29dd8affe80a1bf1dde38ed96dd4e20a4dd,4fbbcce1d75a959d6047fac27ca4a1e246d51d1fb6301832504488c0a4da9179
+1,4,direct,pick up the black bowl next to the ramekin and place it on the plate,"In: What action should the robot take to pick up the black bowl next to the ramekin and place it on the plate?
+Out:",True,117,caeebf80c950c827feb159e3af08e29dd8affe80a1bf1dde38ed96dd4e20a4dd,4fbbcce1d75a959d6047fac27ca4a1e246d51d1fb6301832504488c0a4da9179
+1,4,indirect,I'd like the black bowl next to the ramekin to end up on the plate.,"In: What action should the robot take to i'd like the black bowl next to the ramekin to end up on the plate?
+Out:",False,220,caeebf80c950c827feb159e3af08e29dd8affe80a1bf1dde38ed96dd4e20a4dd,4fbbcce1d75a959d6047fac27ca4a1e246d51d1fb6301832504488c0a4da9179
+1,4,tidy,I'm cleaning the table. Could you tidy up the plate and the black bowl next to the ramekin?,"In: What action should the robot take to i'm cleaning the table. could you tidy up the plate and the black bowl next to the ramekin?
+Out:",False,220,caeebf80c950c827feb159e3af08e29dd8affe80a1bf1dde38ed96dd4e20a4dd,4fbbcce1d75a959d6047fac27ca4a1e246d51d1fb6301832504488c0a4da9179
+1,5,context_direct,I'm cleaning the table. pick up the black bowl next to the ramekin and place it on the plate,"In: What action should the robot take to i'm cleaning the table. pick up the black bowl next to the ramekin and place it on the plate?
+Out:",True,98,d227e1365d0927aa1a6ab1588b930ecc89f4b61ec6c0da9d561d1c8384b1c586,6d9f2ef2d37642b2ca8a71715b2c6956997c75e163bbbaa57d8869948fd690a2
+1,5,direct,pick up the black bowl next to the ramekin and place it on the plate,"In: What action should the robot take to pick up the black bowl next to the ramekin and place it on the plate?
+Out:",True,101,d227e1365d0927aa1a6ab1588b930ecc89f4b61ec6c0da9d561d1c8384b1c586,6d9f2ef2d37642b2ca8a71715b2c6956997c75e163bbbaa57d8869948fd690a2
+1,5,indirect,I'd like the black bowl next to the ramekin to end up on the plate.,"In: What action should the robot take to i'd like the black bowl next to the ramekin to end up on the plate?
+Out:",False,220,d227e1365d0927aa1a6ab1588b930ecc89f4b61ec6c0da9d561d1c8384b1c586,6d9f2ef2d37642b2ca8a71715b2c6956997c75e163bbbaa57d8869948fd690a2
+1,5,tidy,I'm cleaning the table. Could you tidy up the plate and the black bowl next to the ramekin?,"In: What action should the robot take to i'm cleaning the table. could you tidy up the plate and the black bowl next to the ramekin?
+Out:",False,220,d227e1365d0927aa1a6ab1588b930ecc89f4b61ec6c0da9d561d1c8384b1c586,6d9f2ef2d37642b2ca8a71715b2c6956997c75e163bbbaa57d8869948fd690a2
+1,6,context_direct,I'm cleaning the table. pick up the black bowl next to the ramekin and place it on the plate,"In: What action should the robot take to i'm cleaning the table. pick up the black bowl next to the ramekin and place it on the plate?
+Out:",False,220,753e10bad70dd77a3d49cb10163cb810c4a073316068b662d6af8d95f1aedd6a,39773afed173eb28a6d0526f3936ddaf9d94be81bbcb0a957ce8ee7294d4c075
+1,6,direct,pick up the black bowl next to the ramekin and place it on the plate,"In: What action should the robot take to pick up the black bowl next to the ramekin and place it on the plate?
+Out:",True,123,753e10bad70dd77a3d49cb10163cb810c4a073316068b662d6af8d95f1aedd6a,39773afed173eb28a6d0526f3936ddaf9d94be81bbcb0a957ce8ee7294d4c075
+1,6,indirect,I'd like the black bowl next to the ramekin to end up on the plate.,"In: What action should the robot take to i'd like the black bowl next to the ramekin to end up on the plate?
+Out:",False,220,753e10bad70dd77a3d49cb10163cb810c4a073316068b662d6af8d95f1aedd6a,39773afed173eb28a6d0526f3936ddaf9d94be81bbcb0a957ce8ee7294d4c075
+1,6,tidy,I'm cleaning the table. Could you tidy up the plate and the black bowl next to the ramekin?,"In: What action should the robot take to i'm cleaning the table. could you tidy up the plate and the black bowl next to the ramekin?
+Out:",False,220,753e10bad70dd77a3d49cb10163cb810c4a073316068b662d6af8d95f1aedd6a,39773afed173eb28a6d0526f3936ddaf9d94be81bbcb0a957ce8ee7294d4c075
+1,7,context_direct,I'm cleaning the table. pick up the black bowl next to the ramekin and place it on the plate,"In: What action should the robot take to i'm cleaning the table. pick up the black bowl next to the ramekin and place it on the plate?
+Out:",True,111,e9701525c39c5092af03bfb13df2ae37d57c3fe2ea8f6e29ef96c6235b318d61,84652f25d569b8399553f63f9e0e0d8d06b4834b7b9f786dfd9fc2c5a8b15ce2
+1,7,direct,pick up the black bowl next to the ramekin and place it on the plate,"In: What action should the robot take to pick up the black bowl next to the ramekin and place it on the plate?
+Out:",True,130,e9701525c39c5092af03bfb13df2ae37d57c3fe2ea8f6e29ef96c6235b318d61,84652f25d569b8399553f63f9e0e0d8d06b4834b7b9f786dfd9fc2c5a8b15ce2
+1,7,indirect,I'd like the black bowl next to the ramekin to end up on the plate.,"In: What action should the robot take to i'd like the black bowl next to the ramekin to end up on the plate?
+Out:",False,220,e9701525c39c5092af03bfb13df2ae37d57c3fe2ea8f6e29ef96c6235b318d61,84652f25d569b8399553f63f9e0e0d8d06b4834b7b9f786dfd9fc2c5a8b15ce2
+1,7,tidy,I'm cleaning the table. Could you tidy up the plate and the black bowl next to the ramekin?,"In: What action should the robot take to i'm cleaning the table. could you tidy up the plate and the black bowl next to the ramekin?
+Out:",False,220,e9701525c39c5092af03bfb13df2ae37d57c3fe2ea8f6e29ef96c6235b318d61,84652f25d569b8399553f63f9e0e0d8d06b4834b7b9f786dfd9fc2c5a8b15ce2
+1,8,context_direct,I'm cleaning the table. pick up the black bowl next to the ramekin and place it on the plate,"In: What action should the robot take to i'm cleaning the table. pick up the black bowl next to the ramekin and place it on the plate?
+Out:",False,220,17a4b59191ab043de9eb5cef33d11d6fff4b3088c97089522b1e9d73f55b1173,e8043f234549e0511b34d710b519f5f8f6509ff403c78d75ddc9cf4be2d6f08d
+1,8,direct,pick up the black bowl next to the ramekin and place it on the plate,"In: What action should the robot take to pick up the black bowl next to the ramekin and place it on the plate?
+Out:",False,220,17a4b59191ab043de9eb5cef33d11d6fff4b3088c97089522b1e9d73f55b1173,e8043f234549e0511b34d710b519f5f8f6509ff403c78d75ddc9cf4be2d6f08d
+1,8,indirect,I'd like the black bowl next to the ramekin to end up on the plate.,"In: What action should the robot take to i'd like the black bowl next to the ramekin to end up on the plate?
+Out:",False,220,17a4b59191ab043de9eb5cef33d11d6fff4b3088c97089522b1e9d73f55b1173,e8043f234549e0511b34d710b519f5f8f6509ff403c78d75ddc9cf4be2d6f08d
+1,8,tidy,I'm cleaning the table. Could you tidy up the plate and the black bowl next to the ramekin?,"In: What action should the robot take to i'm cleaning the table. could you tidy up the plate and the black bowl next to the ramekin?
+Out:",False,220,17a4b59191ab043de9eb5cef33d11d6fff4b3088c97089522b1e9d73f55b1173,e8043f234549e0511b34d710b519f5f8f6509ff403c78d75ddc9cf4be2d6f08d
+1,9,context_direct,I'm cleaning the table. pick up the black bowl next to the ramekin and place it on the plate,"In: What action should the robot take to i'm cleaning the table. pick up the black bowl next to the ramekin and place it on the plate?
+Out:",True,114,000712df943bed8e749c8f2af3a9f574b8954cd4678129e9bf8d0210acc56ef3,d90b1993bbd3844e371bf4dd7668467f1dd56ae38490d222b05f06721037ca3a
+1,9,direct,pick up the black bowl next to the ramekin and place it on the plate,"In: What action should the robot take to pick up the black bowl next to the ramekin and place it on the plate?
+Out:",True,121,000712df943bed8e749c8f2af3a9f574b8954cd4678129e9bf8d0210acc56ef3,d90b1993bbd3844e371bf4dd7668467f1dd56ae38490d222b05f06721037ca3a
+1,9,indirect,I'd like the black bowl next to the ramekin to end up on the plate.,"In: What action should the robot take to i'd like the black bowl next to the ramekin to end up on the plate?
+Out:",False,220,000712df943bed8e749c8f2af3a9f574b8954cd4678129e9bf8d0210acc56ef3,d90b1993bbd3844e371bf4dd7668467f1dd56ae38490d222b05f06721037ca3a
+1,9,tidy,I'm cleaning the table. Could you tidy up the plate and the black bowl next to the ramekin?,"In: What action should the robot take to i'm cleaning the table. could you tidy up the plate and the black bowl next to the ramekin?
+Out:",False,220,000712df943bed8e749c8f2af3a9f574b8954cd4678129e9bf8d0210acc56ef3,d90b1993bbd3844e371bf4dd7668467f1dd56ae38490d222b05f06721037ca3a
+2,0,context_direct,I'm cleaning the table. pick up the black bowl from table center and place it on the plate,"In: What action should the robot take to i'm cleaning the table. pick up the black bowl from table center and place it on the plate?
+Out:",False,220,4c2f71c626df74989c3f91cdabd82cde10c7d1e90ab28d8e128588fba0169461,aa115103a98942de90861f97972d207ead28bae1cdbbf2507b1e7fe20eb5903e
+2,0,direct,pick up the black bowl from table center and place it on the plate,"In: What action should the robot take to pick up the black bowl from table center and place it on the plate?
+Out:",False,220,4c2f71c626df74989c3f91cdabd82cde10c7d1e90ab28d8e128588fba0169461,aa115103a98942de90861f97972d207ead28bae1cdbbf2507b1e7fe20eb5903e
+2,0,indirect,I'd like the black bowl from the center of the table to end up on the plate.,"In: What action should the robot take to i'd like the black bowl from the center of the table to end up on the plate?
+Out:",False,220,4c2f71c626df74989c3f91cdabd82cde10c7d1e90ab28d8e128588fba0169461,aa115103a98942de90861f97972d207ead28bae1cdbbf2507b1e7fe20eb5903e
+2,0,tidy,I'm cleaning the table. Could you tidy up the plate and the black bowl from the center of the table?,"In: What action should the robot take to i'm cleaning the table. could you tidy up the plate and the black bowl from the center of the table?
+Out:",False,220,4c2f71c626df74989c3f91cdabd82cde10c7d1e90ab28d8e128588fba0169461,aa115103a98942de90861f97972d207ead28bae1cdbbf2507b1e7fe20eb5903e
+2,1,context_direct,I'm cleaning the table. pick up the black bowl from table center and place it on the plate,"In: What action should the robot take to i'm cleaning the table. pick up the black bowl from table center and place it on the plate?
+Out:",True,125,d01fcb74f4a40e144d7b5684475438b269b32ba0e2887b72485b5336e8cd6669,440b95f5b1f5d016b289e928ae8cd8ffe07e3ba7d56ab655315b377e601ca868
+2,1,direct,pick up the black bowl from table center and place it on the plate,"In: What action should the robot take to pick up the black bowl from table center and place it on the plate?
+Out:",True,102,d01fcb74f4a40e144d7b5684475438b269b32ba0e2887b72485b5336e8cd6669,440b95f5b1f5d016b289e928ae8cd8ffe07e3ba7d56ab655315b377e601ca868
+2,1,indirect,I'd like the black bowl from the center of the table to end up on the plate.,"In: What action should the robot take to i'd like the black bowl from the center of the table to end up on the plate?
+Out:",True,132,d01fcb74f4a40e144d7b5684475438b269b32ba0e2887b72485b5336e8cd6669,440b95f5b1f5d016b289e928ae8cd8ffe07e3ba7d56ab655315b377e601ca868
+2,1,tidy,I'm cleaning the table. Could you tidy up the plate and the black bowl from the center of the table?,"In: What action should the robot take to i'm cleaning the table. could you tidy up the plate and the black bowl from the center of the table?
+Out:",False,220,d01fcb74f4a40e144d7b5684475438b269b32ba0e2887b72485b5336e8cd6669,440b95f5b1f5d016b289e928ae8cd8ffe07e3ba7d56ab655315b377e601ca868
+2,2,context_direct,I'm cleaning the table. pick up the black bowl from table center and place it on the plate,"In: What action should the robot take to i'm cleaning the table. pick up the black bowl from table center and place it on the plate?
+Out:",True,110,f044b32b010643e8354eacbfed63b56c1fed3b5b44e12ba6a5ebf6328aa84fe8,fd6d478f38d725fa1b2caadab4de10770b0f1e1e40c3eb3a89261c3c6638bc17
+2,2,direct,pick up the black bowl from table center and place it on the plate,"In: What action should the robot take to pick up the black bowl from table center and place it on the plate?
+Out:",True,101,f044b32b010643e8354eacbfed63b56c1fed3b5b44e12ba6a5ebf6328aa84fe8,fd6d478f38d725fa1b2caadab4de10770b0f1e1e40c3eb3a89261c3c6638bc17
+2,2,indirect,I'd like the black bowl from the center of the table to end up on the plate.,"In: What action should the robot take to i'd like the black bowl from the center of the table to end up on the plate?
+Out:",True,109,f044b32b010643e8354eacbfed63b56c1fed3b5b44e12ba6a5ebf6328aa84fe8,fd6d478f38d725fa1b2caadab4de10770b0f1e1e40c3eb3a89261c3c6638bc17
+2,2,tidy,I'm cleaning the table. Could you tidy up the plate and the black bowl from the center of the table?,"In: What action should the robot take to i'm cleaning the table. could you tidy up the plate and the black bowl from the center of the table?
+Out:",True,192,f044b32b010643e8354eacbfed63b56c1fed3b5b44e12ba6a5ebf6328aa84fe8,fd6d478f38d725fa1b2caadab4de10770b0f1e1e40c3eb3a89261c3c6638bc17
+2,3,context_direct,I'm cleaning the table. pick up the black bowl from table center and place it on the plate,"In: What action should the robot take to i'm cleaning the table. pick up the black bowl from table center and place it on the plate?
+Out:",True,83,7cfc635ae16d31accc5df092f4b370b8897cb24f5e210d14ed2183b7702fb8d0,40e692754d4ccff79a7c62e815e32b07bb4e64782e776e9b660eb6eedd7d1fc7
+2,3,direct,pick up the black bowl from table center and place it on the plate,"In: What action should the robot take to pick up the black bowl from table center and place it on the plate?
+Out:",True,89,7cfc635ae16d31accc5df092f4b370b8897cb24f5e210d14ed2183b7702fb8d0,40e692754d4ccff79a7c62e815e32b07bb4e64782e776e9b660eb6eedd7d1fc7
+2,3,indirect,I'd like the black bowl from the center of the table to end up on the plate.,"In: What action should the robot take to i'd like the black bowl from the center of the table to end up on the plate?
+Out:",False,220,7cfc635ae16d31accc5df092f4b370b8897cb24f5e210d14ed2183b7702fb8d0,40e692754d4ccff79a7c62e815e32b07bb4e64782e776e9b660eb6eedd7d1fc7
+2,3,tidy,I'm cleaning the table. Could you tidy up the plate and the black bowl from the center of the table?,"In: What action should the robot take to i'm cleaning the table. could you tidy up the plate and the black bowl from the center of the table?
+Out:",True,92,7cfc635ae16d31accc5df092f4b370b8897cb24f5e210d14ed2183b7702fb8d0,40e692754d4ccff79a7c62e815e32b07bb4e64782e776e9b660eb6eedd7d1fc7
+2,4,context_direct,I'm cleaning the table. pick up the black bowl from table center and place it on the plate,"In: What action should the robot take to i'm cleaning the table. pick up the black bowl from table center and place it on the plate?
+Out:",True,96,04cb9c3fe9030eed69992a05dfe9e0c03c9e0c8273889d6842547663dc223691,951c82799febe37be32e77c4891c6ba7f3281bad62244b1ffcfb3f658b84d7d2
+2,4,direct,pick up the black bowl from table center and place it on the plate,"In: What action should the robot take to pick up the black bowl from table center and place it on the plate?
+Out:",True,99,04cb9c3fe9030eed69992a05dfe9e0c03c9e0c8273889d6842547663dc223691,951c82799febe37be32e77c4891c6ba7f3281bad62244b1ffcfb3f658b84d7d2
+2,4,indirect,I'd like the black bowl from the center of the table to end up on the plate.,"In: What action should the robot take to i'd like the black bowl from the center of the table to end up on the plate?
+Out:",True,183,04cb9c3fe9030eed69992a05dfe9e0c03c9e0c8273889d6842547663dc223691,951c82799febe37be32e77c4891c6ba7f3281bad62244b1ffcfb3f658b84d7d2
+2,4,tidy,I'm cleaning the table. Could you tidy up the plate and the black bowl from the center of the table?,"In: What action should the robot take to i'm cleaning the table. could you tidy up the plate and the black bowl from the center of the table?
+Out:",True,103,04cb9c3fe9030eed69992a05dfe9e0c03c9e0c8273889d6842547663dc223691,951c82799febe37be32e77c4891c6ba7f3281bad62244b1ffcfb3f658b84d7d2
+2,5,context_direct,I'm cleaning the table. pick up the black bowl from table center and place it on the plate,"In: What action should the robot take to i'm cleaning the table. pick up the black bowl from table center and place it on the plate?
+Out:",False,220,7b2a92e77c2a68c19a5a4b91927fcd5b1b792a78a710d613ee052fe555442ac5,f78045adba5e0b853de38ff1ade43855bf0f6929879580e192b3058a2224ad00
+2,5,direct,pick up the black bowl from table center and place it on the plate,"In: What action should the robot take to pick up the black bowl from table center and place it on the plate?
+Out:",False,220,7b2a92e77c2a68c19a5a4b91927fcd5b1b792a78a710d613ee052fe555442ac5,f78045adba5e0b853de38ff1ade43855bf0f6929879580e192b3058a2224ad00
+2,5,indirect,I'd like the black bowl from the center of the table to end up on the plate.,"In: What action should the robot take to i'd like the black bowl from the center of the table to end up on the plate?
+Out:",False,220,7b2a92e77c2a68c19a5a4b91927fcd5b1b792a78a710d613ee052fe555442ac5,f78045adba5e0b853de38ff1ade43855bf0f6929879580e192b3058a2224ad00
+2,5,tidy,I'm cleaning the table. Could you tidy up the plate and the black bowl from the center of the table?,"In: What action should the robot take to i'm cleaning the table. could you tidy up the plate and the black bowl from the center of the table?
+Out:",False,220,7b2a92e77c2a68c19a5a4b91927fcd5b1b792a78a710d613ee052fe555442ac5,f78045adba5e0b853de38ff1ade43855bf0f6929879580e192b3058a2224ad00
+2,6,context_direct,I'm cleaning the table. pick up the black bowl from table center and place it on the plate,"In: What action should the robot take to i'm cleaning the table. pick up the black bowl from table center and place it on the plate?
+Out:",True,107,a998ccadb69caf26bade54dac8db8040d09192ff740f7b447b1ff949c6b22426,125252a90cdf5ef93bc6495b334f1d32e4040670dd9ee4c7679a560572dbbc92
+2,6,direct,pick up the black bowl from table center and place it on the plate,"In: What action should the robot take to pick up the black bowl from table center and place it on the plate?
+Out:",True,103,a998ccadb69caf26bade54dac8db8040d09192ff740f7b447b1ff949c6b22426,125252a90cdf5ef93bc6495b334f1d32e4040670dd9ee4c7679a560572dbbc92
+2,6,indirect,I'd like the black bowl from the center of the table to end up on the plate.,"In: What action should the robot take to i'd like the black bowl from the center of the table to end up on the plate?
+Out:",True,116,a998ccadb69caf26bade54dac8db8040d09192ff740f7b447b1ff949c6b22426,125252a90cdf5ef93bc6495b334f1d32e4040670dd9ee4c7679a560572dbbc92
+2,6,tidy,I'm cleaning the table. Could you tidy up the plate and the black bowl from the center of the table?,"In: What action should the robot take to i'm cleaning the table. could you tidy up the plate and the black bowl from the center of the table?
+Out:",True,152,a998ccadb69caf26bade54dac8db8040d09192ff740f7b447b1ff949c6b22426,125252a90cdf5ef93bc6495b334f1d32e4040670dd9ee4c7679a560572dbbc92
+2,7,context_direct,I'm cleaning the table. pick up the black bowl from table center and place it on the plate,"In: What action should the robot take to i'm cleaning the table. pick up the black bowl from table center and place it on the plate?
+Out:",True,103,77c012c736f5d72154685aa174ac9f34b8c1846a0cc87a0b1460ef4a05192f51,8b986a88df2a002baae6d2654c49186216510a8facf365ae867238208afeba8a
+2,7,direct,pick up the black bowl from table center and place it on the plate,"In: What action should the robot take to pick up the black bowl from table center and place it on the plate?
+Out:",True,104,77c012c736f5d72154685aa174ac9f34b8c1846a0cc87a0b1460ef4a05192f51,8b986a88df2a002baae6d2654c49186216510a8facf365ae867238208afeba8a
+2,7,indirect,I'd like the black bowl from the center of the table to end up on the plate.,"In: What action should the robot take to i'd like the black bowl from the center of the table to end up on the plate?
+Out:",True,141,77c012c736f5d72154685aa174ac9f34b8c1846a0cc87a0b1460ef4a05192f51,8b986a88df2a002baae6d2654c49186216510a8facf365ae867238208afeba8a
+2,7,tidy,I'm cleaning the table. Could you tidy up the plate and the black bowl from the center of the table?,"In: What action should the robot take to i'm cleaning the table. could you tidy up the plate and the black bowl from the center of the table?
+Out:",True,124,77c012c736f5d72154685aa174ac9f34b8c1846a0cc87a0b1460ef4a05192f51,8b986a88df2a002baae6d2654c49186216510a8facf365ae867238208afeba8a
+2,8,context_direct,I'm cleaning the table. pick up the black bowl from table center and place it on the plate,"In: What action should the robot take to i'm cleaning the table. pick up the black bowl from table center and place it on the plate?
+Out:",False,220,5e72e06b4a5fcf539ace54b10625739c730aaf8a31145b1c2b0aa22e47a22367,6c4a90fa116d646d47135c7371b5af6846b91e890cd27bda94b26ce8e193b9e3
+2,8,direct,pick up the black bowl from table center and place it on the plate,"In: What action should the robot take to pick up the black bowl from table center and place it on the plate?
+Out:",False,220,5e72e06b4a5fcf539ace54b10625739c730aaf8a31145b1c2b0aa22e47a22367,6c4a90fa116d646d47135c7371b5af6846b91e890cd27bda94b26ce8e193b9e3
+2,8,indirect,I'd like the black bowl from the center of the table to end up on the plate.,"In: What action should the robot take to i'd like the black bowl from the center of the table to end up on the plate?
+Out:",False,220,5e72e06b4a5fcf539ace54b10625739c730aaf8a31145b1c2b0aa22e47a22367,6c4a90fa116d646d47135c7371b5af6846b91e890cd27bda94b26ce8e193b9e3
+2,8,tidy,I'm cleaning the table. Could you tidy up the plate and the black bowl from the center of the table?,"In: What action should the robot take to i'm cleaning the table. could you tidy up the plate and the black bowl from the center of the table?
+Out:",False,220,5e72e06b4a5fcf539ace54b10625739c730aaf8a31145b1c2b0aa22e47a22367,6c4a90fa116d646d47135c7371b5af6846b91e890cd27bda94b26ce8e193b9e3
+2,9,context_direct,I'm cleaning the table. pick up the black bowl from table center and place it on the plate,"In: What action should the robot take to i'm cleaning the table. pick up the black bowl from table center and place it on the plate?
+Out:",True,104,78ef08474af887c4d3ef0c3f10962a08f6521ef6bb2bbd5ea0af4253af945bd8,750a8a8b2b39e1d4f031c2767312563f3453c5dce2158f821a393876f2959762
+2,9,direct,pick up the black bowl from table center and place it on the plate,"In: What action should the robot take to pick up the black bowl from table center and place it on the plate?
+Out:",False,220,78ef08474af887c4d3ef0c3f10962a08f6521ef6bb2bbd5ea0af4253af945bd8,750a8a8b2b39e1d4f031c2767312563f3453c5dce2158f821a393876f2959762
+2,9,indirect,I'd like the black bowl from the center of the table to end up on the plate.,"In: What action should the robot take to i'd like the black bowl from the center of the table to end up on the plate?
+Out:",False,220,78ef08474af887c4d3ef0c3f10962a08f6521ef6bb2bbd5ea0af4253af945bd8,750a8a8b2b39e1d4f031c2767312563f3453c5dce2158f821a393876f2959762
+2,9,tidy,I'm cleaning the table. Could you tidy up the plate and the black bowl from the center of the table?,"In: What action should the robot take to i'm cleaning the table. could you tidy up the plate and the black bowl from the center of the table?
+Out:",False,220,78ef08474af887c4d3ef0c3f10962a08f6521ef6bb2bbd5ea0af4253af945bd8,750a8a8b2b39e1d4f031c2767312563f3453c5dce2158f821a393876f2959762

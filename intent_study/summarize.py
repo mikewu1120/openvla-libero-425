@@ -28,7 +28,7 @@ def load_cases(protocol, root, protocol_digest):
             raise ValueError(f"Instruction disagrees with frozen protocol: {path}")
         if row.get("protocol_sha256") != protocol_digest:
             raise ValueError(f"Protocol digest mismatch: {path}")
-        if type(row["success"]) is not bool or not (1 <= row["steps"] <= protocol["max_action_steps"]):
+        if type(row["bowl_on_plate"]) is not bool or row["bowl_on_plate"] is not row["success"] or not (1 <= row["steps"] <= protocol["max_action_steps"]):
             raise ValueError(f"Invalid simulator outcome or step count: {path}")
         image = row["initial_image_sha256"]
         if not image or images.setdefault((task, state), image) != image:
@@ -47,7 +47,7 @@ def percentile(values, fraction):
 def paired_contrast(cases, blocks, left, right, complete):
     task_diffs = defaultdict(list)
     for task, state in blocks:
-        task_diffs[task].append(int(cases[task, state, left]["success"]) - int(cases[task, state, right]["success"]))
+        task_diffs[task].append(int(cases[task, state, left]["bowl_on_plate"]) - int(cases[task, state, right]["bowl_on_plate"]))
     diff = [item for items in task_diffs.values() for item in items]
     n = len(diff)
     counts = Counter(diff)
@@ -85,7 +85,7 @@ def summarize(protocol, cases, digest):
     rates = []
     for task in [None, *task_ids]:
         for condition in conditions:
-            outcomes = [row["success"] for (t, _, c), row in cases.items() if c == condition and (task is None or t == task)]
+            outcomes = [row["bowl_on_plate"] for (t, _, c), row in cases.items() if c == condition and (task is None or t == task)]
             n = len(outcomes)
             rates.append({
                 "task": "all" if task is None else task,
@@ -124,7 +124,7 @@ def main():
     if args.out:
         args.out.mkdir(parents=True, exist_ok=True)
         (args.out / "summary.json").write_text(output, encoding="utf-8")
-        fields = ["task_id", "initial_state_index", "condition", "instruction", "success", "steps", "initial_image_sha256"]
+        fields = ["task_id", "initial_state_index", "condition", "instruction", "prompt", "bowl_on_plate", "steps", "initial_image_sha256", "initial_sim_state_sha256"]
         with (args.out / "episodes.csv").open("w", newline="", encoding="utf-8") as stream:
             writer = csv.DictWriter(stream, fieldnames=fields, extrasaction="ignore")
             writer.writeheader()

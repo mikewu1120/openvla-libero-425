@@ -1,0 +1,3 @@
+results/.worker.lock
+results/*/partial.mp4
+results/*/*.tmp.json

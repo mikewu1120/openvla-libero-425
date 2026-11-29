@@ -1,0 +1,2 @@
+ratings_masked.csv text eol=lf
+analysis/paired_replay.csv text eol=crlf

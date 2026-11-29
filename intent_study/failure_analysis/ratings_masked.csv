@@ -1,0 +1,25 @@
+clip_id,target_lift,visual_observation
+R01,no_clear_lift,Target stays visible beside ramekin while the gripper moves over the plate.
+R02,clear_lift,Left bowl rises with gripper and travels to plate.
+R03,clear_lift,Gripper carries bowl away from spot beside ramekin toward plate.
+R04,no_clear_lift,Target wobbles near the ramekin during an approach then stays behind when the arm withdraws.
+R05,clear_lift,Front bowl travels with gripper from between ramekin and plate.
+R06,clear_lift,Left bowl rises relative to ramekin then travels with jaws.
+R07,clear_lift,Left bowl leaves its initial location and travels with gripper to plate.
+R08,no_clear_lift,Left target remains beside ramekin as empty gripper moves around plate.
+R09,clear_lift,Left bowl rises in the jaws then travels toward plate.
+R10,clear_lift,Center bowl rises and travels left with gripper.
+R11,no_clear_lift,Gripper reaches left bowl then leaves visibly empty with bowl still near starting point.
+R12,clear_lift,Left bowl visibly tilts and rises with gripper then travels to plate.
+R13,no_clear_lift,Target stays beside ramekin while gripper moves over plate.
+R14,no_clear_lift,Left bowl remains in place as the gripper moves to plate.
+R15,clear_lift,Front bowl rises with gripper then travels toward plate.
+R16,no_clear_lift,Left target stays put while the gripper approaches the plate and other objects further right.
+R17,uncertain_occlusion,Forearm obscures target during approach and departure; no sustained bowl transport visible.
+R18,no_clear_lift,Center bowl is nudged and stays in the center as the gripper leaves for plate.
+R19,clear_lift,Left bowl rises with gripper and moves above the plate.
+R20,uncertain_occlusion,Gripper crosses the target and its position is obscured through much of the move.
+R21,clear_lift,Target between ramekin and plate rises and travels with gripper toward plate.
+R22,no_clear_lift,Left bowl rocks or tilts at contact then remains behind while gripper moves toward plate.
+R23,uncertain_occlusion,Gripper repeatedly masks the target soon after approaching and while hovering near the plate.
+R24,clear_lift,Left target bowl rises near ramekin and travels toward plate with gripper.

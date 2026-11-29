@@ -1,0 +1,53 @@
+{
+  "round1_source_sha256": "6bf7d85f89629836833fec4981b0b562f1a9e88fe432e30b729a5cd1c3e39b0e",
+  "historical_prompts_matched": {
+    "A1_task0": 10,
+    "A1_task1": 10,
+    "A1_task2": 10,
+    "A2_task0": 10,
+    "A2_task1": 10,
+    "A2_task2": 10,
+    "A3_task1": 10,
+    "A4_task1": 10
+  },
+  "counts": {
+    "A": 80,
+    "B": 90,
+    "C": 90
+  },
+  "tasks": [
+    {
+      "A1": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "A2": "I'd like the black bowl between the plate and the ramekin to end up on the plate.",
+      "B3": "pick up the black bowl next to the ramekin and place it on the plate",
+      "C2": "make the black bowl between the plate and the ramekin end up on the plate."
+    },
+    {
+      "A1": "pick up the black bowl next to the ramekin and place it on the plate",
+      "A2": "I'd like the black bowl next to the ramekin to end up on the plate.",
+      "B3": "pick up the black bowl next to the cookie box and place it on the plate",
+      "C2": "make the black bowl next to the ramekin end up on the plate."
+    },
+    {
+      "A1": "pick up the black bowl from table center and place it on the plate",
+      "A2": "I'd like the black bowl from the center of the table to end up on the plate.",
+      "B3": "pick up the black bowl next to the plate and place it on the plate",
+      "C2": "make the black bowl from the center of the table end up on the plate."
+    }
+  ],
+  "b1": {
+    "raw_instruction_length": 0,
+    "prompt": "In: What action should the robot take to ?\nOut:",
+    "processor_input_ids_shape": [
+      1,
+      14
+    ],
+    "processor_pixels_shape": [
+      1,
+      6,
+      224,
+      224
+    ],
+    "policy_calls": 0
+  }
+}

@@ -1,0 +1,9 @@
+*.lock
+*.partial*
+__pycache__/
+logs/
+.scratch/
+scene/.*-cache/
+results/**/partial.*
+results/**/.partial*/
+results/**/.stage*/

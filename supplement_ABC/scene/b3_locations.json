@@ -1,0 +1,63 @@
+{
+  "between_plate_ramekin": {
+    "b3_location": "next to the ramekin",
+    "anchor": "glazed_rim_porcelain_ramekin_1",
+    "states_verified": 10,
+    "other_nearer_than_target_count": 7,
+    "other_not_nearer_start_ids": [
+      1,
+      2,
+      8
+    ],
+    "other_to_anchor_xy_cm": [
+      10.40014,
+      14.38554
+    ],
+    "target_to_anchor_xy_cm": [
+      9.32875,
+      16.63938
+    ],
+    "other_outside_region_cm": [
+      0,
+      0.48643
+    ]
+  },
+  "next_to_ramekin": {
+    "b3_location": "next to the cookie box",
+    "anchor": "cookies_1",
+    "states_verified": 10,
+    "other_nearer_than_target_count": 10,
+    "other_not_nearer_start_ids": [],
+    "other_to_anchor_xy_cm": [
+      10.14295,
+      14.26921
+    ],
+    "target_to_anchor_xy_cm": [
+      36.88652,
+      38.60945
+    ],
+    "other_outside_region_cm": [
+      0,
+      0.49828
+    ]
+  },
+  "table_center": {
+    "b3_location": "next to the plate",
+    "anchor": "plate_1",
+    "states_verified": 10,
+    "other_nearer_than_target_count": 10,
+    "other_not_nearer_start_ids": [],
+    "other_to_anchor_xy_cm": [
+      12.13598,
+      17.76501
+    ],
+    "target_to_anchor_xy_cm": [
+      22.38567,
+      25.60755
+    ],
+    "other_outside_region_cm": [
+      0,
+      2.66907
+    ]
+  }
+}

@@ -15,5 +15,6 @@ $py = 'D:\openvla425-runtime\venv\Scripts\python.exe'
 & $py -B supplement_ABC/run.py --part A --dry-run
 & $py -B -u supplement_ABC/run.py --part A
 & $py -B supplement_ABC/analyze_A.py
+& $py -B supplement_ABC/diagnose_actions.py
 & $py -B supplement_ABC/environment.py verify
 ```

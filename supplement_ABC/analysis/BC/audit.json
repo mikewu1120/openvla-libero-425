@@ -1,0 +1,120 @@
+{
+  "status": "verified",
+  "evaluated_records": 180,
+  "paired_A_controls": 60,
+  "steps_checked": 32589,
+  "decoded_frames_checked": 32769,
+  "worker_log_entries": {
+    "START": 180,
+    "DONE": 180
+  },
+  "historical_files_unchanged": 549,
+  "protected_files_unchanged": 266,
+  "pre_BC_manifest_sha256": "9a7d867b2e4cc30dbd7fbb5f190b04f801c8629f199a46f00a9785f471fe7ef6",
+  "runtime_packages_matching_A": 108,
+  "BC_checkout_at_launch": "c790217ab2e1a8aed42c19f95667676034cd1537",
+  "success_counts_by_task": {
+    "B1": {
+      "0": 2,
+      "1": 0,
+      "2": 0
+    },
+    "B2": {
+      "0": 1,
+      "1": 0,
+      "2": 0
+    },
+    "B3": {
+      "0": 2,
+      "1": 0,
+      "2": 0
+    },
+    "C1": {
+      "0": 8,
+      "1": 8,
+      "2": 8
+    },
+    "C2": {
+      "0": 6,
+      "1": 2,
+      "2": 6
+    },
+    "C3": {
+      "0": 7,
+      "1": 5,
+      "2": 7
+    },
+    "A1": {
+      "0": 10,
+      "1": 9,
+      "2": 6
+    },
+    "A2": {
+      "0": 7,
+      "1": 1,
+      "2": 5
+    }
+  },
+  "b3_ever": {
+    "unflagged": {
+      "neither": 12,
+      "original_only": 1,
+      "other_only": 14
+    },
+    "all": {
+      "neither": 14,
+      "original_only": 2,
+      "other_only": 14
+    },
+    "flagged": {
+      "original_only": 1,
+      "neither": 2
+    }
+  },
+  "b3_flagged_cases": [
+    {
+      "task": 0,
+      "state": 1,
+      "outcome_ever": "original_only",
+      "other_final": false
+    },
+    {
+      "task": 0,
+      "state": 2,
+      "outcome_ever": "neither",
+      "other_final": false
+    },
+    {
+      "task": 0,
+      "state": 8,
+      "outcome_ever": "neither",
+      "other_final": false
+    }
+  ],
+  "four_planned_paired_contrasts": {
+    "C0-C3": {
+      "left_only": 7,
+      "right_only": 1,
+      "exact": 0.0703125,
+      "holm": 0.2109375
+    },
+    "C2-C4": {
+      "left_only": 4,
+      "right_only": 3,
+      "exact": 1.0,
+      "holm": 1.0
+    },
+    "C0-C2": {
+      "left_only": 12,
+      "right_only": 1,
+      "exact": 0.00341796875,
+      "holm": 0.013671875
+    },
+    "C0-C1": {
+      "left_only": 4,
+      "right_only": 3,
+      "exact": 1.0,
+      "holm": 1.0
+    }
+  }
+}

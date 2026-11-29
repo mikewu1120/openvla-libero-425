@@ -2,6 +2,8 @@
 
 上一次实验里，指定的黑碗被放到盘子上的次数是直接命令 25/30、愿望句 13/30。新实验检验这 40 个百分点的差距，在把用户原话和模型要回答的问题分开后有多大变化。它使用已经在本机跑过的同一个 LIBERO-Spatial 模型。
 
+[实验结果和图表](analysis/README.md) · [30 个起点的配对数据](analysis/paired_scenes.csv) · [上一轮 12 对分歧轨迹的失败阶段](../intent_study/failure_analysis/README.md)
+
 ## 实验设计
 
 | 给模型的输入形式 | 直接命令 | 愿望句 |
@@ -43,6 +45,7 @@ $py = 'D:\openvla425-runtime\venv\Scripts\python.exe'
 ```powershell
 & $py template_study/run.py
 & $py template_study/design.py --analyze
+& $py template_study/report.py
 ```
 
 跑完后，`analysis/summary.json` 给出四格结果和配对区间，`analysis/paired_scenes.csv` 每一行对应同一起点的四个结果，`results/` 保存每次的录像、动作和完整提示。

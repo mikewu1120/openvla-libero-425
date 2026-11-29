@@ -12,6 +12,8 @@ if not "%~1"=="" goto usage
 if errorlevel 1 goto failed
 "%VLA_PY%" -u template_study\design.py --analyze
 if errorlevel 1 goto failed
+"%VLA_PY%" -u template_study\report.py
+if errorlevel 1 goto failed
 echo Completed. See template_study\analysis for the paired comparison.
 pause
 exit /b 0

@@ -1,0 +1,112 @@
+{
+  "status": "complete",
+  "paired_scenes": 30,
+  "cells": {
+    "original_direct": {
+      "on_plate": 25,
+      "trials": 30
+    },
+    "original_indirect": {
+      "on_plate": 13,
+      "trials": 30
+    },
+    "new_direct": {
+      "on_plate": 19,
+      "trials": 30
+    },
+    "new_indirect": {
+      "on_plate": 11,
+      "trials": 30
+    }
+  },
+  "by_task": {
+    "0": {
+      "original_direct": {
+        "on_plate": 10,
+        "trials": 10
+      },
+      "original_indirect": {
+        "on_plate": 7,
+        "trials": 10
+      },
+      "new_direct": {
+        "on_plate": 9,
+        "trials": 10
+      },
+      "new_indirect": {
+        "on_plate": 7,
+        "trials": 10
+      }
+    },
+    "1": {
+      "original_direct": {
+        "on_plate": 9,
+        "trials": 10
+      },
+      "original_indirect": {
+        "on_plate": 1,
+        "trials": 10
+      },
+      "new_direct": {
+        "on_plate": 2,
+        "trials": 10
+      },
+      "new_indirect": {
+        "on_plate": 0,
+        "trials": 10
+      }
+    },
+    "2": {
+      "original_direct": {
+        "on_plate": 6,
+        "trials": 10
+      },
+      "original_indirect": {
+        "on_plate": 5,
+        "trials": 10
+      },
+      "new_direct": {
+        "on_plate": 8,
+        "trials": 10
+      },
+      "new_indirect": {
+        "on_plate": 4,
+        "trials": 10
+      }
+    }
+  },
+  "effects": {
+    "direct_change": {
+      "delta_pp": -20.0,
+      "ci95_pp": [
+        -36.667,
+        -3.333
+      ],
+      "positive_scenes": 3,
+      "negative_scenes": 9,
+      "unchanged_scenes": 18
+    },
+    "indirect_change": {
+      "delta_pp": -6.667,
+      "ci95_pp": [
+        -20.0,
+        6.667
+      ],
+      "positive_scenes": 1,
+      "negative_scenes": 3,
+      "unchanged_scenes": 26
+    },
+    "gap_narrowing": {
+      "delta_pp": 13.333,
+      "ci95_pp": [
+        -3.333,
+        30.0
+      ],
+      "positive_scenes": 8,
+      "negative_scenes": 4,
+      "unchanged_scenes": 18
+    }
+  },
+  "interval_method": "5000 paired bootstrap draws stratified by the three fixed tasks; empirical 2.5% and 97.5% quantiles, seed 7.",
+  "gap_narrowing": "(new_indirect - original_indirect) - (new_direct - original_direct), in percentage points; positive means the direct advantage decreased."
+}

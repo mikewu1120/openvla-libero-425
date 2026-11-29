@@ -1,0 +1,43 @@
+{
+  "task_id": 0,
+  "initial_state_index": 8,
+  "condition": "direct",
+  "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+  "task_label": "between",
+  "initial_image_sha256": "d7499ea5e58526cebda77b26a4e3a15baf668c56e4ef486ecd44fa4bd8c53704",
+  "initial_sim_state_sha256": "4bb3e3bb583bbeb538a331078c0a1658d55d99c5e48e15e14c13a37cb9f53c7a",
+  "base_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+  "model": "base",
+  "suite": "libero_spatial",
+  "endpoint": "designated_bowl_on_plate",
+  "model_seed": 7,
+  "environment_seed": 0,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "versions": {
+    "torch": "2.7.1+cu128",
+    "transformers": "4.40.1",
+    "bitsandbytes": "0.48.2",
+    "robosuite": "1.4.1",
+    "mujoco": "3.1.6"
+  },
+  "evaluator_sha256": "009d37e76421466dfb986e1589adc389c70d2270904e95a3e2f4b99cee732641",
+  "design_sha256": "69f52a32929a9024acdbacd7f9d70569c94ae9db50a746ffa0958462642c6a49",
+  "policy_code_sha256": "86d439f992c9e4532033305dacba2abeb2ed5d76feffec4ba5912b2a819a185b",
+  "template_id": "instruction_then_question",
+  "baseline_protocol_sha256": "08c7b8d93391c927010065f2a3aca28cc5ccdea2bcbdc17556cf91a5dc219c14",
+  "baseline_evaluator_sha256": "8a583e55e341b34103eade72ecae076b9f004b14e4cc92005a172be9ef0d6688",
+  "prompt": "In: Instruction: pick up the black bowl between the plate and the ramekin and place it on the plate\nWhat action should the robot take?\nOut:",
+  "status": "complete",
+  "bowl_on_plate": true,
+  "success": true,
+  "steps": 79,
+  "video": "video.mp4",
+  "video_fps": 20,
+  "video_resolution": [
+    256,
+    256
+  ],
+  "timebase": "simulation time",
+  "peak_torch_allocated_gib": 4.731318950653076,
+  "wall_seconds": 35.82
+}

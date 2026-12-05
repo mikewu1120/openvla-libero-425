@@ -1,0 +1,12 @@
+{
+  "unique_successful_episodes": 14,
+  "unique_frames": 9273,
+  "unique_frames_by_split": {
+    "train": 7296,
+    "validation": 1977
+  },
+  "duplicate_initial_states": false,
+  "action_encoding": "OSC executed action; stored gripper closed=1, open=0; existing trainer inverts to OpenVLA convention",
+  "images": "existing official-style JPEG/resize/center-crop preprocessing",
+  "protocol_sha256": "f270c9a4247c9d4d189b04f0a071f21f0345784009cf768d7bfef5d71efa5622"
+}

@@ -1,0 +1,80 @@
+{
+  "all_equal": false,
+  "tested_images": 45,
+  "batch_size": 5,
+  "cases": [
+    {
+      "task_id": 0,
+      "variant": "original",
+      "equal": false,
+      "max_difference": 0.04813445222144033,
+      "serial_seconds": 2.7265188000019407,
+      "batch_seconds": 0.9592048000049544
+    },
+    {
+      "task_id": 0,
+      "variant": "paraphrase_1",
+      "equal": false,
+      "max_difference": 0.03158823427032023,
+      "serial_seconds": 2.107854600006249,
+      "batch_seconds": 0.9543793999910122
+    },
+    {
+      "task_id": 0,
+      "variant": "paraphrase_2",
+      "equal": true,
+      "max_difference": 0.0,
+      "serial_seconds": 2.1034166000026744,
+      "batch_seconds": 0.9550402000022586
+    },
+    {
+      "task_id": 1,
+      "variant": "original",
+      "equal": true,
+      "max_difference": 0.0,
+      "serial_seconds": 2.0967373000021325,
+      "batch_seconds": 0.9590957000036724
+    },
+    {
+      "task_id": 1,
+      "variant": "paraphrase_1",
+      "equal": true,
+      "max_difference": 0.0,
+      "serial_seconds": 2.0933904999983497,
+      "batch_seconds": 0.968942599996808
+    },
+    {
+      "task_id": 1,
+      "variant": "paraphrase_2",
+      "equal": false,
+      "max_difference": 0.036659663798762177,
+      "serial_seconds": 2.0735476999980165,
+      "batch_seconds": 0.9517079000070225
+    },
+    {
+      "task_id": 2,
+      "variant": "original",
+      "equal": true,
+      "max_difference": 0.0,
+      "serial_seconds": 2.0956019000004744,
+      "batch_seconds": 0.9487383000086993
+    },
+    {
+      "task_id": 2,
+      "variant": "paraphrase_1",
+      "equal": true,
+      "max_difference": 0.0,
+      "serial_seconds": 2.0988409999990836,
+      "batch_seconds": 0.9507585000101244
+    },
+    {
+      "task_id": 2,
+      "variant": "paraphrase_2",
+      "equal": false,
+      "max_difference": 0.4032563017863855,
+      "serial_seconds": 2.130741600005422,
+      "batch_seconds": 0.9786252999911085
+    }
+  ],
+  "peak_allocated_gib": 6.1000776290893555
+}

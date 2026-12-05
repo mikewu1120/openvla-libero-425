@@ -1,0 +1,27 @@
+{
+  "model": "trained",
+  "seed": 1000,
+  "variant": "empty",
+  "instruction": "",
+  "success": false,
+  "steps": 800,
+  "wall_seconds": 444.75721079995856,
+  "initial_state_sha256": "a8e37e162aaaf30ebbbaa986611ca8d4db368ff43902f6b3372fcdd5e100bc33",
+  "initial_image_sha256": "bb3df6ed3fd4fbc6aef61620279875ca3598b055da963977101a64e21172ceda",
+  "final": {
+    "plate_1": {
+      "contained": false,
+      "held": false,
+      "speed": 2.3697054868022535e-14
+    },
+    "akita_black_bowl_1": {
+      "contained": false,
+      "held": false,
+      "speed": 2.3406365733114616e-14
+    },
+    "complete": false
+  },
+  "video": "video.mp4",
+  "timebase": "20 fps simulation time, not inference wall time",
+  "protocol_sha256": "f270c9a4247c9d4d189b04f0a071f21f0345784009cf768d7bfef5d71efa5622"
+}

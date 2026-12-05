@@ -1,149 +1,91 @@
-# Language Robustness in OpenVLA (LIBERO-Spatial · 12 GB RTX 4080 Laptop)
+# Language Robustness and Task Execution in OpenVLA
 
-Local reproduction, QLoRA fine-tuning, and language-paraphrase robustness evaluation of **OpenVLA-7B** on **LIBERO-Spatial** using a single 12 GB consumer GPU (RTX 4080 Laptop GPU).
+**Mike · STATS 425 final project · RTX 4080 Laptop GPU (12,282 MiB VRAM)**
 
-> **Note:** Detailed Chinese setup and training logs are also available in [README_复现.md](README_复现.md) and [README_训练.md](README_训练.md).
+The final project contains **270 paired LIBERO-Spatial rollouts and 24 custom cleanup trials**, comparing familiar-task paraphrases and explicit dish collection with “clean the table.” All results are local simulation results.
 
----
+## Final deliverables
 
-## Presentation, Report & Interactive Results
+- [Final report: five body pages plus references](final_project/OpenVLA_Final_Report.pdf)
+- [Editable PowerPoint: 16 slides, two embedded videos](final_project/OpenVLA_Final.pptx)
+- [Static slide PDF: 16 pages](final_project/OpenVLA_Slides.pdf)
+- [Browser presentation](https://mikewu1120.github.io/openvla-libero-425/final_project/presentation.html)
+- [English speaker notes](https://mikewu1120.github.io/openvla-libero-425/final_project/speaker_notes.html)
+- [Familiar-task results and all 270 videos](https://mikewu1120.github.io/openvla-libero-425/final_project/index.html)
+- [Cleanup results and all 24 videos](https://mikewu1120.github.io/openvla-libero-425/cleanup_experiment/results.html)
+- [Cleanup comparison video](final_project/demos/cleanup_comparison.mp4)
 
-- **Online Slide Deck (GitHub Pages):** https://mikewu1120.github.io/openvla-libero-425/final_project/presentation.html
-- **Interactive Results & Rollout Videos (GitHub Pages):** https://mikewu1120.github.io/openvla-libero-425/final_project/index.html
-- **View Slides PDF in GitHub:** [OpenVLA_Slides.pdf](final_project/OpenVLA_Slides.pdf) · **Download PPTX:** [OpenVLA_Final.pptx](final_project/OpenVLA_Final.pptx) · **Report PDF:** [OpenVLA_Report.pdf](final_project/OpenVLA_Report.pdf)
+Main slides are 1–13; appendix slides are 14–16. Video demonstrations are on slides 8 and 12. The notes target approximately ten minutes (planned, not measured). The slide PDF is a static image export. Native PowerPoint playback has not been verified; the MP4 files were decoded successfully.
 
-[![OpenVLA Final Presentation Slide 1](final_project/slides/slide-01.png)](https://mikewu1120.github.io/openvla-libero-425/final_project/presentation.html)
+## Measured results
 
----
+| Model | Original | P1 | P2 | Total | Robustness gap |
+|---|---:|---:|---:|---:|---:|
+| Official Spatial checkpoint | 22/30 | 15/30 | 18/30 | 55/90 | 18.3 pp |
+| Original-only adapter | 24/30 | 19/30 | 18/30 | 61/90 | 18.3 pp |
+| Exploratory augmented adapter | 26/30 | 19/30 | 24/30 | 69/90 | 15.0 pp |
 
-## Key Results Summary
+Gap = original success minus mean paraphrase success. Original-only adaptation raises aggregate success without reducing the observed gap. Augmentation's gap change is −3.3 points relative to original-only training, with a 95% paired bootstrap interval of [−13.3, 6.7]. This does not establish a gap reduction; augmentation reused evaluation cases.
 
-Across **270 simulation rollouts** (3 LIBERO-Spatial tasks × 10 paired initial states × 3 instruction phrasings × 3 models):
+In cleanup, **both models score 0/3 for every condition**: explicit collection, trained “clean the table,” unseen “clear the dishes from the table,” and empty task text. Sampled validation action-token accuracy increases from **25.6% to 79.2%**, but complete success remains **0/12 to 0/12**. The explicit condition also fails, so the experiment cannot isolate language comprehension or establish an advantage of explicit wording. The explicit request specifies a goal, not a step-by-step planner.
 
-| Model | Original | Paraphrase 1 (P1) | Paraphrase 2 (P2) | Gap (Original − Mean P1/P2) |
-|---|---:|---:|---:|---:|
-| Base (`openvla-7b-finetuned-libero-spatial`) | 73.3% | 50.0% | 60.0% | 18.3 pp |
-| Original-Only QLoRA (`qlora_language_3tasks`) | 80.0% | 63.3% | 60.0% | 18.3 pp |
-| Paraphrase-Augmented QLoRA (`qlora_language_augmented`) | 86.7% | 63.3% | 80.0% | 15.0 pp |
+## Environment
 
-- Compared with original-only QLoRA, the exploratory augmented QLoRA run shifts the original-vs-paraphrase gap by **−3.3 pp** (95% paired CI: **[−13.3, +6.7] pp**, which includes zero).
-- Open [final_project/index.html](final_project/index.html) for the interactive results & rollout video viewer, [final_project/OpenVLA_Report.pdf](final_project/OpenVLA_Report.pdf) for the written report, and [final_project/presentation.html](final_project/presentation.html) / [final_project/OpenVLA_Final.pptx](final_project/OpenVLA_Final.pptx) for the slides.
+Native Windows; Python 3.10; PyTorch 2.5.1+cu121; Transformers 4.40.1; bitsandbytes 0.46.1; PEFT 0.11.1; MuJoCo 3.1.6; robosuite 1.4.1. See [the pinned dependencies](requirements-windows.lock.txt).
 
----
+Each adapter starts independently from `openvla/openvla-7b-finetuned-libero-spatial`. Frozen NF4 weights, bfloat16 compute, SDPA, rank-8 query/value adapters, alpha 16, 4,194,304 trainable parameters, batch 1, accumulation 4, learning rate 1e-4, gradient checkpointing, seed 7, and 300 updates. Peak PyTorch allocated memory is approximately 5.50–5.51 GiB, not total GPU occupancy. Each recorded training run takes approximately 19 minutes.
 
-## Repository Contents
+## Repository map
 
-- `run_libero_4080.py` — 4-bit NF4 OpenVLA inference & LIBERO-Spatial simulation runner (`--sim-only`, `--adapter`, `--task-id`, etc.)
-- `train_qlora_4080.py` — Reproducible QLoRA training script (`r=8`, `alpha=16`, `q_proj`/`v_proj`, batch=1, grad accum=4, NF4 + SDPA + gradient checkpointing)
-- `download_model.py` — Resumable, SHA256-verified downloader for `openvla/openvla-7b-finetuned-libero-spatial`
-- `prepare_training_data.py` — Extracts single-task `.npz` demonstrations from verified RLDS shards
-- `apply_windows_fixes.py` — Applies `robosuite==1.4.1` DLL/GLFW fixes and LIBERO `env_wrapper.py` reset exception fix on Windows
-- `requirements-windows.lock.txt` — Pinned Python 3.10 dependency lockfile
-- `datasets/` — Pre-extracted `.npz` training & validation episodes ready for QLoRA training:
-  - `datasets/training_subset/` — Task 0 subset (5 train / 2 val trajectories; 738 frames)
-  - `datasets/language_experiment/` — Balanced 3-task subset (10 train / 2 val trajectories per task; 3,467 train / 803 val frames)
-- `training_runs/` — Saved LoRA adapters (`adapter_model.safetensors`), `metrics.jsonl`, `summary.json`, and training logs/plots
-- `results/` — Smoke-test simulation rollout videos, action traces, and summaries
-- `final_project/` — Complete presentation & report package (`index.html`, `presentation.html`, `OpenVLA_Final.pptx`, `OpenVLA_Slides.pdf`, `OpenVLA_Report.pdf`, `demos/`, `videos/`, `data/`, and `source.zip` containing `language_experiment/` and `improvement/` evaluation/augmentation scripts)
-- `openvla/` & `LIBERO/` — Git submodules pinned to upstream commits `c8f03f48af692657d3060c19588038c7220e9af9` and `8f1084e3132a39270c3a13ebe37270a43ece2a01`
+- `final_project/`: final report, slides, notes, figures, comparison videos, 270 rollout videos, and original-study evidence.
+- `cleanup_experiment/`: task/collection/evaluation source, accepted demonstration arrays, all collection-attempt records including failures, adapter/logs, and 24 evaluation records/videos.
+- `language_experiment/`: original paired-study source and recorded summaries restored from the existing source archive.
+- `improvement/`: relevant paraphrase-augmentation source and summaries; this is part of the final language study.
+- `datasets/language_experiment/`: 30 training and six validation trajectories, 3,467/803 frames.
+- `datasets/training_subset/raw/`: upstream shard metadata still used by final data preparation.
+- `training_runs/qlora_language_3tasks/` and `training_runs/qlora_language_augmented/`: final language adapters and training records.
+- `tools/report/`: final PDF report generator (ReportLab and pypdf).
+- `openvla/` and `LIBERO/`: upstream submodules pinned to recorded commits.
 
-### Excluded Large Files (Not Stored in Git)
-The following files are excluded via `.gitignore` due to GitHub file/repo size limits and can be restored using the scripts below:
-- `.venv/` (~8.8 GB Python environment)
-- `models/openvla-7b-finetuned-libero-spatial/` (~14 GB base weights)
-- `datasets/training_subset/raw/*.tfrecord-*` (>100 MB raw RLDS shards; checksums preserved in `datasets/training_subset/raw/manifest.json`)
+Cleanup has 11 accepted training and three validation trajectories, containing 7,296/1,977 unique frames. Each trajectory is labeled with both primary prompts; this does not double the independent behavioral evidence. The basket is scaled uniformly by 1.6, and its generated asset is rebuilt for the current machine by `scene.py`.
 
----
+## Setup and reproduction
 
-## How to Reproduce & Train on These Datasets
-
-### 1. Clone Repository & Submodules
-```bash
+```powershell
 git clone --recurse-submodules https://github.com/mikewu1120/openvla-libero-425.git
 cd openvla-libero-425
-```
-If you already cloned without `--recurse-submodules`:
-```bash
-git submodule update --init --recursive
-```
-
-### 2. Set Up Python 3.10 Environment
-On Windows (PowerShell):
-```powershell
 py -3.10 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install --upgrade pip
 .\.venv\Scripts\python.exe -m pip install -r requirements-windows.lock.txt --extra-index-url https://download.pytorch.org/whl/cu121
 .\.venv\Scripts\python.exe apply_windows_fixes.py
-```
-> On Linux, `apply_windows_fixes.py` is a no-op for `robosuite`, and you should apply the 2-line fix in `LIBERO/libero/libero/envs/env_wrapper.py` (removing `finally: continue` under `except RandomizationError`) if needed.
-
-### 3. Download the Base 7B Checkpoint
-```powershell
 .\.venv\Scripts\python.exe download_model.py
 ```
-This downloads `openvla/openvla-7b-finetuned-libero-spatial` (revision `962318cec55ac10993ff0f5f43eda9a270b4c873`) into `models/openvla-7b-finetuned-libero-spatial/` with byte-range resume and SHA256 verification.
 
-### 4. Prepare or Use the Training Datasets
-The preprocessed `.npz` episodes are **already included** in `datasets/training_subset/` and `datasets/language_experiment/`, so you can skip straight to Step 5 unless you want to rebuild them from scratch.
+Base weights, virtual environments, caches, and large upstream raw TFRecord shards are excluded. Preprocessed demonstration arrays and all three final adapters are included. Historical JSON paths preserve the original machine provenance.
 
-To rebuild from raw `openvla/modified_libero_rlds` shards (revision `6ce6aaaaabdbe590b1eef5cd29c0d33f14a08551`):
-- **Single-task subset** (requires downloading shards `00000` and `00001` listed in `datasets/training_subset/raw/manifest.json` into `datasets/training_subset/raw/`):
-  ```powershell
-  .\.venv\Scripts\python.exe prepare_training_data.py
-  ```
-- **3-task language experiment subset** (automatically downloads & verifies required shards):
-  Unzip `final_project/source.zip` into the project root to restore `language_experiment/` and `improvement/`, then run:
-  ```powershell
-  .\.venv\Scripts\python.exe language_experiment\prepare_data.py
-  ```
+Train an additional original-only adapter in a new directory:
 
-### 5. Run QLoRA Training
-> `train_qlora_4080.py` requires CUDA with at least **8 GiB free VRAM** and refuses to overwrite an existing `--output` directory. Peak PyTorch allocation during training is ~5.51 GiB.
+```powershell
+.\.venv\Scripts\python.exe train_qlora_4080.py --steps 300 --data datasets/language_experiment --output training_runs/reproduced_original
+```
 
-1. **Memory & backward-pass sanity probe (1 step):**
-   ```powershell
-   .\.venv\Scripts\python.exe -u train_qlora_4080.py --steps 1 --accumulation 1 --eval-frames 4 --output training_runs/memory_probe_new
-   ```
-2. **Single-task QLoRA (50 updates on `datasets/training_subset`):**
-   ```powershell
-   .\.venv\Scripts\python.exe -u train_qlora_4080.py --steps 50 --data datasets/training_subset --output training_runs/qlora_task0_new
-   ```
-3. **3-task QLoRA with original instructions (300 updates on `datasets/language_experiment`):**
-   ```powershell
-   .\.venv\Scripts\python.exe -u train_qlora_4080.py --steps 300 --data datasets/language_experiment --output training_runs/qlora_language_3tasks_new
-   ```
-4. **3-task QLoRA with paraphrase augmentation (300 updates):**
-   First extract `final_project/source.zip` into the project root (restoring `language_experiment/` and `improvement/`). Because `improvement/train_augmented.py` writes to `training_runs/qlora_language_augmented`, move or rename the existing folder if you want to re-run it:
-   ```powershell
-   .\.venv\Scripts\python.exe -u improvement\train_augmented.py
-   ```
+Recompute cleanup summaries from the included records (CPU analysis; writes derived summaries):
 
-### 6. Evaluate Trained Adapters in Simulation
-- **Simulation rendering check (no model weights needed):**
-  ```powershell
-  .\.venv\Scripts\python.exe -u run_libero_4080.py --sim-only --steps 10 --output results/simulation_check
-  ```
-- **Run base model on Task 0:**
-  ```powershell
-  .\.venv\Scripts\python.exe -u run_libero_4080.py --task-id 0 --episodes 1 --output results/base_task0
-  ```
-- **Run a trained LoRA adapter on Task 0:**
-  ```powershell
-  .\.venv\Scripts\python.exe -u run_libero_4080.py --adapter training_runs/qlora_task0/adapter --output results/qlora_task0_eval
-  ```
-- **Full 3-model × 3-task × 3-instruction evaluation & analysis** (after extracting `final_project/source.zip`):
-  ```powershell
-  .\.venv\Scripts\python.exe language_experiment\finish_run.py
-  .\.venv\Scripts\python.exe improvement\run_extension.py
-  .\.venv\Scripts\python.exe language_experiment\summarize.py
-  .\.venv\Scripts\python.exe improvement\analyze_extension.py
-  ```
+```powershell
+.\.venv\Scripts\python.exe cleanup_experiment/analyze.py
+```
 
----
+`cleanup_experiment/pipeline.py` records the completed collection → training → evaluation procedure. Do not run it over published evidence: training refuses to overwrite its output, and evaluation skips completed records. Use a separate output copy for a new run. The original-study and augmentation scripts are available directly, without extracting a source ZIP.
 
-## References & Upstream Sources
-- [OpenVLA Paper (arXiv:2406.09246)](2406.09246v3.pdf)
-- [OpenVLA Official Repository](https://github.com/openvla/openvla)
-- [OpenVLA LIBERO-Spatial Checkpoint](https://huggingface.co/openvla/openvla-7b-finetuned-libero-spatial)
-- [Modified LIBERO RLDS Dataset](https://huggingface.co/datasets/openvla/modified_libero_rlds)
-- [LIBERO Official Repository](https://github.com/Lifelong-Robot-Learning/LIBERO)
+Original per-step familiar-task state/action archives are absent from the current local project. The 270 videos, combined per-trial results, protocols, recorded pairing checks, and training records are preserved. Re-running the evaluators creates new trajectory archives. This synchronization did not perform new training or simulation.
+
+## Publication cleanup
+
+Superseded memory probes, single-task smoke-test outputs/adapters, duplicate single-task arrays, obsolete launchers/setup notes, the old report, and the outdated source ZIP were removed from the current GitHub tree. Local originals were preserved, and earlier versions remain in Git history. See [the change record](PUBLICATION_CHANGES.md) and [file checksums](publication_manifest.json).
+
+## Sources
+
+- [OpenVLA paper](https://proceedings.mlr.press/v270/kim25c.html) and [official code](https://github.com/openvla/openvla)
+- [LIBERO](https://github.com/Lifelong-Robot-Learning/LIBERO)
+- [QLoRA](https://arxiv.org/abs/2305.14314)
+- [Official checkpoint](https://huggingface.co/openvla/openvla-7b-finetuned-libero-spatial)
+- [Modified LIBERO dataset](https://huggingface.co/datasets/openvla/modified_libero_rlds)

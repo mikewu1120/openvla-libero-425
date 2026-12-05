@@ -1,0 +1,239 @@
+{
+  "task": "collect the bowl and plate in the basket",
+  "validation_scope": "held out demonstrator layouts; one custom task, no generalization claim",
+  "episodes": [
+    {
+      "file": "training_100.npz",
+      "split": "train",
+      "instruction": "put the bowl and the plate into the basket",
+      "task_id": 0,
+      "seed": 100,
+      "steps": 662
+    },
+    {
+      "file": "training_100.npz",
+      "split": "train",
+      "instruction": "clean the table",
+      "task_id": 1,
+      "seed": 100,
+      "steps": 662
+    },
+    {
+      "file": "training_101.npz",
+      "split": "train",
+      "instruction": "put the bowl and the plate into the basket",
+      "task_id": 0,
+      "seed": 101,
+      "steps": 671
+    },
+    {
+      "file": "training_101.npz",
+      "split": "train",
+      "instruction": "clean the table",
+      "task_id": 1,
+      "seed": 101,
+      "steps": 671
+    },
+    {
+      "file": "training_102.npz",
+      "split": "train",
+      "instruction": "put the bowl and the plate into the basket",
+      "task_id": 0,
+      "seed": 102,
+      "steps": 661
+    },
+    {
+      "file": "training_102.npz",
+      "split": "train",
+      "instruction": "clean the table",
+      "task_id": 1,
+      "seed": 102,
+      "steps": 661
+    },
+    {
+      "file": "training_103.npz",
+      "split": "train",
+      "instruction": "put the bowl and the plate into the basket",
+      "task_id": 0,
+      "seed": 103,
+      "steps": 667
+    },
+    {
+      "file": "training_103.npz",
+      "split": "train",
+      "instruction": "clean the table",
+      "task_id": 1,
+      "seed": 103,
+      "steps": 667
+    },
+    {
+      "file": "training_105.npz",
+      "split": "train",
+      "instruction": "put the bowl and the plate into the basket",
+      "task_id": 0,
+      "seed": 105,
+      "steps": 663
+    },
+    {
+      "file": "training_105.npz",
+      "split": "train",
+      "instruction": "clean the table",
+      "task_id": 1,
+      "seed": 105,
+      "steps": 663
+    },
+    {
+      "file": "training_106.npz",
+      "split": "train",
+      "instruction": "put the bowl and the plate into the basket",
+      "task_id": 0,
+      "seed": 106,
+      "steps": 667
+    },
+    {
+      "file": "training_106.npz",
+      "split": "train",
+      "instruction": "clean the table",
+      "task_id": 1,
+      "seed": 106,
+      "steps": 667
+    },
+    {
+      "file": "training_107.npz",
+      "split": "train",
+      "instruction": "put the bowl and the plate into the basket",
+      "task_id": 0,
+      "seed": 107,
+      "steps": 667
+    },
+    {
+      "file": "training_107.npz",
+      "split": "train",
+      "instruction": "clean the table",
+      "task_id": 1,
+      "seed": 107,
+      "steps": 667
+    },
+    {
+      "file": "training_108.npz",
+      "split": "train",
+      "instruction": "put the bowl and the plate into the basket",
+      "task_id": 0,
+      "seed": 108,
+      "steps": 655
+    },
+    {
+      "file": "training_108.npz",
+      "split": "train",
+      "instruction": "clean the table",
+      "task_id": 1,
+      "seed": 108,
+      "steps": 655
+    },
+    {
+      "file": "training_109.npz",
+      "split": "train",
+      "instruction": "put the bowl and the plate into the basket",
+      "task_id": 0,
+      "seed": 109,
+      "steps": 657
+    },
+    {
+      "file": "training_109.npz",
+      "split": "train",
+      "instruction": "clean the table",
+      "task_id": 1,
+      "seed": 109,
+      "steps": 657
+    },
+    {
+      "file": "training_110.npz",
+      "split": "train",
+      "instruction": "put the bowl and the plate into the basket",
+      "task_id": 0,
+      "seed": 110,
+      "steps": 663
+    },
+    {
+      "file": "training_110.npz",
+      "split": "train",
+      "instruction": "clean the table",
+      "task_id": 1,
+      "seed": 110,
+      "steps": 663
+    },
+    {
+      "file": "training_111.npz",
+      "split": "train",
+      "instruction": "put the bowl and the plate into the basket",
+      "task_id": 0,
+      "seed": 111,
+      "steps": 663
+    },
+    {
+      "file": "training_111.npz",
+      "split": "train",
+      "instruction": "clean the table",
+      "task_id": 1,
+      "seed": 111,
+      "steps": 663
+    },
+    {
+      "file": "validation_200.npz",
+      "split": "validation",
+      "instruction": "put the bowl and the plate into the basket",
+      "task_id": 0,
+      "seed": 200,
+      "steps": 656
+    },
+    {
+      "file": "validation_200.npz",
+      "split": "validation",
+      "instruction": "clean the table",
+      "task_id": 1,
+      "seed": 200,
+      "steps": 656
+    },
+    {
+      "file": "validation_203.npz",
+      "split": "validation",
+      "instruction": "put the bowl and the plate into the basket",
+      "task_id": 0,
+      "seed": 203,
+      "steps": 658
+    },
+    {
+      "file": "validation_203.npz",
+      "split": "validation",
+      "instruction": "clean the table",
+      "task_id": 1,
+      "seed": 203,
+      "steps": 658
+    },
+    {
+      "file": "validation_204.npz",
+      "split": "validation",
+      "instruction": "put the bowl and the plate into the basket",
+      "task_id": 0,
+      "seed": 204,
+      "steps": 663
+    },
+    {
+      "file": "validation_204.npz",
+      "split": "validation",
+      "instruction": "clean the table",
+      "task_id": 1,
+      "seed": 204,
+      "steps": 663
+    }
+  ],
+  "collection": {
+    "accepted": {
+      "training": 11,
+      "validation": 3
+    },
+    "all_attempts": 17,
+    "failed_attempts_retained": true
+  },
+  "demonstrator": "privileged scripted controller"
+}

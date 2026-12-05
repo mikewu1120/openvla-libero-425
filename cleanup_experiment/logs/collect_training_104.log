@@ -1,0 +1,10 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python C:\Users\15147\Desktop\425\.venv\lib\site-packages\robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+WARNING:tensorflow:From C:\Users\15147\Desktop\425\.venv\lib\site-packages\keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+{"seed": 104, "split": "training", "accepted": false, "steps": 765, "training_frames": 658, "stable_steps": 0, "final": {"plate_1": {"contained": false, "held": false, "speed": 0.0006090776916280587}, "akita_black_bowl_1": {"contained": true, "held": false, "speed": 5.064775535256234e-07}, "complete": false}, "teacher": "privileged scripted OSC, not OpenVLA", "file": null}

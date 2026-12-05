@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "rollouts": 180,
+  "exactly_paired_initial_states": 30,
+  "videos_checked": 183,
+  "video_bytes": 148791543,
+  "model_changes": {
+    "original": {
+      "improved": 3,
+      "regressed": 1,
+      "unchanged": 26
+    },
+    "paraphrase_1": {
+      "improved": 4,
+      "regressed": 0,
+      "unchanged": 26
+    },
+    "paraphrase_2": {
+      "improved": 6,
+      "regressed": 6,
+      "unchanged": 18
+    }
+  },
+  "protocol_sha256": "dd96a411756e0eb9fb32eaac1603b1a80417b35592213c53ec308a0252131dea",
+  "adapter_sha256": "7a945d7e3294918331069fc8f15994c25a34ad0f47b4cbcb1f4c1dbca34d6d6f"
+}

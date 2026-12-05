@@ -1,0 +1,150 @@
+{
+  "all_videos_decoded": true,
+  "count": 24,
+  "checks": [
+    {
+      "trial": "base_1000_broad_seen",
+      "decode_ok": true,
+      "actions": 800,
+      "close_commands": 383
+    },
+    {
+      "trial": "base_1000_broad_unseen",
+      "decode_ok": true,
+      "actions": 800,
+      "close_commands": 513
+    },
+    {
+      "trial": "base_1000_empty",
+      "decode_ok": true,
+      "actions": 800,
+      "close_commands": 551
+    },
+    {
+      "trial": "base_1000_explicit",
+      "decode_ok": true,
+      "actions": 800,
+      "close_commands": 505
+    },
+    {
+      "trial": "base_1001_broad_seen",
+      "decode_ok": true,
+      "actions": 800,
+      "close_commands": 185
+    },
+    {
+      "trial": "base_1001_broad_unseen",
+      "decode_ok": true,
+      "actions": 800,
+      "close_commands": 650
+    },
+    {
+      "trial": "base_1001_empty",
+      "decode_ok": true,
+      "actions": 800,
+      "close_commands": 255
+    },
+    {
+      "trial": "base_1001_explicit",
+      "decode_ok": true,
+      "actions": 800,
+      "close_commands": 359
+    },
+    {
+      "trial": "base_1002_broad_seen",
+      "decode_ok": true,
+      "actions": 800,
+      "close_commands": 237
+    },
+    {
+      "trial": "base_1002_broad_unseen",
+      "decode_ok": true,
+      "actions": 800,
+      "close_commands": 475
+    },
+    {
+      "trial": "base_1002_empty",
+      "decode_ok": true,
+      "actions": 800,
+      "close_commands": 302
+    },
+    {
+      "trial": "base_1002_explicit",
+      "decode_ok": true,
+      "actions": 800,
+      "close_commands": 46
+    },
+    {
+      "trial": "trained_1000_broad_seen",
+      "decode_ok": true,
+      "actions": 800,
+      "close_commands": 0
+    },
+    {
+      "trial": "trained_1000_broad_unseen",
+      "decode_ok": true,
+      "actions": 800,
+      "close_commands": 16
+    },
+    {
+      "trial": "trained_1000_empty",
+      "decode_ok": true,
+      "actions": 800,
+      "close_commands": 556
+    },
+    {
+      "trial": "trained_1000_explicit",
+      "decode_ok": true,
+      "actions": 800,
+      "close_commands": 45
+    },
+    {
+      "trial": "trained_1001_broad_seen",
+      "decode_ok": true,
+      "actions": 800,
+      "close_commands": 1
+    },
+    {
+      "trial": "trained_1001_broad_unseen",
+      "decode_ok": true,
+      "actions": 800,
+      "close_commands": 664
+    },
+    {
+      "trial": "trained_1001_empty",
+      "decode_ok": true,
+      "actions": 800,
+      "close_commands": 36
+    },
+    {
+      "trial": "trained_1001_explicit",
+      "decode_ok": true,
+      "actions": 800,
+      "close_commands": 266
+    },
+    {
+      "trial": "trained_1002_broad_seen",
+      "decode_ok": true,
+      "actions": 800,
+      "close_commands": 601
+    },
+    {
+      "trial": "trained_1002_broad_unseen",
+      "decode_ok": true,
+      "actions": 800,
+      "close_commands": 0
+    },
+    {
+      "trial": "trained_1002_empty",
+      "decode_ok": true,
+      "actions": 800,
+      "close_commands": 35
+    },
+    {
+      "trial": "trained_1002_explicit",
+      "decode_ok": true,
+      "actions": 800,
+      "close_commands": 709
+    }
+  ]
+}

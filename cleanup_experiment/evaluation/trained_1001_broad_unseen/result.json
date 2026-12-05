@@ -1,0 +1,27 @@
+{
+  "model": "trained",
+  "seed": 1001,
+  "variant": "broad_unseen",
+  "instruction": "clear the dishes from the table",
+  "success": false,
+  "steps": 800,
+  "wall_seconds": 445.5039233000716,
+  "initial_state_sha256": "94c1a773843f81f383f62beed3f23df79db6edcc5d253e7c9bb71782c72b50d3",
+  "initial_image_sha256": "4c7de7885c9dc79e5a47fb544e81052255d13ff743efb2e98701f2308bf97251",
+  "final": {
+    "plate_1": {
+      "contained": false,
+      "held": false,
+      "speed": 2.281688828240977e-14
+    },
+    "akita_black_bowl_1": {
+      "contained": false,
+      "held": false,
+      "speed": 2.3407550649006296e-14
+    },
+    "complete": false
+  },
+  "video": "video.mp4",
+  "timebase": "20 fps simulation time, not inference wall time",
+  "protocol_sha256": "f270c9a4247c9d4d189b04f0a071f21f0345784009cf768d7bfef5d71efa5622"
+}

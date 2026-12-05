@@ -1,0 +1,20 @@
+(define (problem LIBERO_Tabletop_Manipulation)
+ (:domain robosuite)
+ (:language put the bowl and the plate into the basket)
+ (:regions
+  (bowl_region (:target main_table) (:ranges ((-0.12 -0.20 -0.08 -0.16))))
+  (plate_region (:target main_table) (:ranges ((0.05 -0.13 0.09 -0.09))))
+  (basket_region (:target main_table) (:ranges ((-0.02 0.20 0.02 0.24))) (:yaw_rotation ((0.0 0.0))))
+  (contain_region (:target basket_1))
+ )
+ (:fixtures main_table - table)
+ (:objects akita_black_bowl_1 - akita_black_bowl plate_1 - plate basket_1 - cleanup_basket)
+ (:obj_of_interest akita_black_bowl_1 plate_1 basket_1)
+ (:init
+  (On akita_black_bowl_1 main_table_bowl_region)
+  (On plate_1 main_table_plate_region)
+  (On basket_1 main_table_basket_region)
+ )
+ (:goal (And (In akita_black_bowl_1 basket_1_contain_region) (In plate_1 basket_1_contain_region)))
+)
+

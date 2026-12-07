@@ -1,0 +1,122 @@
+[
+  {
+    "trial": "base_1000_broad_seen",
+    "plate_grasp_detected_steps": 0,
+    "bowl_grasp_detected_steps": 0
+  },
+  {
+    "trial": "base_1000_broad_unseen",
+    "plate_grasp_detected_steps": 0,
+    "bowl_grasp_detected_steps": 0
+  },
+  {
+    "trial": "base_1000_empty",
+    "plate_grasp_detected_steps": 0,
+    "bowl_grasp_detected_steps": 0
+  },
+  {
+    "trial": "base_1000_explicit",
+    "plate_grasp_detected_steps": 0,
+    "bowl_grasp_detected_steps": 0
+  },
+  {
+    "trial": "base_1001_broad_seen",
+    "plate_grasp_detected_steps": 0,
+    "bowl_grasp_detected_steps": 0
+  },
+  {
+    "trial": "base_1001_broad_unseen",
+    "plate_grasp_detected_steps": 0,
+    "bowl_grasp_detected_steps": 0
+  },
+  {
+    "trial": "base_1001_empty",
+    "plate_grasp_detected_steps": 0,
+    "bowl_grasp_detected_steps": 0
+  },
+  {
+    "trial": "base_1001_explicit",
+    "plate_grasp_detected_steps": 0,
+    "bowl_grasp_detected_steps": 0
+  },
+  {
+    "trial": "base_1002_broad_seen",
+    "plate_grasp_detected_steps": 0,
+    "bowl_grasp_detected_steps": 0
+  },
+  {
+    "trial": "base_1002_broad_unseen",
+    "plate_grasp_detected_steps": 0,
+    "bowl_grasp_detected_steps": 0
+  },
+  {
+    "trial": "base_1002_empty",
+    "plate_grasp_detected_steps": 0,
+    "bowl_grasp_detected_steps": 0
+  },
+  {
+    "trial": "base_1002_explicit",
+    "plate_grasp_detected_steps": 0,
+    "bowl_grasp_detected_steps": 0
+  },
+  {
+    "trial": "trained_1000_broad_seen",
+    "plate_grasp_detected_steps": 0,
+    "bowl_grasp_detected_steps": 0
+  },
+  {
+    "trial": "trained_1000_broad_unseen",
+    "plate_grasp_detected_steps": 0,
+    "bowl_grasp_detected_steps": 0
+  },
+  {
+    "trial": "trained_1000_empty",
+    "plate_grasp_detected_steps": 0,
+    "bowl_grasp_detected_steps": 0
+  },
+  {
+    "trial": "trained_1000_explicit",
+    "plate_grasp_detected_steps": 0,
+    "bowl_grasp_detected_steps": 0
+  },
+  {
+    "trial": "trained_1001_broad_seen",
+    "plate_grasp_detected_steps": 0,
+    "bowl_grasp_detected_steps": 0
+  },
+  {
+    "trial": "trained_1001_broad_unseen",
+    "plate_grasp_detected_steps": 0,
+    "bowl_grasp_detected_steps": 0
+  },
+  {
+    "trial": "trained_1001_empty",
+    "plate_grasp_detected_steps": 0,
+    "bowl_grasp_detected_steps": 0
+  },
+  {
+    "trial": "trained_1001_explicit",
+    "plate_grasp_detected_steps": 0,
+    "bowl_grasp_detected_steps": 0
+  },
+  {
+    "trial": "trained_1002_broad_seen",
+    "plate_grasp_detected_steps": 0,
+    "bowl_grasp_detected_steps": 0
+  },
+  {
+    "trial": "trained_1002_broad_unseen",
+    "plate_grasp_detected_steps": 0,
+    "bowl_grasp_detected_steps": 0
+  },
+  {
+    "trial": "trained_1002_empty",
+    "plate_grasp_detected_steps": 0,
+    "bowl_grasp_detected_steps": 0
+  },
+  {
+    "trial": "trained_1002_explicit",
+    "plate_grasp_detected_steps": 0,
+    "bowl_grasp_detected_steps": 0
+  }
+]

@@ -1,0 +1,8 @@
+*.pdf -text
+*.pptx -text
+*.png -text
+*.jpg -text
+*.mp4 -text
+*.npz -text
+*.npy -text
+*.safetensors -text

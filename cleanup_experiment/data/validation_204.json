@@ -1,0 +1,23 @@
+{
+  "seed": 204,
+  "split": "validation",
+  "accepted": true,
+  "steps": 765,
+  "training_frames": 663,
+  "stable_steps": 101,
+  "final": {
+    "plate_1": {
+      "contained": true,
+      "held": false,
+      "speed": 2.355680289710684e-07
+    },
+    "akita_black_bowl_1": {
+      "contained": true,
+      "held": false,
+      "speed": 2.3304841198164506e-07
+    },
+    "complete": true
+  },
+  "teacher": "privileged scripted OSC, not OpenVLA",
+  "file": "validation_204.npz"
+}

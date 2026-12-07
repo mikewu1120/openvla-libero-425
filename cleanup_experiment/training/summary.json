@@ -1,0 +1,60 @@
+{
+  "status": "complete",
+  "base": "C:\\Users\\15147\\Desktop\\425\\models\\openvla-7b-finetuned-libero-spatial",
+  "task": "collect the bowl and plate in the basket",
+  "seed": 7,
+  "rank": 8,
+  "lora_alpha": 16,
+  "target_modules": [
+    "q_proj",
+    "v_proj"
+  ],
+  "learning_rate": 0.0001,
+  "quantization": "NF4",
+  "attention": "sdpa",
+  "gradient_checkpointing": true,
+  "batch_size": 1,
+  "accumulation": 4,
+  "planned_updates": 300,
+  "trainable_parameters": 4194304,
+  "dataset_frames": {
+    "train": 14592,
+    "validation": 3954
+  },
+  "data_directory": "C:\\Users\\15147\\Desktop\\425\\cleanup_experiment\\data",
+  "sampling": "round-robin tasks, randomized frames within task",
+  "validation_scope": "held out demonstrator layouts; one custom task, no generalization claim",
+  "before": {
+    "train": {
+      "loss": 9.1701988975207,
+      "action_token_accuracy": 0.23214285714285715,
+      "frames": 24
+    },
+    "validation": {
+      "loss": 9.016088942686716,
+      "action_token_accuracy": 0.25595238095238093,
+      "frames": 24
+    }
+  },
+  "completed_updates": 300,
+  "sampled_frames_per_task": {
+    "0": 600,
+    "1": 600
+  },
+  "after": {
+    "train": {
+      "loss": 0.9381578915442029,
+      "action_token_accuracy": 0.7678571428571429,
+      "frames": 24
+    },
+    "validation": {
+      "loss": 0.6453844366284708,
+      "action_token_accuracy": 0.7916666666666666,
+      "frames": 24
+    }
+  },
+  "adapter_weight_l1_change": 12063.45456314087,
+  "elapsed_seconds": 1131.5699845000636,
+  "peak_allocated_gib": 5.50368595123291,
+  "peak_reserved_gib": 5.732421875
+}

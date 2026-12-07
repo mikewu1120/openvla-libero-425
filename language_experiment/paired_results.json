@@ -1,0 +1,965 @@
+[
+  {
+    "task_id": 0,
+    "state": 0,
+    "variant": "paraphrase_1",
+    "base_original": 1,
+    "base_paraphrase": 0,
+    "qlora_original": 1,
+    "qlora_paraphrase": 0,
+    "discordance": 2,
+    "directories": [
+      "rollouts/base_task0_state00_original",
+      "rollouts/base_task0_state00_paraphrase_1",
+      "rollouts/qlora_task0_state00_original",
+      "rollouts/qlora_task0_state00_paraphrase_1"
+    ],
+    "selection_rule": "Maximum observed discordance within task, then lowest initial-state index and variant name; illustrative, not representative frequency."
+  },
+  {
+    "task_id": 0,
+    "state": 0,
+    "variant": "paraphrase_2",
+    "base_original": 1,
+    "base_paraphrase": 1,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 0,
+    "directories": [
+      "rollouts/base_task0_state00_original",
+      "rollouts/base_task0_state00_paraphrase_2",
+      "rollouts/qlora_task0_state00_original",
+      "rollouts/qlora_task0_state00_paraphrase_2"
+    ]
+  },
+  {
+    "task_id": 0,
+    "state": 1,
+    "variant": "paraphrase_1",
+    "base_original": 1,
+    "base_paraphrase": 0,
+    "qlora_original": 1,
+    "qlora_paraphrase": 0,
+    "discordance": 2,
+    "directories": [
+      "rollouts/base_task0_state01_original",
+      "rollouts/base_task0_state01_paraphrase_1",
+      "rollouts/qlora_task0_state01_original",
+      "rollouts/qlora_task0_state01_paraphrase_1"
+    ]
+  },
+  {
+    "task_id": 0,
+    "state": 1,
+    "variant": "paraphrase_2",
+    "base_original": 1,
+    "base_paraphrase": 1,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 0,
+    "directories": [
+      "rollouts/base_task0_state01_original",
+      "rollouts/base_task0_state01_paraphrase_2",
+      "rollouts/qlora_task0_state01_original",
+      "rollouts/qlora_task0_state01_paraphrase_2"
+    ]
+  },
+  {
+    "task_id": 0,
+    "state": 2,
+    "variant": "paraphrase_1",
+    "base_original": 0,
+    "base_paraphrase": 1,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 1,
+    "directories": [
+      "rollouts/base_task0_state02_original",
+      "rollouts/base_task0_state02_paraphrase_1",
+      "rollouts/qlora_task0_state02_original",
+      "rollouts/qlora_task0_state02_paraphrase_1"
+    ]
+  },
+  {
+    "task_id": 0,
+    "state": 2,
+    "variant": "paraphrase_2",
+    "base_original": 0,
+    "base_paraphrase": 0,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 1,
+    "directories": [
+      "rollouts/base_task0_state02_original",
+      "rollouts/base_task0_state02_paraphrase_2",
+      "rollouts/qlora_task0_state02_original",
+      "rollouts/qlora_task0_state02_paraphrase_2"
+    ]
+  },
+  {
+    "task_id": 0,
+    "state": 3,
+    "variant": "paraphrase_1",
+    "base_original": 0,
+    "base_paraphrase": 0,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 1,
+    "directories": [
+      "rollouts/base_task0_state03_original",
+      "rollouts/base_task0_state03_paraphrase_1",
+      "rollouts/qlora_task0_state03_original",
+      "rollouts/qlora_task0_state03_paraphrase_1"
+    ]
+  },
+  {
+    "task_id": 0,
+    "state": 3,
+    "variant": "paraphrase_2",
+    "base_original": 0,
+    "base_paraphrase": 1,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 1,
+    "directories": [
+      "rollouts/base_task0_state03_original",
+      "rollouts/base_task0_state03_paraphrase_2",
+      "rollouts/qlora_task0_state03_original",
+      "rollouts/qlora_task0_state03_paraphrase_2"
+    ]
+  },
+  {
+    "task_id": 0,
+    "state": 4,
+    "variant": "paraphrase_1",
+    "base_original": 1,
+    "base_paraphrase": 1,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 0,
+    "directories": [
+      "rollouts/base_task0_state04_original",
+      "rollouts/base_task0_state04_paraphrase_1",
+      "rollouts/qlora_task0_state04_original",
+      "rollouts/qlora_task0_state04_paraphrase_1"
+    ]
+  },
+  {
+    "task_id": 0,
+    "state": 4,
+    "variant": "paraphrase_2",
+    "base_original": 1,
+    "base_paraphrase": 1,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 0,
+    "directories": [
+      "rollouts/base_task0_state04_original",
+      "rollouts/base_task0_state04_paraphrase_2",
+      "rollouts/qlora_task0_state04_original",
+      "rollouts/qlora_task0_state04_paraphrase_2"
+    ]
+  },
+  {
+    "task_id": 0,
+    "state": 5,
+    "variant": "paraphrase_1",
+    "base_original": 1,
+    "base_paraphrase": 1,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 0,
+    "directories": [
+      "rollouts/base_task0_state05_original",
+      "rollouts/base_task0_state05_paraphrase_1",
+      "rollouts/qlora_task0_state05_original",
+      "rollouts/qlora_task0_state05_paraphrase_1"
+    ]
+  },
+  {
+    "task_id": 0,
+    "state": 5,
+    "variant": "paraphrase_2",
+    "base_original": 1,
+    "base_paraphrase": 1,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 0,
+    "directories": [
+      "rollouts/base_task0_state05_original",
+      "rollouts/base_task0_state05_paraphrase_2",
+      "rollouts/qlora_task0_state05_original",
+      "rollouts/qlora_task0_state05_paraphrase_2"
+    ]
+  },
+  {
+    "task_id": 0,
+    "state": 6,
+    "variant": "paraphrase_1",
+    "base_original": 1,
+    "base_paraphrase": 1,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 0,
+    "directories": [
+      "rollouts/base_task0_state06_original",
+      "rollouts/base_task0_state06_paraphrase_1",
+      "rollouts/qlora_task0_state06_original",
+      "rollouts/qlora_task0_state06_paraphrase_1"
+    ]
+  },
+  {
+    "task_id": 0,
+    "state": 6,
+    "variant": "paraphrase_2",
+    "base_original": 1,
+    "base_paraphrase": 1,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 0,
+    "directories": [
+      "rollouts/base_task0_state06_original",
+      "rollouts/base_task0_state06_paraphrase_2",
+      "rollouts/qlora_task0_state06_original",
+      "rollouts/qlora_task0_state06_paraphrase_2"
+    ]
+  },
+  {
+    "task_id": 0,
+    "state": 7,
+    "variant": "paraphrase_1",
+    "base_original": 1,
+    "base_paraphrase": 1,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 0,
+    "directories": [
+      "rollouts/base_task0_state07_original",
+      "rollouts/base_task0_state07_paraphrase_1",
+      "rollouts/qlora_task0_state07_original",
+      "rollouts/qlora_task0_state07_paraphrase_1"
+    ]
+  },
+  {
+    "task_id": 0,
+    "state": 7,
+    "variant": "paraphrase_2",
+    "base_original": 1,
+    "base_paraphrase": 0,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 2,
+    "directories": [
+      "rollouts/base_task0_state07_original",
+      "rollouts/base_task0_state07_paraphrase_2",
+      "rollouts/qlora_task0_state07_original",
+      "rollouts/qlora_task0_state07_paraphrase_2"
+    ]
+  },
+  {
+    "task_id": 0,
+    "state": 8,
+    "variant": "paraphrase_1",
+    "base_original": 1,
+    "base_paraphrase": 1,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 0,
+    "directories": [
+      "rollouts/base_task0_state08_original",
+      "rollouts/base_task0_state08_paraphrase_1",
+      "rollouts/qlora_task0_state08_original",
+      "rollouts/qlora_task0_state08_paraphrase_1"
+    ]
+  },
+  {
+    "task_id": 0,
+    "state": 8,
+    "variant": "paraphrase_2",
+    "base_original": 1,
+    "base_paraphrase": 1,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 0,
+    "directories": [
+      "rollouts/base_task0_state08_original",
+      "rollouts/base_task0_state08_paraphrase_2",
+      "rollouts/qlora_task0_state08_original",
+      "rollouts/qlora_task0_state08_paraphrase_2"
+    ]
+  },
+  {
+    "task_id": 0,
+    "state": 9,
+    "variant": "paraphrase_1",
+    "base_original": 1,
+    "base_paraphrase": 1,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 0,
+    "directories": [
+      "rollouts/base_task0_state09_original",
+      "rollouts/base_task0_state09_paraphrase_1",
+      "rollouts/qlora_task0_state09_original",
+      "rollouts/qlora_task0_state09_paraphrase_1"
+    ]
+  },
+  {
+    "task_id": 0,
+    "state": 9,
+    "variant": "paraphrase_2",
+    "base_original": 1,
+    "base_paraphrase": 1,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 0,
+    "directories": [
+      "rollouts/base_task0_state09_original",
+      "rollouts/base_task0_state09_paraphrase_2",
+      "rollouts/qlora_task0_state09_original",
+      "rollouts/qlora_task0_state09_paraphrase_2"
+    ]
+  },
+  {
+    "task_id": 1,
+    "state": 0,
+    "variant": "paraphrase_1",
+    "base_original": 1,
+    "base_paraphrase": 1,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 0,
+    "directories": [
+      "rollouts/base_task1_state00_original",
+      "rollouts/base_task1_state00_paraphrase_1",
+      "rollouts/qlora_task1_state00_original",
+      "rollouts/qlora_task1_state00_paraphrase_1"
+    ]
+  },
+  {
+    "task_id": 1,
+    "state": 0,
+    "variant": "paraphrase_2",
+    "base_original": 1,
+    "base_paraphrase": 0,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 2,
+    "directories": [
+      "rollouts/base_task1_state00_original",
+      "rollouts/base_task1_state00_paraphrase_2",
+      "rollouts/qlora_task1_state00_original",
+      "rollouts/qlora_task1_state00_paraphrase_2"
+    ]
+  },
+  {
+    "task_id": 1,
+    "state": 1,
+    "variant": "paraphrase_1",
+    "base_original": 1,
+    "base_paraphrase": 0,
+    "qlora_original": 1,
+    "qlora_paraphrase": 0,
+    "discordance": 2,
+    "directories": [
+      "rollouts/base_task1_state01_original",
+      "rollouts/base_task1_state01_paraphrase_1",
+      "rollouts/qlora_task1_state01_original",
+      "rollouts/qlora_task1_state01_paraphrase_1"
+    ]
+  },
+  {
+    "task_id": 1,
+    "state": 1,
+    "variant": "paraphrase_2",
+    "base_original": 1,
+    "base_paraphrase": 1,
+    "qlora_original": 1,
+    "qlora_paraphrase": 0,
+    "discordance": 2,
+    "directories": [
+      "rollouts/base_task1_state01_original",
+      "rollouts/base_task1_state01_paraphrase_2",
+      "rollouts/qlora_task1_state01_original",
+      "rollouts/qlora_task1_state01_paraphrase_2"
+    ]
+  },
+  {
+    "task_id": 1,
+    "state": 2,
+    "variant": "paraphrase_1",
+    "base_original": 1,
+    "base_paraphrase": 1,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 0,
+    "directories": [
+      "rollouts/base_task1_state02_original",
+      "rollouts/base_task1_state02_paraphrase_1",
+      "rollouts/qlora_task1_state02_original",
+      "rollouts/qlora_task1_state02_paraphrase_1"
+    ]
+  },
+  {
+    "task_id": 1,
+    "state": 2,
+    "variant": "paraphrase_2",
+    "base_original": 1,
+    "base_paraphrase": 0,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 2,
+    "directories": [
+      "rollouts/base_task1_state02_original",
+      "rollouts/base_task1_state02_paraphrase_2",
+      "rollouts/qlora_task1_state02_original",
+      "rollouts/qlora_task1_state02_paraphrase_2"
+    ]
+  },
+  {
+    "task_id": 1,
+    "state": 3,
+    "variant": "paraphrase_1",
+    "base_original": 0,
+    "base_paraphrase": 0,
+    "qlora_original": 0,
+    "qlora_paraphrase": 0,
+    "discordance": 0,
+    "directories": [
+      "rollouts/base_task1_state03_original",
+      "rollouts/base_task1_state03_paraphrase_1",
+      "rollouts/qlora_task1_state03_original",
+      "rollouts/qlora_task1_state03_paraphrase_1"
+    ]
+  },
+  {
+    "task_id": 1,
+    "state": 3,
+    "variant": "paraphrase_2",
+    "base_original": 0,
+    "base_paraphrase": 0,
+    "qlora_original": 0,
+    "qlora_paraphrase": 0,
+    "discordance": 0,
+    "directories": [
+      "rollouts/base_task1_state03_original",
+      "rollouts/base_task1_state03_paraphrase_2",
+      "rollouts/qlora_task1_state03_original",
+      "rollouts/qlora_task1_state03_paraphrase_2"
+    ]
+  },
+  {
+    "task_id": 1,
+    "state": 4,
+    "variant": "paraphrase_1",
+    "base_original": 1,
+    "base_paraphrase": 0,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 2,
+    "directories": [
+      "rollouts/base_task1_state04_original",
+      "rollouts/base_task1_state04_paraphrase_1",
+      "rollouts/qlora_task1_state04_original",
+      "rollouts/qlora_task1_state04_paraphrase_1"
+    ]
+  },
+  {
+    "task_id": 1,
+    "state": 4,
+    "variant": "paraphrase_2",
+    "base_original": 1,
+    "base_paraphrase": 0,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 2,
+    "directories": [
+      "rollouts/base_task1_state04_original",
+      "rollouts/base_task1_state04_paraphrase_2",
+      "rollouts/qlora_task1_state04_original",
+      "rollouts/qlora_task1_state04_paraphrase_2"
+    ]
+  },
+  {
+    "task_id": 1,
+    "state": 5,
+    "variant": "paraphrase_1",
+    "base_original": 1,
+    "base_paraphrase": 0,
+    "qlora_original": 1,
+    "qlora_paraphrase": 0,
+    "discordance": 2,
+    "directories": [
+      "rollouts/base_task1_state05_original",
+      "rollouts/base_task1_state05_paraphrase_1",
+      "rollouts/qlora_task1_state05_original",
+      "rollouts/qlora_task1_state05_paraphrase_1"
+    ]
+  },
+  {
+    "task_id": 1,
+    "state": 5,
+    "variant": "paraphrase_2",
+    "base_original": 1,
+    "base_paraphrase": 0,
+    "qlora_original": 1,
+    "qlora_paraphrase": 0,
+    "discordance": 2,
+    "directories": [
+      "rollouts/base_task1_state05_original",
+      "rollouts/base_task1_state05_paraphrase_2",
+      "rollouts/qlora_task1_state05_original",
+      "rollouts/qlora_task1_state05_paraphrase_2"
+    ]
+  },
+  {
+    "task_id": 1,
+    "state": 6,
+    "variant": "paraphrase_1",
+    "base_original": 1,
+    "base_paraphrase": 1,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 0,
+    "directories": [
+      "rollouts/base_task1_state06_original",
+      "rollouts/base_task1_state06_paraphrase_1",
+      "rollouts/qlora_task1_state06_original",
+      "rollouts/qlora_task1_state06_paraphrase_1"
+    ]
+  },
+  {
+    "task_id": 1,
+    "state": 6,
+    "variant": "paraphrase_2",
+    "base_original": 1,
+    "base_paraphrase": 1,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 0,
+    "directories": [
+      "rollouts/base_task1_state06_original",
+      "rollouts/base_task1_state06_paraphrase_2",
+      "rollouts/qlora_task1_state06_original",
+      "rollouts/qlora_task1_state06_paraphrase_2"
+    ]
+  },
+  {
+    "task_id": 1,
+    "state": 7,
+    "variant": "paraphrase_1",
+    "base_original": 1,
+    "base_paraphrase": 0,
+    "qlora_original": 1,
+    "qlora_paraphrase": 0,
+    "discordance": 2,
+    "directories": [
+      "rollouts/base_task1_state07_original",
+      "rollouts/base_task1_state07_paraphrase_1",
+      "rollouts/qlora_task1_state07_original",
+      "rollouts/qlora_task1_state07_paraphrase_1"
+    ]
+  },
+  {
+    "task_id": 1,
+    "state": 7,
+    "variant": "paraphrase_2",
+    "base_original": 1,
+    "base_paraphrase": 0,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 2,
+    "directories": [
+      "rollouts/base_task1_state07_original",
+      "rollouts/base_task1_state07_paraphrase_2",
+      "rollouts/qlora_task1_state07_original",
+      "rollouts/qlora_task1_state07_paraphrase_2"
+    ]
+  },
+  {
+    "task_id": 1,
+    "state": 8,
+    "variant": "paraphrase_1",
+    "base_original": 0,
+    "base_paraphrase": 0,
+    "qlora_original": 0,
+    "qlora_paraphrase": 0,
+    "discordance": 0,
+    "directories": [
+      "rollouts/base_task1_state08_original",
+      "rollouts/base_task1_state08_paraphrase_1",
+      "rollouts/qlora_task1_state08_original",
+      "rollouts/qlora_task1_state08_paraphrase_1"
+    ]
+  },
+  {
+    "task_id": 1,
+    "state": 8,
+    "variant": "paraphrase_2",
+    "base_original": 0,
+    "base_paraphrase": 0,
+    "qlora_original": 0,
+    "qlora_paraphrase": 0,
+    "discordance": 0,
+    "directories": [
+      "rollouts/base_task1_state08_original",
+      "rollouts/base_task1_state08_paraphrase_2",
+      "rollouts/qlora_task1_state08_original",
+      "rollouts/qlora_task1_state08_paraphrase_2"
+    ]
+  },
+  {
+    "task_id": 1,
+    "state": 9,
+    "variant": "paraphrase_1",
+    "base_original": 0,
+    "base_paraphrase": 0,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 1,
+    "directories": [
+      "rollouts/base_task1_state09_original",
+      "rollouts/base_task1_state09_paraphrase_1",
+      "rollouts/qlora_task1_state09_original",
+      "rollouts/qlora_task1_state09_paraphrase_1"
+    ]
+  },
+  {
+    "task_id": 1,
+    "state": 9,
+    "variant": "paraphrase_2",
+    "base_original": 0,
+    "base_paraphrase": 1,
+    "qlora_original": 1,
+    "qlora_paraphrase": 0,
+    "discordance": 3,
+    "directories": [
+      "rollouts/base_task1_state09_original",
+      "rollouts/base_task1_state09_paraphrase_2",
+      "rollouts/qlora_task1_state09_original",
+      "rollouts/qlora_task1_state09_paraphrase_2"
+    ],
+    "selection_rule": "Maximum observed discordance within task, then lowest initial-state index and variant name; illustrative, not representative frequency."
+  },
+  {
+    "task_id": 2,
+    "state": 0,
+    "variant": "paraphrase_1",
+    "base_original": 0,
+    "base_paraphrase": 0,
+    "qlora_original": 0,
+    "qlora_paraphrase": 0,
+    "discordance": 0,
+    "directories": [
+      "rollouts/base_task2_state00_original",
+      "rollouts/base_task2_state00_paraphrase_1",
+      "rollouts/qlora_task2_state00_original",
+      "rollouts/qlora_task2_state00_paraphrase_1"
+    ]
+  },
+  {
+    "task_id": 2,
+    "state": 0,
+    "variant": "paraphrase_2",
+    "base_original": 0,
+    "base_paraphrase": 1,
+    "qlora_original": 0,
+    "qlora_paraphrase": 0,
+    "discordance": 2,
+    "directories": [
+      "rollouts/base_task2_state00_original",
+      "rollouts/base_task2_state00_paraphrase_2",
+      "rollouts/qlora_task2_state00_original",
+      "rollouts/qlora_task2_state00_paraphrase_2"
+    ],
+    "selection_rule": "Maximum observed discordance within task, then lowest initial-state index and variant name; illustrative, not representative frequency."
+  },
+  {
+    "task_id": 2,
+    "state": 1,
+    "variant": "paraphrase_1",
+    "base_original": 1,
+    "base_paraphrase": 0,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 2,
+    "directories": [
+      "rollouts/base_task2_state01_original",
+      "rollouts/base_task2_state01_paraphrase_1",
+      "rollouts/qlora_task2_state01_original",
+      "rollouts/qlora_task2_state01_paraphrase_1"
+    ]
+  },
+  {
+    "task_id": 2,
+    "state": 1,
+    "variant": "paraphrase_2",
+    "base_original": 1,
+    "base_paraphrase": 1,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 0,
+    "directories": [
+      "rollouts/base_task2_state01_original",
+      "rollouts/base_task2_state01_paraphrase_2",
+      "rollouts/qlora_task2_state01_original",
+      "rollouts/qlora_task2_state01_paraphrase_2"
+    ]
+  },
+  {
+    "task_id": 2,
+    "state": 2,
+    "variant": "paraphrase_1",
+    "base_original": 1,
+    "base_paraphrase": 1,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 0,
+    "directories": [
+      "rollouts/base_task2_state02_original",
+      "rollouts/base_task2_state02_paraphrase_1",
+      "rollouts/qlora_task2_state02_original",
+      "rollouts/qlora_task2_state02_paraphrase_1"
+    ]
+  },
+  {
+    "task_id": 2,
+    "state": 2,
+    "variant": "paraphrase_2",
+    "base_original": 1,
+    "base_paraphrase": 1,
+    "qlora_original": 1,
+    "qlora_paraphrase": 0,
+    "discordance": 2,
+    "directories": [
+      "rollouts/base_task2_state02_original",
+      "rollouts/base_task2_state02_paraphrase_2",
+      "rollouts/qlora_task2_state02_original",
+      "rollouts/qlora_task2_state02_paraphrase_2"
+    ]
+  },
+  {
+    "task_id": 2,
+    "state": 3,
+    "variant": "paraphrase_1",
+    "base_original": 1,
+    "base_paraphrase": 1,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 0,
+    "directories": [
+      "rollouts/base_task2_state03_original",
+      "rollouts/base_task2_state03_paraphrase_1",
+      "rollouts/qlora_task2_state03_original",
+      "rollouts/qlora_task2_state03_paraphrase_1"
+    ]
+  },
+  {
+    "task_id": 2,
+    "state": 3,
+    "variant": "paraphrase_2",
+    "base_original": 1,
+    "base_paraphrase": 0,
+    "qlora_original": 1,
+    "qlora_paraphrase": 0,
+    "discordance": 2,
+    "directories": [
+      "rollouts/base_task2_state03_original",
+      "rollouts/base_task2_state03_paraphrase_2",
+      "rollouts/qlora_task2_state03_original",
+      "rollouts/qlora_task2_state03_paraphrase_2"
+    ]
+  },
+  {
+    "task_id": 2,
+    "state": 4,
+    "variant": "paraphrase_1",
+    "base_original": 1,
+    "base_paraphrase": 0,
+    "qlora_original": 0,
+    "qlora_paraphrase": 0,
+    "discordance": 1,
+    "directories": [
+      "rollouts/base_task2_state04_original",
+      "rollouts/base_task2_state04_paraphrase_1",
+      "rollouts/qlora_task2_state04_original",
+      "rollouts/qlora_task2_state04_paraphrase_1"
+    ]
+  },
+  {
+    "task_id": 2,
+    "state": 4,
+    "variant": "paraphrase_2",
+    "base_original": 1,
+    "base_paraphrase": 1,
+    "qlora_original": 0,
+    "qlora_paraphrase": 1,
+    "discordance": 1,
+    "directories": [
+      "rollouts/base_task2_state04_original",
+      "rollouts/base_task2_state04_paraphrase_2",
+      "rollouts/qlora_task2_state04_original",
+      "rollouts/qlora_task2_state04_paraphrase_2"
+    ]
+  },
+  {
+    "task_id": 2,
+    "state": 5,
+    "variant": "paraphrase_1",
+    "base_original": 0,
+    "base_paraphrase": 0,
+    "qlora_original": 0,
+    "qlora_paraphrase": 0,
+    "discordance": 0,
+    "directories": [
+      "rollouts/base_task2_state05_original",
+      "rollouts/base_task2_state05_paraphrase_1",
+      "rollouts/qlora_task2_state05_original",
+      "rollouts/qlora_task2_state05_paraphrase_1"
+    ]
+  },
+  {
+    "task_id": 2,
+    "state": 5,
+    "variant": "paraphrase_2",
+    "base_original": 0,
+    "base_paraphrase": 1,
+    "qlora_original": 0,
+    "qlora_paraphrase": 0,
+    "discordance": 2,
+    "directories": [
+      "rollouts/base_task2_state05_original",
+      "rollouts/base_task2_state05_paraphrase_2",
+      "rollouts/qlora_task2_state05_original",
+      "rollouts/qlora_task2_state05_paraphrase_2"
+    ]
+  },
+  {
+    "task_id": 2,
+    "state": 6,
+    "variant": "paraphrase_1",
+    "base_original": 1,
+    "base_paraphrase": 1,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 0,
+    "directories": [
+      "rollouts/base_task2_state06_original",
+      "rollouts/base_task2_state06_paraphrase_1",
+      "rollouts/qlora_task2_state06_original",
+      "rollouts/qlora_task2_state06_paraphrase_1"
+    ]
+  },
+  {
+    "task_id": 2,
+    "state": 6,
+    "variant": "paraphrase_2",
+    "base_original": 1,
+    "base_paraphrase": 1,
+    "qlora_original": 1,
+    "qlora_paraphrase": 0,
+    "discordance": 2,
+    "directories": [
+      "rollouts/base_task2_state06_original",
+      "rollouts/base_task2_state06_paraphrase_2",
+      "rollouts/qlora_task2_state06_original",
+      "rollouts/qlora_task2_state06_paraphrase_2"
+    ]
+  },
+  {
+    "task_id": 2,
+    "state": 7,
+    "variant": "paraphrase_1",
+    "base_original": 1,
+    "base_paraphrase": 1,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 0,
+    "directories": [
+      "rollouts/base_task2_state07_original",
+      "rollouts/base_task2_state07_paraphrase_1",
+      "rollouts/qlora_task2_state07_original",
+      "rollouts/qlora_task2_state07_paraphrase_1"
+    ]
+  },
+  {
+    "task_id": 2,
+    "state": 7,
+    "variant": "paraphrase_2",
+    "base_original": 1,
+    "base_paraphrase": 1,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 0,
+    "directories": [
+      "rollouts/base_task2_state07_original",
+      "rollouts/base_task2_state07_paraphrase_2",
+      "rollouts/qlora_task2_state07_original",
+      "rollouts/qlora_task2_state07_paraphrase_2"
+    ]
+  },
+  {
+    "task_id": 2,
+    "state": 8,
+    "variant": "paraphrase_1",
+    "base_original": 0,
+    "base_paraphrase": 0,
+    "qlora_original": 0,
+    "qlora_paraphrase": 0,
+    "discordance": 0,
+    "directories": [
+      "rollouts/base_task2_state08_original",
+      "rollouts/base_task2_state08_paraphrase_1",
+      "rollouts/qlora_task2_state08_original",
+      "rollouts/qlora_task2_state08_paraphrase_1"
+    ]
+  },
+  {
+    "task_id": 2,
+    "state": 8,
+    "variant": "paraphrase_2",
+    "base_original": 0,
+    "base_paraphrase": 0,
+    "qlora_original": 0,
+    "qlora_paraphrase": 0,
+    "discordance": 0,
+    "directories": [
+      "rollouts/base_task2_state08_original",
+      "rollouts/base_task2_state08_paraphrase_2",
+      "rollouts/qlora_task2_state08_original",
+      "rollouts/qlora_task2_state08_paraphrase_2"
+    ]
+  },
+  {
+    "task_id": 2,
+    "state": 9,
+    "variant": "paraphrase_1",
+    "base_original": 1,
+    "base_paraphrase": 1,
+    "qlora_original": 1,
+    "qlora_paraphrase": 1,
+    "discordance": 0,
+    "directories": [
+      "rollouts/base_task2_state09_original",
+      "rollouts/base_task2_state09_paraphrase_1",
+      "rollouts/qlora_task2_state09_original",
+      "rollouts/qlora_task2_state09_paraphrase_1"
+    ]
+  },
+  {
+    "task_id": 2,
+    "state": 9,
+    "variant": "paraphrase_2",
+    "base_original": 1,
+    "base_paraphrase": 0,
+    "qlora_original": 1,
+    "qlora_paraphrase": 0,
+    "discordance": 2,
+    "directories": [
+      "rollouts/base_task2_state09_original",
+      "rollouts/base_task2_state09_paraphrase_2",
+      "rollouts/qlora_task2_state09_original",
+      "rollouts/qlora_task2_state09_paraphrase_2"
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "seed": 201,
+  "split": "validation",
+  "accepted": false,
+  "steps": 765,
+  "training_frames": 665,
+  "stable_steps": 0,
+  "final": {
+    "plate_1": {
+      "contained": false,
+      "held": false,
+      "speed": 2.1597227532344924e-14
+    },
+    "akita_black_bowl_1": {
+      "contained": true,
+      "held": false,
+      "speed": 2.952904578990837e-13
+    },
+    "complete": false
+  },
+  "teacher": "privileged scripted OSC, not OpenVLA",
+  "file": null
+}

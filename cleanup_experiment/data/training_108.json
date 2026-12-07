@@ -1,0 +1,23 @@
+{
+  "seed": 108,
+  "split": "training",
+  "accepted": true,
+  "steps": 765,
+  "training_frames": 655,
+  "stable_steps": 101,
+  "final": {
+    "plate_1": {
+      "contained": true,
+      "held": false,
+      "speed": 2.3350470427154514e-07
+    },
+    "akita_black_bowl_1": {
+      "contained": true,
+      "held": false,
+      "speed": 2.3455127173328423e-07
+    },
+    "complete": true
+  },
+  "teacher": "privileged scripted OSC, not OpenVLA",
+  "file": "training_108.npz"
+}

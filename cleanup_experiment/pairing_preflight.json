@@ -1,0 +1,53 @@
+[
+  {
+    "state": "a8e37e162aaaf30ebbbaa986611ca8d4db368ff43902f6b3372fcdd5e100bc33",
+    "image": "bb3df6ed3fd4fbc6aef61620279875ca3598b055da963977101a64e21172ceda",
+    "score": {
+      "plate_1": {
+        "contained": false,
+        "held": false,
+        "speed": 2.3745748192826697e-14
+      },
+      "akita_black_bowl_1": {
+        "contained": false,
+        "held": false,
+        "speed": 2.396098469984836e-14
+      },
+      "complete": false
+    }
+  },
+  {
+    "state": "a8e37e162aaaf30ebbbaa986611ca8d4db368ff43902f6b3372fcdd5e100bc33",
+    "image": "bb3df6ed3fd4fbc6aef61620279875ca3598b055da963977101a64e21172ceda",
+    "score": {
+      "plate_1": {
+        "contained": false,
+        "held": false,
+        "speed": 2.3745748192826697e-14
+      },
+      "akita_black_bowl_1": {
+        "contained": false,
+        "held": false,
+        "speed": 2.396098469984836e-14
+      },
+      "complete": false
+    }
+  },
+  {
+    "state": "a8e37e162aaaf30ebbbaa986611ca8d4db368ff43902f6b3372fcdd5e100bc33",
+    "image": "bb3df6ed3fd4fbc6aef61620279875ca3598b055da963977101a64e21172ceda",
+    "score": {
+      "plate_1": {
+        "contained": false,
+        "held": false,
+        "speed": 2.3745748192826697e-14
+      },
+      "akita_black_bowl_1": {
+        "contained": false,
+        "held": false,
+        "speed": 2.396098469984836e-14
+      },
+      "complete": false
+    }
+  }
+]

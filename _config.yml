@@ -1,0 +1,14 @@
+# Keep downloadable research data in Git, but out of the presentation website.
+title: OpenVLA Language Robustness
+exclude:
+  - datasets
+  - training_runs
+  - language_experiment
+  - improvement
+  - openvla
+  - LIBERO
+  - tools
+  - cleanup_experiment/data
+  - cleanup_experiment/training
+  - cleanup_experiment/logs
+  - publication_manifest.json

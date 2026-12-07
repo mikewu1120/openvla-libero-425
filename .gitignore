@@ -22,3 +22,12 @@ datasets/training_subset/raw/*.partial
 .DS_Store
 ._*
 Thumbs.db
+
+# Local synchronization folders, secrets, and generated asset
+.github_sync/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+cleanup_experiment/basket_large.xml

@@ -1,0 +1,20 @@
+{
+  "high_resolution_render_state_unchanged": true,
+  "policy_pixels_unchanged": true,
+  "cpu_thread_actions_equal": true,
+  "latency_trials": [
+    {
+      "threads": 1,
+      "mean_seconds": 0.41507719999935944
+    },
+    {
+      "threads": 4,
+      "mean_seconds": 0.4194449499991606
+    },
+    {
+      "threads": 8,
+      "mean_seconds": 0.4166249749978306
+    }
+  ],
+  "selected_threads": 1
+}

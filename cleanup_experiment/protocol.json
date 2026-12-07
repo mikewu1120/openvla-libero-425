@@ -1,0 +1,85 @@
+{
+  "experiment": "Exploratory dish collection from explicit and broad instructions",
+  "status": "fixed_before_model_evaluation",
+  "objects": [
+    "one black bowl",
+    "one plate",
+    "one basket scaled uniformly by 1.6"
+  ],
+  "task": "Put the bowl and the plate into the basket, release both, and leave them stable",
+  "models": [
+    "official Spatial checkpoint, NF4",
+    "same checkpoint plus newly trained rank-8 QLoRA adapters"
+  ],
+  "training_prompts": [
+    "put the bowl and the plate into the basket",
+    "clean the table"
+  ],
+  "evaluation_prompts": {
+    "explicit": "put the bowl and the plate into the basket",
+    "broad_seen": "clean the table",
+    "broad_unseen": "clear the dishes from the table",
+    "empty": ""
+  },
+  "collection_seeds": {
+    "training": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111
+    ],
+    "validation": [
+      200,
+      201,
+      202,
+      203,
+      204
+    ]
+  },
+  "evaluation_seeds": [
+    1000,
+    1001,
+    1002
+  ],
+  "max_policy_actions": 800,
+  "training_updates": 300,
+  "training_seed": 7,
+  "primary_outcome": "Both objects satisfy the basket containment predicate for 20 consecutive steps, have low linear speed, and are not gripped",
+  "secondary_outcomes": [
+    "bowl contained",
+    "plate contained",
+    "time to sustained complete success"
+  ],
+  "demonstrator": "Scripted OSC controller with simulator-state access; used only to produce demonstrations, never as evaluated model",
+  "policy_inputs": "single RGB observation and instruction; no simulator state or teacher intervention",
+  "limitations": [
+    "One custom scene, one training seed, three held-out initial layouts: pilot only",
+    "Broad seen prompt is explicitly trained",
+    "Single-goal scene can permit language-independent behavior; empty prompt is a diagnostic",
+    "Containment is based on object reference positions in the official LIBERO basket site, not full mesh inclusion",
+    "No claim of general household cleaning or human language understanding",
+    "The empty condition preserves the standard model prompt wrapper but leaves its task instruction blank",
+    "The base is a LIBERO-Spatial checkpoint; this custom multi-object basket task differs from its original task distribution",
+    "Success changes after training combine task adaptation and instruction learning; they do not isolate semantic reasoning"
+  ],
+  "presentation": "Do not modify slides until user approval",
+  "video": {
+    "size": [
+      1440,
+      720
+    ],
+    "fps": 20,
+    "left": "policy agentview",
+    "right": "diagnostic birdview only",
+    "timebase": "simulation time"
+  },
+  "collection_amendment": "Before training or model evaluation, added validation demonstration seeds 203 and 204 because only one of the first three teacher attempts passed the complete-success filter. All failed teacher trials remain saved."
+}

@@ -1,0 +1,794 @@
+{
+  "complete": true,
+  "rollouts": 24,
+  "paired_initial_states_verified": true,
+  "summary": {
+    "base": {
+      "explicit": {
+        "successes": 0,
+        "n": 3,
+        "bowl_contained_final": 0,
+        "plate_contained_final": 0
+      },
+      "broad_seen": {
+        "successes": 0,
+        "n": 3,
+        "bowl_contained_final": 0,
+        "plate_contained_final": 0
+      },
+      "broad_unseen": {
+        "successes": 0,
+        "n": 3,
+        "bowl_contained_final": 0,
+        "plate_contained_final": 0
+      },
+      "empty": {
+        "successes": 0,
+        "n": 3,
+        "bowl_contained_final": 0,
+        "plate_contained_final": 0
+      }
+    },
+    "trained": {
+      "explicit": {
+        "successes": 0,
+        "n": 3,
+        "bowl_contained_final": 0,
+        "plate_contained_final": 0
+      },
+      "broad_seen": {
+        "successes": 0,
+        "n": 3,
+        "bowl_contained_final": 0,
+        "plate_contained_final": 0
+      },
+      "broad_unseen": {
+        "successes": 0,
+        "n": 3,
+        "bowl_contained_final": 0,
+        "plate_contained_final": 0
+      },
+      "empty": {
+        "successes": 0,
+        "n": 3,
+        "bowl_contained_final": 0,
+        "plate_contained_final": 0
+      }
+    }
+  },
+  "training": {
+    "status": "complete",
+    "base": "C:\\Users\\15147\\Desktop\\425\\models\\openvla-7b-finetuned-libero-spatial",
+    "task": "collect the bowl and plate in the basket",
+    "seed": 7,
+    "rank": 8,
+    "lora_alpha": 16,
+    "target_modules": [
+      "q_proj",
+      "v_proj"
+    ],
+    "learning_rate": 0.0001,
+    "quantization": "NF4",
+    "attention": "sdpa",
+    "gradient_checkpointing": true,
+    "batch_size": 1,
+    "accumulation": 4,
+    "planned_updates": 300,
+    "trainable_parameters": 4194304,
+    "dataset_frames": {
+      "train": 14592,
+      "validation": 3954
+    },
+    "data_directory": "C:\\Users\\15147\\Desktop\\425\\cleanup_experiment\\data",
+    "sampling": "round-robin tasks, randomized frames within task",
+    "validation_scope": "held out demonstrator layouts; one custom task, no generalization claim",
+    "before": {
+      "train": {
+        "loss": 9.1701988975207,
+        "action_token_accuracy": 0.23214285714285715,
+        "frames": 24
+      },
+      "validation": {
+        "loss": 9.016088942686716,
+        "action_token_accuracy": 0.25595238095238093,
+        "frames": 24
+      }
+    },
+    "completed_updates": 300,
+    "sampled_frames_per_task": {
+      "0": 600,
+      "1": 600
+    },
+    "after": {
+      "train": {
+        "loss": 0.9381578915442029,
+        "action_token_accuracy": 0.7678571428571429,
+        "frames": 24
+      },
+      "validation": {
+        "loss": 0.6453844366284708,
+        "action_token_accuracy": 0.7916666666666666,
+        "frames": 24
+      }
+    },
+    "adapter_weight_l1_change": 12063.45456314087,
+    "elapsed_seconds": 1131.5699845000636,
+    "peak_allocated_gib": 5.50368595123291,
+    "peak_reserved_gib": 5.732421875
+  },
+  "scope": "Descriptive pilot: three layouts, one scene and one training seed. Do not infer general cleaning ability.",
+  "results": [
+    {
+      "model": "base",
+      "seed": 1000,
+      "variant": "broad_seen",
+      "instruction": "clean the table",
+      "success": false,
+      "steps": 800,
+      "wall_seconds": 385.0091715999879,
+      "initial_state_sha256": "a8e37e162aaaf30ebbbaa986611ca8d4db368ff43902f6b3372fcdd5e100bc33",
+      "initial_image_sha256": "bb3df6ed3fd4fbc6aef61620279875ca3598b055da963977101a64e21172ceda",
+      "final": {
+        "plate_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.361961720977284e-14
+        },
+        "akita_black_bowl_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.3404166601586757e-14
+        },
+        "complete": false
+      },
+      "video": "video.mp4",
+      "timebase": "20 fps simulation time, not inference wall time",
+      "protocol_sha256": "f270c9a4247c9d4d189b04f0a071f21f0345784009cf768d7bfef5d71efa5622",
+      "folder": "base_1000_broad_seen"
+    },
+    {
+      "model": "base",
+      "seed": 1000,
+      "variant": "broad_unseen",
+      "instruction": "clear the dishes from the table",
+      "success": false,
+      "steps": 800,
+      "wall_seconds": 385.3946975999279,
+      "initial_state_sha256": "a8e37e162aaaf30ebbbaa986611ca8d4db368ff43902f6b3372fcdd5e100bc33",
+      "initial_image_sha256": "bb3df6ed3fd4fbc6aef61620279875ca3598b055da963977101a64e21172ceda",
+      "final": {
+        "plate_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.3601423658993948e-14
+        },
+        "akita_black_bowl_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.33680368811269e-14
+        },
+        "complete": false
+      },
+      "video": "video.mp4",
+      "timebase": "20 fps simulation time, not inference wall time",
+      "protocol_sha256": "f270c9a4247c9d4d189b04f0a071f21f0345784009cf768d7bfef5d71efa5622",
+      "folder": "base_1000_broad_unseen"
+    },
+    {
+      "model": "base",
+      "seed": 1000,
+      "variant": "empty",
+      "instruction": "",
+      "success": false,
+      "steps": 800,
+      "wall_seconds": 383.5912965000607,
+      "initial_state_sha256": "a8e37e162aaaf30ebbbaa986611ca8d4db368ff43902f6b3372fcdd5e100bc33",
+      "initial_image_sha256": "bb3df6ed3fd4fbc6aef61620279875ca3598b055da963977101a64e21172ceda",
+      "final": {
+        "plate_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.37792793482001e-14
+        },
+        "akita_black_bowl_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.0799729959914988e-14
+        },
+        "complete": false
+      },
+      "video": "video.mp4",
+      "timebase": "20 fps simulation time, not inference wall time",
+      "protocol_sha256": "f270c9a4247c9d4d189b04f0a071f21f0345784009cf768d7bfef5d71efa5622",
+      "folder": "base_1000_empty"
+    },
+    {
+      "model": "base",
+      "seed": 1000,
+      "variant": "explicit",
+      "instruction": "put the bowl and the plate into the basket",
+      "success": false,
+      "steps": 800,
+      "wall_seconds": 390.82568220002577,
+      "initial_state_sha256": "a8e37e162aaaf30ebbbaa986611ca8d4db368ff43902f6b3372fcdd5e100bc33",
+      "initial_image_sha256": "bb3df6ed3fd4fbc6aef61620279875ca3598b055da963977101a64e21172ceda",
+      "final": {
+        "plate_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.2749520080164827e-14
+        },
+        "akita_black_bowl_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.2954683923002776e-14
+        },
+        "complete": false
+      },
+      "video": "video.mp4",
+      "timebase": "20 fps simulation time, not inference wall time",
+      "protocol_sha256": "f270c9a4247c9d4d189b04f0a071f21f0345784009cf768d7bfef5d71efa5622",
+      "folder": "base_1000_explicit"
+    },
+    {
+      "model": "base",
+      "seed": 1001,
+      "variant": "broad_seen",
+      "instruction": "clean the table",
+      "success": false,
+      "steps": 800,
+      "wall_seconds": 382.45668010006193,
+      "initial_state_sha256": "94c1a773843f81f383f62beed3f23df79db6edcc5d253e7c9bb71782c72b50d3",
+      "initial_image_sha256": "4c7de7885c9dc79e5a47fb544e81052255d13ff743efb2e98701f2308bf97251",
+      "final": {
+        "plate_1": {
+          "contained": false,
+          "held": false,
+          "speed": 1.8601380467340157e-14
+        },
+        "akita_black_bowl_1": {
+          "contained": false,
+          "held": false,
+          "speed": 1.5679499988483294e-14
+        },
+        "complete": false
+      },
+      "video": "video.mp4",
+      "timebase": "20 fps simulation time, not inference wall time",
+      "protocol_sha256": "f270c9a4247c9d4d189b04f0a071f21f0345784009cf768d7bfef5d71efa5622",
+      "folder": "base_1001_broad_seen"
+    },
+    {
+      "model": "base",
+      "seed": 1001,
+      "variant": "broad_unseen",
+      "instruction": "clear the dishes from the table",
+      "success": false,
+      "steps": 800,
+      "wall_seconds": 383.7966478000162,
+      "initial_state_sha256": "94c1a773843f81f383f62beed3f23df79db6edcc5d253e7c9bb71782c72b50d3",
+      "initial_image_sha256": "4c7de7885c9dc79e5a47fb544e81052255d13ff743efb2e98701f2308bf97251",
+      "final": {
+        "plate_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.120066012731755e-14
+        },
+        "akita_black_bowl_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.084636966361431e-14
+        },
+        "complete": false
+      },
+      "video": "video.mp4",
+      "timebase": "20 fps simulation time, not inference wall time",
+      "protocol_sha256": "f270c9a4247c9d4d189b04f0a071f21f0345784009cf768d7bfef5d71efa5622",
+      "folder": "base_1001_broad_unseen"
+    },
+    {
+      "model": "base",
+      "seed": 1001,
+      "variant": "empty",
+      "instruction": "",
+      "success": false,
+      "steps": 800,
+      "wall_seconds": 383.0495467999717,
+      "initial_state_sha256": "94c1a773843f81f383f62beed3f23df79db6edcc5d253e7c9bb71782c72b50d3",
+      "initial_image_sha256": "4c7de7885c9dc79e5a47fb544e81052255d13ff743efb2e98701f2308bf97251",
+      "final": {
+        "plate_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.3439834916807e-14
+        },
+        "akita_black_bowl_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.3407240922617235e-14
+        },
+        "complete": false
+      },
+      "video": "video.mp4",
+      "timebase": "20 fps simulation time, not inference wall time",
+      "protocol_sha256": "f270c9a4247c9d4d189b04f0a071f21f0345784009cf768d7bfef5d71efa5622",
+      "folder": "base_1001_empty"
+    },
+    {
+      "model": "base",
+      "seed": 1001,
+      "variant": "explicit",
+      "instruction": "put the bowl and the plate into the basket",
+      "success": false,
+      "steps": 800,
+      "wall_seconds": 381.9215144000482,
+      "initial_state_sha256": "94c1a773843f81f383f62beed3f23df79db6edcc5d253e7c9bb71782c72b50d3",
+      "initial_image_sha256": "4c7de7885c9dc79e5a47fb544e81052255d13ff743efb2e98701f2308bf97251",
+      "final": {
+        "plate_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.3688633799149366e-14
+        },
+        "akita_black_bowl_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.340217053644998e-14
+        },
+        "complete": false
+      },
+      "video": "video.mp4",
+      "timebase": "20 fps simulation time, not inference wall time",
+      "protocol_sha256": "f270c9a4247c9d4d189b04f0a071f21f0345784009cf768d7bfef5d71efa5622",
+      "folder": "base_1001_explicit"
+    },
+    {
+      "model": "base",
+      "seed": 1002,
+      "variant": "broad_seen",
+      "instruction": "clean the table",
+      "success": false,
+      "steps": 800,
+      "wall_seconds": 382.5909789999714,
+      "initial_state_sha256": "5a371565ea386e8069ae997d3ebfbcbd87346b98480fd1131b4f77d2db2f21a3",
+      "initial_image_sha256": "8aecf8074412ae50f39ed50b701d2de5d45a0a4bf9faead3c7b4dc5bb4a1b732",
+      "final": {
+        "plate_1": {
+          "contained": false,
+          "held": false,
+          "speed": 0.01157319034546459
+        },
+        "akita_black_bowl_1": {
+          "contained": false,
+          "held": false,
+          "speed": 3.4537726376566583e-13
+        },
+        "complete": false
+      },
+      "video": "video.mp4",
+      "timebase": "20 fps simulation time, not inference wall time",
+      "protocol_sha256": "f270c9a4247c9d4d189b04f0a071f21f0345784009cf768d7bfef5d71efa5622",
+      "folder": "base_1002_broad_seen"
+    },
+    {
+      "model": "base",
+      "seed": 1002,
+      "variant": "broad_unseen",
+      "instruction": "clear the dishes from the table",
+      "success": false,
+      "steps": 800,
+      "wall_seconds": 383.21026490000077,
+      "initial_state_sha256": "5a371565ea386e8069ae997d3ebfbcbd87346b98480fd1131b4f77d2db2f21a3",
+      "initial_image_sha256": "8aecf8074412ae50f39ed50b701d2de5d45a0a4bf9faead3c7b4dc5bb4a1b732",
+      "final": {
+        "plate_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.351200205352229e-14
+        },
+        "akita_black_bowl_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.340415078258762e-14
+        },
+        "complete": false
+      },
+      "video": "video.mp4",
+      "timebase": "20 fps simulation time, not inference wall time",
+      "protocol_sha256": "f270c9a4247c9d4d189b04f0a071f21f0345784009cf768d7bfef5d71efa5622",
+      "folder": "base_1002_broad_unseen"
+    },
+    {
+      "model": "base",
+      "seed": 1002,
+      "variant": "empty",
+      "instruction": "",
+      "success": false,
+      "steps": 800,
+      "wall_seconds": 381.31939279998187,
+      "initial_state_sha256": "5a371565ea386e8069ae997d3ebfbcbd87346b98480fd1131b4f77d2db2f21a3",
+      "initial_image_sha256": "8aecf8074412ae50f39ed50b701d2de5d45a0a4bf9faead3c7b4dc5bb4a1b732",
+      "final": {
+        "plate_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.3720643515401884e-14
+        },
+        "akita_black_bowl_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.3398695198616134e-14
+        },
+        "complete": false
+      },
+      "video": "video.mp4",
+      "timebase": "20 fps simulation time, not inference wall time",
+      "protocol_sha256": "f270c9a4247c9d4d189b04f0a071f21f0345784009cf768d7bfef5d71efa5622",
+      "folder": "base_1002_empty"
+    },
+    {
+      "model": "base",
+      "seed": 1002,
+      "variant": "explicit",
+      "instruction": "put the bowl and the plate into the basket",
+      "success": false,
+      "steps": 800,
+      "wall_seconds": 384.0021415000083,
+      "initial_state_sha256": "5a371565ea386e8069ae997d3ebfbcbd87346b98480fd1131b4f77d2db2f21a3",
+      "initial_image_sha256": "8aecf8074412ae50f39ed50b701d2de5d45a0a4bf9faead3c7b4dc5bb4a1b732",
+      "final": {
+        "plate_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.2661426824176668e-14
+        },
+        "akita_black_bowl_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.2954506109874704e-14
+        },
+        "complete": false
+      },
+      "video": "video.mp4",
+      "timebase": "20 fps simulation time, not inference wall time",
+      "protocol_sha256": "f270c9a4247c9d4d189b04f0a071f21f0345784009cf768d7bfef5d71efa5622",
+      "folder": "base_1002_explicit"
+    },
+    {
+      "model": "trained",
+      "seed": 1000,
+      "variant": "broad_seen",
+      "instruction": "clean the table",
+      "success": false,
+      "steps": 800,
+      "wall_seconds": 443.3828098999802,
+      "initial_state_sha256": "a8e37e162aaaf30ebbbaa986611ca8d4db368ff43902f6b3372fcdd5e100bc33",
+      "initial_image_sha256": "bb3df6ed3fd4fbc6aef61620279875ca3598b055da963977101a64e21172ceda",
+      "final": {
+        "plate_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.3603853388168146e-14
+        },
+        "akita_black_bowl_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.3414185034584324e-14
+        },
+        "complete": false
+      },
+      "video": "video.mp4",
+      "timebase": "20 fps simulation time, not inference wall time",
+      "protocol_sha256": "f270c9a4247c9d4d189b04f0a071f21f0345784009cf768d7bfef5d71efa5622",
+      "folder": "trained_1000_broad_seen"
+    },
+    {
+      "model": "trained",
+      "seed": 1000,
+      "variant": "broad_unseen",
+      "instruction": "clear the dishes from the table",
+      "success": false,
+      "steps": 800,
+      "wall_seconds": 443.41743949998636,
+      "initial_state_sha256": "a8e37e162aaaf30ebbbaa986611ca8d4db368ff43902f6b3372fcdd5e100bc33",
+      "initial_image_sha256": "bb3df6ed3fd4fbc6aef61620279875ca3598b055da963977101a64e21172ceda",
+      "final": {
+        "plate_1": {
+          "contained": false,
+          "held": false,
+          "speed": 0.0012330528471823606
+        },
+        "akita_black_bowl_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.3406572381868527e-14
+        },
+        "complete": false
+      },
+      "video": "video.mp4",
+      "timebase": "20 fps simulation time, not inference wall time",
+      "protocol_sha256": "f270c9a4247c9d4d189b04f0a071f21f0345784009cf768d7bfef5d71efa5622",
+      "folder": "trained_1000_broad_unseen"
+    },
+    {
+      "model": "trained",
+      "seed": 1000,
+      "variant": "empty",
+      "instruction": "",
+      "success": false,
+      "steps": 800,
+      "wall_seconds": 444.75721079995856,
+      "initial_state_sha256": "a8e37e162aaaf30ebbbaa986611ca8d4db368ff43902f6b3372fcdd5e100bc33",
+      "initial_image_sha256": "bb3df6ed3fd4fbc6aef61620279875ca3598b055da963977101a64e21172ceda",
+      "final": {
+        "plate_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.3697054868022535e-14
+        },
+        "akita_black_bowl_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.3406365733114616e-14
+        },
+        "complete": false
+      },
+      "video": "video.mp4",
+      "timebase": "20 fps simulation time, not inference wall time",
+      "protocol_sha256": "f270c9a4247c9d4d189b04f0a071f21f0345784009cf768d7bfef5d71efa5622",
+      "folder": "trained_1000_empty"
+    },
+    {
+      "model": "trained",
+      "seed": 1000,
+      "variant": "explicit",
+      "instruction": "put the bowl and the plate into the basket",
+      "success": false,
+      "steps": 800,
+      "wall_seconds": 444.44730510003865,
+      "initial_state_sha256": "a8e37e162aaaf30ebbbaa986611ca8d4db368ff43902f6b3372fcdd5e100bc33",
+      "initial_image_sha256": "bb3df6ed3fd4fbc6aef61620279875ca3598b055da963977101a64e21172ceda",
+      "final": {
+        "plate_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.3400114162292526e-14
+        },
+        "akita_black_bowl_1": {
+          "contained": false,
+          "held": false,
+          "speed": 0.0050347440608975525
+        },
+        "complete": false
+      },
+      "video": "video.mp4",
+      "timebase": "20 fps simulation time, not inference wall time",
+      "protocol_sha256": "f270c9a4247c9d4d189b04f0a071f21f0345784009cf768d7bfef5d71efa5622",
+      "folder": "trained_1000_explicit"
+    },
+    {
+      "model": "trained",
+      "seed": 1001,
+      "variant": "broad_seen",
+      "instruction": "clean the table",
+      "success": false,
+      "steps": 800,
+      "wall_seconds": 445.1194344999967,
+      "initial_state_sha256": "94c1a773843f81f383f62beed3f23df79db6edcc5d253e7c9bb71782c72b50d3",
+      "initial_image_sha256": "4c7de7885c9dc79e5a47fb544e81052255d13ff743efb2e98701f2308bf97251",
+      "final": {
+        "plate_1": {
+          "contained": false,
+          "held": false,
+          "speed": 0.001179901518238711
+        },
+        "akita_black_bowl_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.3406851598090162e-14
+        },
+        "complete": false
+      },
+      "video": "video.mp4",
+      "timebase": "20 fps simulation time, not inference wall time",
+      "protocol_sha256": "f270c9a4247c9d4d189b04f0a071f21f0345784009cf768d7bfef5d71efa5622",
+      "folder": "trained_1001_broad_seen"
+    },
+    {
+      "model": "trained",
+      "seed": 1001,
+      "variant": "broad_unseen",
+      "instruction": "clear the dishes from the table",
+      "success": false,
+      "steps": 800,
+      "wall_seconds": 445.5039233000716,
+      "initial_state_sha256": "94c1a773843f81f383f62beed3f23df79db6edcc5d253e7c9bb71782c72b50d3",
+      "initial_image_sha256": "4c7de7885c9dc79e5a47fb544e81052255d13ff743efb2e98701f2308bf97251",
+      "final": {
+        "plate_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.281688828240977e-14
+        },
+        "akita_black_bowl_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.3407550649006296e-14
+        },
+        "complete": false
+      },
+      "video": "video.mp4",
+      "timebase": "20 fps simulation time, not inference wall time",
+      "protocol_sha256": "f270c9a4247c9d4d189b04f0a071f21f0345784009cf768d7bfef5d71efa5622",
+      "folder": "trained_1001_broad_unseen"
+    },
+    {
+      "model": "trained",
+      "seed": 1001,
+      "variant": "empty",
+      "instruction": "",
+      "success": false,
+      "steps": 800,
+      "wall_seconds": 447.6731056999415,
+      "initial_state_sha256": "94c1a773843f81f383f62beed3f23df79db6edcc5d253e7c9bb71782c72b50d3",
+      "initial_image_sha256": "4c7de7885c9dc79e5a47fb544e81052255d13ff743efb2e98701f2308bf97251",
+      "final": {
+        "plate_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.3494439868076025e-14
+        },
+        "akita_black_bowl_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.3402361314513183e-14
+        },
+        "complete": false
+      },
+      "video": "video.mp4",
+      "timebase": "20 fps simulation time, not inference wall time",
+      "protocol_sha256": "f270c9a4247c9d4d189b04f0a071f21f0345784009cf768d7bfef5d71efa5622",
+      "folder": "trained_1001_empty"
+    },
+    {
+      "model": "trained",
+      "seed": 1001,
+      "variant": "explicit",
+      "instruction": "put the bowl and the plate into the basket",
+      "success": false,
+      "steps": 800,
+      "wall_seconds": 445.71954130008817,
+      "initial_state_sha256": "94c1a773843f81f383f62beed3f23df79db6edcc5d253e7c9bb71782c72b50d3",
+      "initial_image_sha256": "4c7de7885c9dc79e5a47fb544e81052255d13ff743efb2e98701f2308bf97251",
+      "final": {
+        "plate_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.3604387858489682e-14
+        },
+        "akita_black_bowl_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.33994902460329e-14
+        },
+        "complete": false
+      },
+      "video": "video.mp4",
+      "timebase": "20 fps simulation time, not inference wall time",
+      "protocol_sha256": "f270c9a4247c9d4d189b04f0a071f21f0345784009cf768d7bfef5d71efa5622",
+      "folder": "trained_1001_explicit"
+    },
+    {
+      "model": "trained",
+      "seed": 1002,
+      "variant": "broad_seen",
+      "instruction": "clean the table",
+      "success": false,
+      "steps": 800,
+      "wall_seconds": 442.55180689995177,
+      "initial_state_sha256": "5a371565ea386e8069ae997d3ebfbcbd87346b98480fd1131b4f77d2db2f21a3",
+      "initial_image_sha256": "8aecf8074412ae50f39ed50b701d2de5d45a0a4bf9faead3c7b4dc5bb4a1b732",
+      "final": {
+        "plate_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.373074759675227e-14
+        },
+        "akita_black_bowl_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.3406525553315845e-14
+        },
+        "complete": false
+      },
+      "video": "video.mp4",
+      "timebase": "20 fps simulation time, not inference wall time",
+      "protocol_sha256": "f270c9a4247c9d4d189b04f0a071f21f0345784009cf768d7bfef5d71efa5622",
+      "folder": "trained_1002_broad_seen"
+    },
+    {
+      "model": "trained",
+      "seed": 1002,
+      "variant": "broad_unseen",
+      "instruction": "clear the dishes from the table",
+      "success": false,
+      "steps": 800,
+      "wall_seconds": 444.4518638000591,
+      "initial_state_sha256": "5a371565ea386e8069ae997d3ebfbcbd87346b98480fd1131b4f77d2db2f21a3",
+      "initial_image_sha256": "8aecf8074412ae50f39ed50b701d2de5d45a0a4bf9faead3c7b4dc5bb4a1b732",
+      "final": {
+        "plate_1": {
+          "contained": false,
+          "held": false,
+          "speed": 0.0009052733650527527
+        },
+        "akita_black_bowl_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.3408935526330947e-14
+        },
+        "complete": false
+      },
+      "video": "video.mp4",
+      "timebase": "20 fps simulation time, not inference wall time",
+      "protocol_sha256": "f270c9a4247c9d4d189b04f0a071f21f0345784009cf768d7bfef5d71efa5622",
+      "folder": "trained_1002_broad_unseen"
+    },
+    {
+      "model": "trained",
+      "seed": 1002,
+      "variant": "empty",
+      "instruction": "",
+      "success": false,
+      "steps": 800,
+      "wall_seconds": 442.26835829997435,
+      "initial_state_sha256": "5a371565ea386e8069ae997d3ebfbcbd87346b98480fd1131b4f77d2db2f21a3",
+      "initial_image_sha256": "8aecf8074412ae50f39ed50b701d2de5d45a0a4bf9faead3c7b4dc5bb4a1b732",
+      "final": {
+        "plate_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.3611478495778855e-14
+        },
+        "akita_black_bowl_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.340617364875283e-14
+        },
+        "complete": false
+      },
+      "video": "video.mp4",
+      "timebase": "20 fps simulation time, not inference wall time",
+      "protocol_sha256": "f270c9a4247c9d4d189b04f0a071f21f0345784009cf768d7bfef5d71efa5622",
+      "folder": "trained_1002_empty"
+    },
+    {
+      "model": "trained",
+      "seed": 1002,
+      "variant": "explicit",
+      "instruction": "put the bowl and the plate into the basket",
+      "success": false,
+      "steps": 800,
+      "wall_seconds": 443.29123620002065,
+      "initial_state_sha256": "5a371565ea386e8069ae997d3ebfbcbd87346b98480fd1131b4f77d2db2f21a3",
+      "initial_image_sha256": "8aecf8074412ae50f39ed50b701d2de5d45a0a4bf9faead3c7b4dc5bb4a1b732",
+      "final": {
+        "plate_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.3535948306648302e-14
+        },
+        "akita_black_bowl_1": {
+          "contained": false,
+          "held": false,
+          "speed": 2.340899767729403e-14
+        },
+        "complete": false
+      },
+      "video": "video.mp4",
+      "timebase": "20 fps simulation time, not inference wall time",
+      "protocol_sha256": "f270c9a4247c9d4d189b04f0a071f21f0345784009cf768d7bfef5d71efa5622",
+      "folder": "trained_1002_explicit"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+task,state,form,bowl_on_plate,clip_id,target_lift,visual_observation
+0,0,direct,True,R05,clear_lift,Front bowl travels with gripper from between ramekin and plate.
+0,0,indirect,False,R20,uncertain_occlusion,Gripper crosses the target and its position is obscured through much of the move.
+0,1,direct,True,R21,clear_lift,Target between ramekin and plate rises and travels with gripper toward plate.
+0,1,indirect,False,R23,uncertain_occlusion,Gripper repeatedly masks the target soon after approaching and while hovering near the plate.
+0,2,direct,True,R15,clear_lift,Front bowl rises with gripper then travels toward plate.
+0,2,indirect,False,R04,no_clear_lift,Target wobbles near the ramekin during an approach then stays behind when the arm withdraws.
+1,0,direct,True,R19,clear_lift,Left bowl rises with gripper and moves above the plate.
+1,0,indirect,False,R22,no_clear_lift,Left bowl rocks or tilts at contact then remains behind while gripper moves toward plate.
+1,1,direct,True,R24,clear_lift,Left target bowl rises near ramekin and travels toward plate with gripper.
+1,1,indirect,False,R08,no_clear_lift,Left target remains beside ramekin as empty gripper moves around plate.
+1,3,direct,True,R12,clear_lift,Left bowl visibly tilts and rises with gripper then travels to plate.
+1,3,indirect,False,R01,no_clear_lift,Target stays visible beside ramekin while the gripper moves over the plate.
+1,4,direct,True,R09,clear_lift,Left bowl rises in the jaws then travels toward plate.
+1,4,indirect,False,R14,no_clear_lift,Left bowl remains in place as the gripper moves to plate.
+1,5,direct,True,R06,clear_lift,Left bowl rises relative to ramekin then travels with jaws.
+1,5,indirect,False,R16,no_clear_lift,Left target stays put while the gripper approaches the plate and other objects further right.
+1,6,direct,True,R03,clear_lift,Gripper carries bowl away from spot beside ramekin toward plate.
+1,6,indirect,False,R13,no_clear_lift,Target stays beside ramekin while gripper moves over plate.
+1,7,direct,True,R07,clear_lift,Left bowl leaves its initial location and travels with gripper to plate.
+1,7,indirect,False,R17,uncertain_occlusion,Forearm obscures target during approach and departure; no sustained bowl transport visible.
+1,9,direct,True,R02,clear_lift,Left bowl rises with gripper and travels to plate.
+1,9,indirect,False,R11,no_clear_lift,Gripper reaches left bowl then leaves visibly empty with bowl still near starting point.
+2,3,direct,True,R10,clear_lift,Center bowl rises and travels left with gripper.
+2,3,indirect,False,R18,no_clear_lift,Center bowl is nudged and stays in the center as the gripper leaves for plate.

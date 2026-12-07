@@ -1,0 +1,80 @@
+{
+  "trajectories": 24,
+  "pairs": 12,
+  "matching_initial_state_hashes": 24,
+  "matching_first_goal_times": 24,
+  "summaries": {
+    "direct": {
+      "episodes": 12,
+      "goal": 12,
+      "elevated_bowl_counts_by_threshold_cm": {
+        "2": {
+          "target": 12,
+          "other": 0
+        },
+        "3": {
+          "target": 12,
+          "other": 0
+        },
+        "5": {
+          "target": 12,
+          "other": 0
+        }
+      },
+      "peak_target_rise_range_cm": [
+        9.479,
+        18.878
+      ],
+      "grasp_lift_counts_by_threshold_cm": {
+        "2": {
+          "target_only": 11,
+          "neither": 1
+        },
+        "3": {
+          "target_only": 11,
+          "neither": 1
+        },
+        "5": {
+          "target_only": 11,
+          "neither": 1
+        }
+      }
+    },
+    "indirect": {
+      "episodes": 12,
+      "goal": 0,
+      "elevated_bowl_counts_by_threshold_cm": {
+        "2": {
+          "target": 0,
+          "other": 0
+        },
+        "3": {
+          "target": 0,
+          "other": 0
+        },
+        "5": {
+          "target": 0,
+          "other": 0
+        }
+      },
+      "peak_target_rise_range_cm": [
+        0.0,
+        0.679
+      ],
+      "grasp_lift_counts_by_threshold_cm": {
+        "2": {
+          "neither": 12
+        },
+        "3": {
+          "neither": 12
+        },
+        "5": {
+          "neither": 12
+        }
+      }
+    }
+  },
+  "elevation_definition": "The black bowl root body rises >=3 cm above its post-settle baseline for 3 consecutive sampled 20 Hz control ticks, regardless of pad contact.",
+  "grasp_lift_definition": "The same elevation condition with both fingerpads simultaneously contacting that bowl on each of the three ticks. Sensitivity computed at 2 and 5 cm. Other refers to the second black bowl only.",
+  "sampling": "Only archived pairs discordant for the bowl-on-plate endpoint under the original wrapper. The geometry scoring pass receives opaque IDs, actions and scene IDs; condition is joined after measurement. Positions and contacts are simulator measurements. No human video ratings or new policy decisions."
+}

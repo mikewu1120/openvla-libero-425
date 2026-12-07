@@ -1,0 +1,50 @@
+{
+  "experiment": "Direct commands, indirect requests and an open-ended tidying intention in OpenVLA",
+  "suite": "libero_spatial",
+  "checkpoint": "openvla/openvla-7b-finetuned-libero-spatial",
+  "checkpoint_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+  "quantization": "NF4",
+  "conditions": ["direct", "indirect", "tidy", "context_direct"],
+  "tasks": [
+    {
+      "id": 0,
+      "label": "between",
+      "instructions": {
+        "direct": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+        "indirect": "I'd like the black bowl between the plate and the ramekin to end up on the plate.",
+        "tidy": "I'm cleaning the table. Could you tidy up the plate and the black bowl between the plate and the ramekin?",
+        "context_direct": "I'm cleaning the table. pick up the black bowl between the plate and the ramekin and place it on the plate"
+      }
+    },
+    {
+      "id": 1,
+      "label": "next_to",
+      "instructions": {
+        "direct": "pick up the black bowl next to the ramekin and place it on the plate",
+        "indirect": "I'd like the black bowl next to the ramekin to end up on the plate.",
+        "tidy": "I'm cleaning the table. Could you tidy up the plate and the black bowl next to the ramekin?",
+        "context_direct": "I'm cleaning the table. pick up the black bowl next to the ramekin and place it on the plate"
+      }
+    },
+    {
+      "id": 2,
+      "label": "center",
+      "instructions": {
+        "direct": "pick up the black bowl from table center and place it on the plate",
+        "indirect": "I'd like the black bowl from the center of the table to end up on the plate.",
+        "tidy": "I'm cleaning the table. Could you tidy up the plate and the black bowl from the center of the table?",
+        "context_direct": "I'm cleaning the table. pick up the black bowl from table center and place it on the plate"
+      }
+    }
+  ],
+  "initial_state_indices": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "settle_steps": 10,
+  "max_action_steps": 220,
+  "model_seed": 7,
+  "environment_seed": 0,
+  "expected_rollouts": 120,
+  "endpoint": "The LIBERO target-bowl-on-plate predicate is reached by the action horizon. For tidy this describes one observed behavior among multiple reasonable responses.",
+  "primary_comparison": ["indirect", "direct"],
+  "secondary_comparisons": [["context_direct", "direct"], ["tidy", "context_direct"]],
+  "scope": "One frozen checkpoint; three fixed tasks; ten selected initial states per task; one English wording per condition per task. The tidy contrast changes both request wording and destination specificity. Reuses the original project's states."
+}

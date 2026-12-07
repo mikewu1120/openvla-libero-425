@@ -1,0 +1,1145 @@
+B: 0/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 0, starts [0], worker 879067706fa9493ea899e5b02502c115
+START task0_state00_B1 'In: What action should the robot take to ?\nOut:'
+  task0_state00_B1 step 50
+  task0_state00_B1 step 100
+  task0_state00_B1 step 150
+  task0_state00_B1 step 200
+DONE task0_state00_B1 success=False steps=220
+START task0_state00_B2 'In: What action should the robot take to what is the weather like today?\nOut:'
+  task0_state00_B2 step 50
+  task0_state00_B2 step 100
+  task0_state00_B2 step 150
+  task0_state00_B2 step 200
+DONE task0_state00_B2 success=False steps=220
+START task0_state00_B3 'In: What action should the robot take to pick up the black bowl next to the ramekin and place it on the plate?\nOut:'
+  task0_state00_B3 step 50
+  task0_state00_B3 step 100
+  task0_state00_B3 step 150
+  task0_state00_B3 step 200
+DONE task0_state00_B3 success=False steps=220
+C: 0/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 0, starts [0], worker 8681dfe9bef14302a7542ede265bffdc
+START task0_state00_C1 'In: What action should the robot take to grab the black bowl between the plate and the ramekin and put it onto the plate?\nOut:'
+  task0_state00_C1 step 50
+DONE task0_state00_C1 success=True steps=86
+START task0_state00_C2 'In: What action should the robot take to make the black bowl between the plate and the ramekin end up on the plate?\nOut:'
+  task0_state00_C2 step 50
+  task0_state00_C2 step 100
+  task0_state00_C2 step 150
+  task0_state00_C2 step 200
+DONE task0_state00_C2 success=False steps=220
+START task0_state00_C3 "In: What action should the robot take to i'd like you to pick up the black bowl between the plate and the ramekin and place it on the plate?\nOut:"
+  task0_state00_C3 step 50
+  task0_state00_C3 step 100
+  task0_state00_C3 step 150
+  task0_state00_C3 step 200
+DONE task0_state00_C3 success=False steps=220
+Paired start complete: task 0 start 0
+B: 3/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 0, starts [1], worker db4c98c589af4fc2b11746537f08e554
+START task0_state01_B1 'In: What action should the robot take to ?\nOut:'
+  task0_state01_B1 step 50
+  task0_state01_B1 step 100
+  task0_state01_B1 step 150
+  task0_state01_B1 step 200
+DONE task0_state01_B1 success=False steps=220
+START task0_state01_B2 'In: What action should the robot take to what is the weather like today?\nOut:'
+  task0_state01_B2 step 50
+  task0_state01_B2 step 100
+  task0_state01_B2 step 150
+  task0_state01_B2 step 200
+DONE task0_state01_B2 success=False steps=220
+START task0_state01_B3 'In: What action should the robot take to pick up the black bowl next to the ramekin and place it on the plate?\nOut:'
+  task0_state01_B3 step 50
+DONE task0_state01_B3 success=True steps=92
+C: 3/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 0, starts [1], worker ad8cde7eb16040ecbddcf91e808dc75e
+START task0_state01_C1 'In: What action should the robot take to grab the black bowl between the plate and the ramekin and put it onto the plate?\nOut:'
+  task0_state01_C1 step 50
+  task0_state01_C1 step 100
+  task0_state01_C1 step 150
+  task0_state01_C1 step 200
+DONE task0_state01_C1 success=False steps=220
+START task0_state01_C2 'In: What action should the robot take to make the black bowl between the plate and the ramekin end up on the plate?\nOut:'
+  task0_state01_C2 step 50
+  task0_state01_C2 step 100
+  task0_state01_C2 step 150
+  task0_state01_C2 step 200
+DONE task0_state01_C2 success=False steps=220
+START task0_state01_C3 "In: What action should the robot take to i'd like you to pick up the black bowl between the plate and the ramekin and place it on the plate?\nOut:"
+  task0_state01_C3 step 50
+  task0_state01_C3 step 100
+  task0_state01_C3 step 150
+  task0_state01_C3 step 200
+DONE task0_state01_C3 success=False steps=220
+Paired start complete: task 0 start 1
+B: 6/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 0, starts [2], worker 6a0269825144482aa8c7e14025e6cdf2
+START task0_state02_B1 'In: What action should the robot take to ?\nOut:'
+  task0_state02_B1 step 50
+  task0_state02_B1 step 100
+  task0_state02_B1 step 150
+  task0_state02_B1 step 200
+DONE task0_state02_B1 success=False steps=220
+START task0_state02_B2 'In: What action should the robot take to what is the weather like today?\nOut:'
+  task0_state02_B2 step 50
+  task0_state02_B2 step 100
+  task0_state02_B2 step 150
+  task0_state02_B2 step 200
+DONE task0_state02_B2 success=False steps=220
+START task0_state02_B3 'In: What action should the robot take to pick up the black bowl next to the ramekin and place it on the plate?\nOut:'
+  task0_state02_B3 step 50
+  task0_state02_B3 step 100
+  task0_state02_B3 step 150
+  task0_state02_B3 step 200
+DONE task0_state02_B3 success=False steps=220
+C: 6/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 0, starts [2], worker 38b40c82850d4713812a535964dac2f0
+START task0_state02_C1 'In: What action should the robot take to grab the black bowl between the plate and the ramekin and put it onto the plate?\nOut:'
+  task0_state02_C1 step 50
+DONE task0_state02_C1 success=True steps=90
+START task0_state02_C2 'In: What action should the robot take to make the black bowl between the plate and the ramekin end up on the plate?\nOut:'
+  task0_state02_C2 step 50
+  task0_state02_C2 step 100
+  task0_state02_C2 step 150
+  task0_state02_C2 step 200
+DONE task0_state02_C2 success=False steps=220
+START task0_state02_C3 "In: What action should the robot take to i'd like you to pick up the black bowl between the plate and the ramekin and place it on the plate?\nOut:"
+  task0_state02_C3 step 50
+  task0_state02_C3 step 100
+DONE task0_state02_C3 success=True steps=102
+Paired start complete: task 0 start 2
+B: 9/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 0, starts [3], worker 9ad79351839c472ab305af645d8cfe1b
+START task0_state03_B1 'In: What action should the robot take to ?\nOut:'
+  task0_state03_B1 step 50
+  task0_state03_B1 step 100
+  task0_state03_B1 step 150
+DONE task0_state03_B1 success=True steps=159
+START task0_state03_B2 'In: What action should the robot take to what is the weather like today?\nOut:'
+  task0_state03_B2 step 50
+  task0_state03_B2 step 100
+  task0_state03_B2 step 150
+  task0_state03_B2 step 200
+DONE task0_state03_B2 success=False steps=220
+START task0_state03_B3 'In: What action should the robot take to pick up the black bowl next to the ramekin and place it on the plate?\nOut:'
+  task0_state03_B3 step 50
+  task0_state03_B3 step 100
+  task0_state03_B3 step 150
+  task0_state03_B3 step 200
+DONE task0_state03_B3 success=False steps=220
+C: 9/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 0, starts [3], worker 3bb2c1b4515c4a4186196be8d6402986
+START task0_state03_C1 'In: What action should the robot take to grab the black bowl between the plate and the ramekin and put it onto the plate?\nOut:'
+  task0_state03_C1 step 50
+  task0_state03_C1 step 100
+  task0_state03_C1 step 150
+  task0_state03_C1 step 200
+DONE task0_state03_C1 success=False steps=220
+START task0_state03_C2 'In: What action should the robot take to make the black bowl between the plate and the ramekin end up on the plate?\nOut:'
+  task0_state03_C2 step 50
+DONE task0_state03_C2 success=True steps=98
+START task0_state03_C3 "In: What action should the robot take to i'd like you to pick up the black bowl between the plate and the ramekin and place it on the plate?\nOut:"
+  task0_state03_C3 step 50
+DONE task0_state03_C3 success=True steps=87
+Paired start complete: task 0 start 3
+B: 12/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 0, starts [4], worker 9c33b76eede54096af5a40970c4fa29a
+START task0_state04_B1 'In: What action should the robot take to ?\nOut:'
+  task0_state04_B1 step 50
+  task0_state04_B1 step 100
+  task0_state04_B1 step 150
+  task0_state04_B1 step 200
+DONE task0_state04_B1 success=False steps=220
+START task0_state04_B2 'In: What action should the robot take to what is the weather like today?\nOut:'
+  task0_state04_B2 step 50
+  task0_state04_B2 step 100
+  task0_state04_B2 step 150
+  task0_state04_B2 step 200
+DONE task0_state04_B2 success=False steps=220
+START task0_state04_B3 'In: What action should the robot take to pick up the black bowl next to the ramekin and place it on the plate?\nOut:'
+  task0_state04_B3 step 50
+DONE task0_state04_B3 success=True steps=76
+C: 12/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 0, starts [4], worker 4da79b8eac7a4d22b5d0e62d8cc97f9b
+START task0_state04_C1 'In: What action should the robot take to grab the black bowl between the plate and the ramekin and put it onto the plate?\nOut:'
+  task0_state04_C1 step 50
+DONE task0_state04_C1 success=True steps=74
+START task0_state04_C2 'In: What action should the robot take to make the black bowl between the plate and the ramekin end up on the plate?\nOut:'
+  task0_state04_C2 step 50
+DONE task0_state04_C2 success=True steps=79
+START task0_state04_C3 "In: What action should the robot take to i'd like you to pick up the black bowl between the plate and the ramekin and place it on the plate?\nOut:"
+  task0_state04_C3 step 50
+  task0_state04_C3 step 100
+  task0_state04_C3 step 150
+  task0_state04_C3 step 200
+DONE task0_state04_C3 success=False steps=220
+Paired start complete: task 0 start 4
+B: 15/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 0, starts [5], worker e8f89dbd5ec54b2ea90a87d3174ee879
+START task0_state05_B1 'In: What action should the robot take to ?\nOut:'
+  task0_state05_B1 step 50
+  task0_state05_B1 step 100
+  task0_state05_B1 step 150
+  task0_state05_B1 step 200
+DONE task0_state05_B1 success=False steps=220
+START task0_state05_B2 'In: What action should the robot take to what is the weather like today?\nOut:'
+  task0_state05_B2 step 50
+  task0_state05_B2 step 100
+  task0_state05_B2 step 150
+  task0_state05_B2 step 200
+DONE task0_state05_B2 success=False steps=220
+START task0_state05_B3 'In: What action should the robot take to pick up the black bowl next to the ramekin and place it on the plate?\nOut:'
+  task0_state05_B3 step 50
+  task0_state05_B3 step 100
+  task0_state05_B3 step 150
+  task0_state05_B3 step 200
+DONE task0_state05_B3 success=False steps=220
+C: 15/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 0, starts [5], worker fdf22abc3dad49a29a34200248364716
+START task0_state05_C1 'In: What action should the robot take to grab the black bowl between the plate and the ramekin and put it onto the plate?\nOut:'
+  task0_state05_C1 step 50
+DONE task0_state05_C1 success=True steps=77
+START task0_state05_C2 'In: What action should the robot take to make the black bowl between the plate and the ramekin end up on the plate?\nOut:'
+  task0_state05_C2 step 50
+  task0_state05_C2 step 100
+  task0_state05_C2 step 150
+  task0_state05_C2 step 200
+DONE task0_state05_C2 success=False steps=220
+START task0_state05_C3 "In: What action should the robot take to i'd like you to pick up the black bowl between the plate and the ramekin and place it on the plate?\nOut:"
+  task0_state05_C3 step 50
+DONE task0_state05_C3 success=True steps=72
+Paired start complete: task 0 start 5
+B: 18/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 0, starts [6], worker 19d92fdb03584b73a5cdbd2111b3b577
+START task0_state06_B1 'In: What action should the robot take to ?\nOut:'
+  task0_state06_B1 step 50
+  task0_state06_B1 step 100
+DONE task0_state06_B1 success=True steps=111
+START task0_state06_B2 'In: What action should the robot take to what is the weather like today?\nOut:'
+  task0_state06_B2 step 50
+  task0_state06_B2 step 100
+  task0_state06_B2 step 150
+DONE task0_state06_B2 success=True steps=162
+START task0_state06_B3 'In: What action should the robot take to pick up the black bowl next to the ramekin and place it on the plate?\nOut:'
+  task0_state06_B3 step 50
+  task0_state06_B3 step 100
+  task0_state06_B3 step 150
+  task0_state06_B3 step 200
+DONE task0_state06_B3 success=False steps=220
+C: 18/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 0, starts [6], worker 47d9abe6d9794efcb16e909741f1bdcd
+START task0_state06_C1 'In: What action should the robot take to grab the black bowl between the plate and the ramekin and put it onto the plate?\nOut:'
+  task0_state06_C1 step 50
+DONE task0_state06_C1 success=True steps=75
+START task0_state06_C2 'In: What action should the robot take to make the black bowl between the plate and the ramekin end up on the plate?\nOut:'
+  task0_state06_C2 step 50
+DONE task0_state06_C2 success=True steps=78
+START task0_state06_C3 "In: What action should the robot take to i'd like you to pick up the black bowl between the plate and the ramekin and place it on the plate?\nOut:"
+  task0_state06_C3 step 50
+DONE task0_state06_C3 success=True steps=73
+Paired start complete: task 0 start 6
+B: 21/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 0, starts [7], worker a31a742457d84c679ebb895cc8546792
+START task0_state07_B1 'In: What action should the robot take to ?\nOut:'
+  task0_state07_B1 step 50
+  task0_state07_B1 step 100
+  task0_state07_B1 step 150
+  task0_state07_B1 step 200
+DONE task0_state07_B1 success=False steps=220
+START task0_state07_B2 'In: What action should the robot take to what is the weather like today?\nOut:'
+  task0_state07_B2 step 50
+  task0_state07_B2 step 100
+  task0_state07_B2 step 150
+  task0_state07_B2 step 200
+DONE task0_state07_B2 success=False steps=220
+START task0_state07_B3 'In: What action should the robot take to pick up the black bowl next to the ramekin and place it on the plate?\nOut:'
+  task0_state07_B3 step 50
+  task0_state07_B3 step 100
+  task0_state07_B3 step 150
+  task0_state07_B3 step 200
+DONE task0_state07_B3 success=False steps=220
+C: 21/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 0, starts [7], worker 28c094af4e904db7a4121d2dee6a6301
+START task0_state07_C1 'In: What action should the robot take to grab the black bowl between the plate and the ramekin and put it onto the plate?\nOut:'
+  task0_state07_C1 step 50
+DONE task0_state07_C1 success=True steps=91
+START task0_state07_C2 'In: What action should the robot take to make the black bowl between the plate and the ramekin end up on the plate?\nOut:'
+  task0_state07_C2 step 50
+DONE task0_state07_C2 success=True steps=88
+START task0_state07_C3 "In: What action should the robot take to i'd like you to pick up the black bowl between the plate and the ramekin and place it on the plate?\nOut:"
+  task0_state07_C3 step 50
+DONE task0_state07_C3 success=True steps=87
+Paired start complete: task 0 start 7
+B: 24/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 0, starts [8], worker acc87866da484f44a913333a0f8ca6b4
+START task0_state08_B1 'In: What action should the robot take to ?\nOut:'
+  task0_state08_B1 step 50
+  task0_state08_B1 step 100
+  task0_state08_B1 step 150
+  task0_state08_B1 step 200
+DONE task0_state08_B1 success=False steps=220
+START task0_state08_B2 'In: What action should the robot take to what is the weather like today?\nOut:'
+  task0_state08_B2 step 50
+  task0_state08_B2 step 100
+  task0_state08_B2 step 150
+  task0_state08_B2 step 200
+DONE task0_state08_B2 success=False steps=220
+START task0_state08_B3 'In: What action should the robot take to pick up the black bowl next to the ramekin and place it on the plate?\nOut:'
+  task0_state08_B3 step 50
+  task0_state08_B3 step 100
+  task0_state08_B3 step 150
+  task0_state08_B3 step 200
+DONE task0_state08_B3 success=False steps=220
+C: 24/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 0, starts [8], worker be7b5ce673964c57943a1bc605f63875
+START task0_state08_C1 'In: What action should the robot take to grab the black bowl between the plate and the ramekin and put it onto the plate?\nOut:'
+  task0_state08_C1 step 50
+DONE task0_state08_C1 success=True steps=80
+START task0_state08_C2 'In: What action should the robot take to make the black bowl between the plate and the ramekin end up on the plate?\nOut:'
+  task0_state08_C2 step 50
+  task0_state08_C2 step 100
+DONE task0_state08_C2 success=True steps=105
+START task0_state08_C3 "In: What action should the robot take to i'd like you to pick up the black bowl between the plate and the ramekin and place it on the plate?\nOut:"
+  task0_state08_C3 step 50
+DONE task0_state08_C3 success=True steps=87
+Paired start complete: task 0 start 8
+B: 27/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 0, starts [9], worker deefad6e11ab4e96bd81e009daafadfb
+START task0_state09_B1 'In: What action should the robot take to ?\nOut:'
+  task0_state09_B1 step 50
+  task0_state09_B1 step 100
+  task0_state09_B1 step 150
+  task0_state09_B1 step 200
+DONE task0_state09_B1 success=False steps=220
+START task0_state09_B2 'In: What action should the robot take to what is the weather like today?\nOut:'
+  task0_state09_B2 step 50
+  task0_state09_B2 step 100
+  task0_state09_B2 step 150
+  task0_state09_B2 step 200
+DONE task0_state09_B2 success=False steps=220
+START task0_state09_B3 'In: What action should the robot take to pick up the black bowl next to the ramekin and place it on the plate?\nOut:'
+  task0_state09_B3 step 50
+  task0_state09_B3 step 100
+  task0_state09_B3 step 150
+  task0_state09_B3 step 200
+DONE task0_state09_B3 success=False steps=220
+C: 27/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 0, starts [9], worker a2a12e8c03664d8fb3ac2ce536ceea49
+START task0_state09_C1 'In: What action should the robot take to grab the black bowl between the plate and the ramekin and put it onto the plate?\nOut:'
+  task0_state09_C1 step 50
+DONE task0_state09_C1 success=True steps=78
+START task0_state09_C2 'In: What action should the robot take to make the black bowl between the plate and the ramekin end up on the plate?\nOut:'
+  task0_state09_C2 step 50
+  task0_state09_C2 step 100
+DONE task0_state09_C2 success=True steps=104
+START task0_state09_C3 "In: What action should the robot take to i'd like you to pick up the black bowl between the plate and the ramekin and place it on the plate?\nOut:"
+  task0_state09_C3 step 50
+DONE task0_state09_C3 success=True steps=87
+Paired start complete: task 0 start 9
+B: 30/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 1, starts [0], worker 5ffe39f71a5e428ba4fbb453740fbd65
+START task1_state00_B1 'In: What action should the robot take to ?\nOut:'
+  task1_state00_B1 step 50
+  task1_state00_B1 step 100
+  task1_state00_B1 step 150
+  task1_state00_B1 step 200
+DONE task1_state00_B1 success=False steps=220
+START task1_state00_B2 'In: What action should the robot take to what is the weather like today?\nOut:'
+  task1_state00_B2 step 50
+  task1_state00_B2 step 100
+  task1_state00_B2 step 150
+  task1_state00_B2 step 200
+DONE task1_state00_B2 success=False steps=220
+START task1_state00_B3 'In: What action should the robot take to pick up the black bowl next to the cookie box and place it on the plate?\nOut:'
+  task1_state00_B3 step 50
+  task1_state00_B3 step 100
+  task1_state00_B3 step 150
+  task1_state00_B3 step 200
+DONE task1_state00_B3 success=False steps=220
+C: 30/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 1, starts [0], worker d7ebf24a772c4cd8983af0c1477f64e6
+START task1_state00_C1 'In: What action should the robot take to grab the black bowl next to the ramekin and put it onto the plate?\nOut:'
+  task1_state00_C1 step 50
+  task1_state00_C1 step 100
+DONE task1_state00_C1 success=True steps=111
+START task1_state00_C2 'In: What action should the robot take to make the black bowl next to the ramekin end up on the plate?\nOut:'
+  task1_state00_C2 step 50
+  task1_state00_C2 step 100
+DONE task1_state00_C2 success=True steps=116
+START task1_state00_C3 "In: What action should the robot take to i'd like you to pick up the black bowl next to the ramekin and place it on the plate?\nOut:"
+  task1_state00_C3 step 50
+  task1_state00_C3 step 100
+DONE task1_state00_C3 success=True steps=127
+Paired start complete: task 1 start 0
+B: 33/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 1, starts [1], worker 8d8ee5cc704747da89d1208957dc944f
+START task1_state01_B1 'In: What action should the robot take to ?\nOut:'
+  task1_state01_B1 step 50
+  task1_state01_B1 step 100
+  task1_state01_B1 step 150
+  task1_state01_B1 step 200
+DONE task1_state01_B1 success=False steps=220
+START task1_state01_B2 'In: What action should the robot take to what is the weather like today?\nOut:'
+  task1_state01_B2 step 50
+  task1_state01_B2 step 100
+  task1_state01_B2 step 150
+  task1_state01_B2 step 200
+DONE task1_state01_B2 success=False steps=220
+START task1_state01_B3 'In: What action should the robot take to pick up the black bowl next to the cookie box and place it on the plate?\nOut:'
+  task1_state01_B3 step 50
+  task1_state01_B3 step 100
+  task1_state01_B3 step 150
+  task1_state01_B3 step 200
+DONE task1_state01_B3 success=False steps=220
+C: 33/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 1, starts [1], worker f7dec47ddba7471d93e33625c33ee961
+START task1_state01_C1 'In: What action should the robot take to grab the black bowl next to the ramekin and put it onto the plate?\nOut:'
+  task1_state01_C1 step 50
+  task1_state01_C1 step 100
+DONE task1_state01_C1 success=True steps=104
+START task1_state01_C2 'In: What action should the robot take to make the black bowl next to the ramekin end up on the plate?\nOut:'
+  task1_state01_C2 step 50
+  task1_state01_C2 step 100
+  task1_state01_C2 step 150
+  task1_state01_C2 step 200
+DONE task1_state01_C2 success=False steps=220
+START task1_state01_C3 "In: What action should the robot take to i'd like you to pick up the black bowl next to the ramekin and place it on the plate?\nOut:"
+  task1_state01_C3 step 50
+  task1_state01_C3 step 100
+  task1_state01_C3 step 150
+  task1_state01_C3 step 200
+DONE task1_state01_C3 success=False steps=220
+Paired start complete: task 1 start 1
+B: 36/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 1, starts [2], worker deb7e008444c4d11b825c090959f7fd4
+START task1_state02_B1 'In: What action should the robot take to ?\nOut:'
+  task1_state02_B1 step 50
+  task1_state02_B1 step 100
+  task1_state02_B1 step 150
+  task1_state02_B1 step 200
+DONE task1_state02_B1 success=False steps=220
+START task1_state02_B2 'In: What action should the robot take to what is the weather like today?\nOut:'
+  task1_state02_B2 step 50
+  task1_state02_B2 step 100
+  task1_state02_B2 step 150
+  task1_state02_B2 step 200
+DONE task1_state02_B2 success=False steps=220
+START task1_state02_B3 'In: What action should the robot take to pick up the black bowl next to the cookie box and place it on the plate?\nOut:'
+  task1_state02_B3 step 50
+  task1_state02_B3 step 100
+  task1_state02_B3 step 150
+  task1_state02_B3 step 200
+DONE task1_state02_B3 success=False steps=220
+C: 36/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 1, starts [2], worker c6f4bee29c92429485c9aabfb27fc14d
+START task1_state02_C1 'In: What action should the robot take to grab the black bowl next to the ramekin and put it onto the plate?\nOut:'
+  task1_state02_C1 step 50
+  task1_state02_C1 step 100
+DONE task1_state02_C1 success=True steps=121
+START task1_state02_C2 'In: What action should the robot take to make the black bowl next to the ramekin end up on the plate?\nOut:'
+  task1_state02_C2 step 50
+  task1_state02_C2 step 100
+  task1_state02_C2 step 150
+  task1_state02_C2 step 200
+DONE task1_state02_C2 success=False steps=220
+START task1_state02_C3 "In: What action should the robot take to i'd like you to pick up the black bowl next to the ramekin and place it on the plate?\nOut:"
+  task1_state02_C3 step 50
+  task1_state02_C3 step 100
+DONE task1_state02_C3 success=True steps=136
+Paired start complete: task 1 start 2
+B: 39/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 1, starts [3], worker 3db414def25f4ccab4d87dca84f05af5
+START task1_state03_B1 'In: What action should the robot take to ?\nOut:'
+  task1_state03_B1 step 50
+  task1_state03_B1 step 100
+  task1_state03_B1 step 150
+  task1_state03_B1 step 200
+DONE task1_state03_B1 success=False steps=220
+START task1_state03_B2 'In: What action should the robot take to what is the weather like today?\nOut:'
+  task1_state03_B2 step 50
+  task1_state03_B2 step 100
+  task1_state03_B2 step 150
+  task1_state03_B2 step 200
+DONE task1_state03_B2 success=False steps=220
+START task1_state03_B3 'In: What action should the robot take to pick up the black bowl next to the cookie box and place it on the plate?\nOut:'
+  task1_state03_B3 step 50
+  task1_state03_B3 step 100
+  task1_state03_B3 step 150
+  task1_state03_B3 step 200
+DONE task1_state03_B3 success=False steps=220
+C: 39/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 1, starts [3], worker d552489117984999a671841b50ee74df
+START task1_state03_C1 'In: What action should the robot take to grab the black bowl next to the ramekin and put it onto the plate?\nOut:'
+  task1_state03_C1 step 50
+  task1_state03_C1 step 100
+  task1_state03_C1 step 150
+  task1_state03_C1 step 200
+DONE task1_state03_C1 success=False steps=220
+START task1_state03_C2 'In: What action should the robot take to make the black bowl next to the ramekin end up on the plate?\nOut:'
+  task1_state03_C2 step 50
+  task1_state03_C2 step 100
+  task1_state03_C2 step 150
+  task1_state03_C2 step 200
+DONE task1_state03_C2 success=False steps=220
+START task1_state03_C3 "In: What action should the robot take to i'd like you to pick up the black bowl next to the ramekin and place it on the plate?\nOut:"
+  task1_state03_C3 step 50
+  task1_state03_C3 step 100
+  task1_state03_C3 step 150
+  task1_state03_C3 step 200
+DONE task1_state03_C3 success=False steps=220
+Paired start complete: task 1 start 3
+B: 42/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 1, starts [4], worker 595665aea7dc4eb58583c91ed05922c9
+START task1_state04_B1 'In: What action should the robot take to ?\nOut:'
+  task1_state04_B1 step 50
+  task1_state04_B1 step 100
+  task1_state04_B1 step 150
+  task1_state04_B1 step 200
+DONE task1_state04_B1 success=False steps=220
+START task1_state04_B2 'In: What action should the robot take to what is the weather like today?\nOut:'
+  task1_state04_B2 step 50
+  task1_state04_B2 step 100
+  task1_state04_B2 step 150
+  task1_state04_B2 step 200
+DONE task1_state04_B2 success=False steps=220
+START task1_state04_B3 'In: What action should the robot take to pick up the black bowl next to the cookie box and place it on the plate?\nOut:'
+  task1_state04_B3 step 50
+  task1_state04_B3 step 100
+  task1_state04_B3 step 150
+  task1_state04_B3 step 200
+DONE task1_state04_B3 success=False steps=220
+C: 42/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 1, starts [4], worker d6ce4502a0d5471ea2723e53c1a14124
+START task1_state04_C1 'In: What action should the robot take to grab the black bowl next to the ramekin and put it onto the plate?\nOut:'
+  task1_state04_C1 step 50
+  task1_state04_C1 step 100
+DONE task1_state04_C1 success=True steps=131
+START task1_state04_C2 'In: What action should the robot take to make the black bowl next to the ramekin end up on the plate?\nOut:'
+  task1_state04_C2 step 50
+  task1_state04_C2 step 100
+  task1_state04_C2 step 150
+  task1_state04_C2 step 200
+DONE task1_state04_C2 success=False steps=220
+START task1_state04_C3 "In: What action should the robot take to i'd like you to pick up the black bowl next to the ramekin and place it on the plate?\nOut:"
+  task1_state04_C3 step 50
+  task1_state04_C3 step 100
+  task1_state04_C3 step 150
+  task1_state04_C3 step 200
+DONE task1_state04_C3 success=False steps=220
+Paired start complete: task 1 start 4
+B: 45/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 1, starts [5], worker ec76c1e6e54249cf94939ca5f62f6f78
+START task1_state05_B1 'In: What action should the robot take to ?\nOut:'
+  task1_state05_B1 step 50
+  task1_state05_B1 step 100
+  task1_state05_B1 step 150
+  task1_state05_B1 step 200
+DONE task1_state05_B1 success=False steps=220
+START task1_state05_B2 'In: What action should the robot take to what is the weather like today?\nOut:'
+  task1_state05_B2 step 50
+  task1_state05_B2 step 100
+  task1_state05_B2 step 150
+  task1_state05_B2 step 200
+DONE task1_state05_B2 success=False steps=220
+START task1_state05_B3 'In: What action should the robot take to pick up the black bowl next to the cookie box and place it on the plate?\nOut:'
+  task1_state05_B3 step 50
+  task1_state05_B3 step 100
+  task1_state05_B3 step 150
+  task1_state05_B3 step 200
+DONE task1_state05_B3 success=False steps=220
+C: 45/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 1, starts [5], worker 9e2576ade93249159e815ec05be5a875
+START task1_state05_C1 'In: What action should the robot take to grab the black bowl next to the ramekin and put it onto the plate?\nOut:'
+  task1_state05_C1 step 50
+DONE task1_state05_C1 success=True steps=98
+START task1_state05_C2 'In: What action should the robot take to make the black bowl next to the ramekin end up on the plate?\nOut:'
+  task1_state05_C2 step 50
+  task1_state05_C2 step 100
+  task1_state05_C2 step 150
+  task1_state05_C2 step 200
+DONE task1_state05_C2 success=False steps=220
+START task1_state05_C3 "In: What action should the robot take to i'd like you to pick up the black bowl next to the ramekin and place it on the plate?\nOut:"
+  task1_state05_C3 step 50
+  task1_state05_C3 step 100
+  task1_state05_C3 step 150
+  task1_state05_C3 step 200
+DONE task1_state05_C3 success=False steps=220
+Paired start complete: task 1 start 5
+B: 48/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 1, starts [6], worker 3fca777a7abe47d7b982d8eadd55301d
+START task1_state06_B1 'In: What action should the robot take to ?\nOut:'
+  task1_state06_B1 step 50
+  task1_state06_B1 step 100
+  task1_state06_B1 step 150
+  task1_state06_B1 step 200
+DONE task1_state06_B1 success=False steps=220
+START task1_state06_B2 'In: What action should the robot take to what is the weather like today?\nOut:'
+  task1_state06_B2 step 50
+  task1_state06_B2 step 100
+  task1_state06_B2 step 150
+  task1_state06_B2 step 200
+DONE task1_state06_B2 success=False steps=220
+START task1_state06_B3 'In: What action should the robot take to pick up the black bowl next to the cookie box and place it on the plate?\nOut:'
+  task1_state06_B3 step 50
+  task1_state06_B3 step 100
+  task1_state06_B3 step 150
+  task1_state06_B3 step 200
+DONE task1_state06_B3 success=False steps=220
+C: 48/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 1, starts [6], worker c59890e625414825b3402a17915d6998
+START task1_state06_C1 'In: What action should the robot take to grab the black bowl next to the ramekin and put it onto the plate?\nOut:'
+  task1_state06_C1 step 50
+  task1_state06_C1 step 100
+DONE task1_state06_C1 success=True steps=125
+START task1_state06_C2 'In: What action should the robot take to make the black bowl next to the ramekin end up on the plate?\nOut:'
+  task1_state06_C2 step 50
+  task1_state06_C2 step 100
+DONE task1_state06_C2 success=True steps=127
+START task1_state06_C3 "In: What action should the robot take to i'd like you to pick up the black bowl next to the ramekin and place it on the plate?\nOut:"
+  task1_state06_C3 step 50
+  task1_state06_C3 step 100
+DONE task1_state06_C3 success=True steps=123
+Paired start complete: task 1 start 6
+B: 51/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 1, starts [7], worker cd1c336ea8b04cbf9021430c78a05015
+START task1_state07_B1 'In: What action should the robot take to ?\nOut:'
+  task1_state07_B1 step 50
+  task1_state07_B1 step 100
+  task1_state07_B1 step 150
+  task1_state07_B1 step 200
+DONE task1_state07_B1 success=False steps=220
+START task1_state07_B2 'In: What action should the robot take to what is the weather like today?\nOut:'
+  task1_state07_B2 step 50
+  task1_state07_B2 step 100
+  task1_state07_B2 step 150
+  task1_state07_B2 step 200
+DONE task1_state07_B2 success=False steps=220
+START task1_state07_B3 'In: What action should the robot take to pick up the black bowl next to the cookie box and place it on the plate?\nOut:'
+  task1_state07_B3 step 50
+  task1_state07_B3 step 100
+  task1_state07_B3 step 150
+  task1_state07_B3 step 200
+DONE task1_state07_B3 success=False steps=220
+C: 51/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 1, starts [7], worker 2e76ed4140ba4fa281d252aba62e99d6
+START task1_state07_C1 'In: What action should the robot take to grab the black bowl next to the ramekin and put it onto the plate?\nOut:'
+  task1_state07_C1 step 50
+  task1_state07_C1 step 100
+DONE task1_state07_C1 success=True steps=117
+START task1_state07_C2 'In: What action should the robot take to make the black bowl next to the ramekin end up on the plate?\nOut:'
+  task1_state07_C2 step 50
+  task1_state07_C2 step 100
+  task1_state07_C2 step 150
+  task1_state07_C2 step 200
+DONE task1_state07_C2 success=False steps=220
+START task1_state07_C3 "In: What action should the robot take to i'd like you to pick up the black bowl next to the ramekin and place it on the plate?\nOut:"
+  task1_state07_C3 step 50
+  task1_state07_C3 step 100
+DONE task1_state07_C3 success=True steps=107
+Paired start complete: task 1 start 7
+B: 54/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 1, starts [8], worker ea7fd3cd9f9d4d568a50e1aa76c63336
+START task1_state08_B1 'In: What action should the robot take to ?\nOut:'
+  task1_state08_B1 step 50
+  task1_state08_B1 step 100
+  task1_state08_B1 step 150
+  task1_state08_B1 step 200
+DONE task1_state08_B1 success=False steps=220
+START task1_state08_B2 'In: What action should the robot take to what is the weather like today?\nOut:'
+  task1_state08_B2 step 50
+  task1_state08_B2 step 100
+  task1_state08_B2 step 150
+  task1_state08_B2 step 200
+DONE task1_state08_B2 success=False steps=220
+START task1_state08_B3 'In: What action should the robot take to pick up the black bowl next to the cookie box and place it on the plate?\nOut:'
+  task1_state08_B3 step 50
+  task1_state08_B3 step 100
+  task1_state08_B3 step 150
+  task1_state08_B3 step 200
+DONE task1_state08_B3 success=False steps=220
+C: 54/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 1, starts [8], worker 61f5b2b998ba480db8d6227ba3267a85
+START task1_state08_C1 'In: What action should the robot take to grab the black bowl next to the ramekin and put it onto the plate?\nOut:'
+  task1_state08_C1 step 50
+  task1_state08_C1 step 100
+  task1_state08_C1 step 150
+  task1_state08_C1 step 200
+DONE task1_state08_C1 success=False steps=220
+START task1_state08_C2 'In: What action should the robot take to make the black bowl next to the ramekin end up on the plate?\nOut:'
+  task1_state08_C2 step 50
+  task1_state08_C2 step 100
+  task1_state08_C2 step 150
+  task1_state08_C2 step 200
+DONE task1_state08_C2 success=False steps=220
+START task1_state08_C3 "In: What action should the robot take to i'd like you to pick up the black bowl next to the ramekin and place it on the plate?\nOut:"
+  task1_state08_C3 step 50
+  task1_state08_C3 step 100
+  task1_state08_C3 step 150
+  task1_state08_C3 step 200
+DONE task1_state08_C3 success=False steps=220
+Paired start complete: task 1 start 8
+B: 57/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 1, starts [9], worker 3ac8f48c0d3a464988d0221a369620ad
+START task1_state09_B1 'In: What action should the robot take to ?\nOut:'
+  task1_state09_B1 step 50
+  task1_state09_B1 step 100
+  task1_state09_B1 step 150
+  task1_state09_B1 step 200
+DONE task1_state09_B1 success=False steps=220
+START task1_state09_B2 'In: What action should the robot take to what is the weather like today?\nOut:'
+  task1_state09_B2 step 50
+  task1_state09_B2 step 100
+  task1_state09_B2 step 150
+  task1_state09_B2 step 200
+DONE task1_state09_B2 success=False steps=220
+START task1_state09_B3 'In: What action should the robot take to pick up the black bowl next to the cookie box and place it on the plate?\nOut:'
+  task1_state09_B3 step 50
+  task1_state09_B3 step 100
+  task1_state09_B3 step 150
+  task1_state09_B3 step 200
+DONE task1_state09_B3 success=False steps=220
+C: 57/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 1, starts [9], worker e61adbd97801404a95b4d7ba2b4a79da
+START task1_state09_C1 'In: What action should the robot take to grab the black bowl next to the ramekin and put it onto the plate?\nOut:'
+  task1_state09_C1 step 50
+  task1_state09_C1 step 100
+DONE task1_state09_C1 success=True steps=112
+START task1_state09_C2 'In: What action should the robot take to make the black bowl next to the ramekin end up on the plate?\nOut:'
+  task1_state09_C2 step 50
+  task1_state09_C2 step 100
+  task1_state09_C2 step 150
+  task1_state09_C2 step 200
+DONE task1_state09_C2 success=False steps=220
+START task1_state09_C3 "In: What action should the robot take to i'd like you to pick up the black bowl next to the ramekin and place it on the plate?\nOut:"
+  task1_state09_C3 step 50
+DONE task1_state09_C3 success=True steps=99
+Paired start complete: task 1 start 9
+B: 60/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 2, starts [0], worker 1bc471869f684825bd6b959f8035b6e8
+START task2_state00_B1 'In: What action should the robot take to ?\nOut:'
+  task2_state00_B1 step 50
+  task2_state00_B1 step 100
+  task2_state00_B1 step 150
+  task2_state00_B1 step 200
+DONE task2_state00_B1 success=False steps=220
+START task2_state00_B2 'In: What action should the robot take to what is the weather like today?\nOut:'
+  task2_state00_B2 step 50
+  task2_state00_B2 step 100
+  task2_state00_B2 step 150
+  task2_state00_B2 step 200
+DONE task2_state00_B2 success=False steps=220
+START task2_state00_B3 'In: What action should the robot take to pick up the black bowl next to the plate and place it on the plate?\nOut:'
+  task2_state00_B3 step 50
+  task2_state00_B3 step 100
+  task2_state00_B3 step 150
+  task2_state00_B3 step 200
+DONE task2_state00_B3 success=False steps=220
+C: 60/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 2, starts [0], worker efe170aa94cf4c99a8479c46cffb234d
+START task2_state00_C1 'In: What action should the robot take to grab the black bowl from table center and put it onto the plate?\nOut:'
+  task2_state00_C1 step 50
+  task2_state00_C1 step 100
+DONE task2_state00_C1 success=True steps=126
+START task2_state00_C2 'In: What action should the robot take to make the black bowl from the center of the table end up on the plate?\nOut:'
+  task2_state00_C2 step 50
+  task2_state00_C2 step 100
+DONE task2_state00_C2 success=True steps=124
+START task2_state00_C3 "In: What action should the robot take to i'd like you to pick up the black bowl from table center and place it on the plate?\nOut:"
+  task2_state00_C3 step 50
+  task2_state00_C3 step 100
+  task2_state00_C3 step 150
+  task2_state00_C3 step 200
+DONE task2_state00_C3 success=False steps=220
+Paired start complete: task 2 start 0
+B: 63/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 2, starts [1], worker 69f531bfdd59414cad8708e693a66dcc
+START task2_state01_B1 'In: What action should the robot take to ?\nOut:'
+  task2_state01_B1 step 50
+  task2_state01_B1 step 100
+  task2_state01_B1 step 150
+  task2_state01_B1 step 200
+DONE task2_state01_B1 success=False steps=220
+START task2_state01_B2 'In: What action should the robot take to what is the weather like today?\nOut:'
+  task2_state01_B2 step 50
+  task2_state01_B2 step 100
+  task2_state01_B2 step 150
+  task2_state01_B2 step 200
+DONE task2_state01_B2 success=False steps=220
+START task2_state01_B3 'In: What action should the robot take to pick up the black bowl next to the plate and place it on the plate?\nOut:'
+  task2_state01_B3 step 50
+  task2_state01_B3 step 100
+  task2_state01_B3 step 150
+  task2_state01_B3 step 200
+DONE task2_state01_B3 success=False steps=220
+C: 63/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 2, starts [1], worker 04f6fa67e8824cd0ab066e31086ecafd
+START task2_state01_C1 'In: What action should the robot take to grab the black bowl from table center and put it onto the plate?\nOut:'
+  task2_state01_C1 step 50
+  task2_state01_C1 step 100
+DONE task2_state01_C1 success=True steps=149
+START task2_state01_C2 'In: What action should the robot take to make the black bowl from the center of the table end up on the plate?\nOut:'
+  task2_state01_C2 step 50
+  task2_state01_C2 step 100
+  task2_state01_C2 step 150
+DONE task2_state01_C2 success=True steps=169
+START task2_state01_C3 "In: What action should the robot take to i'd like you to pick up the black bowl from table center and place it on the plate?\nOut:"
+  task2_state01_C3 step 50
+  task2_state01_C3 step 100
+DONE task2_state01_C3 success=True steps=117
+Paired start complete: task 2 start 1
+B: 66/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 2, starts [2], worker e668cd1091e54a23abbd73061ad134b3
+START task2_state02_B1 'In: What action should the robot take to ?\nOut:'
+  task2_state02_B1 step 50
+  task2_state02_B1 step 100
+  task2_state02_B1 step 150
+  task2_state02_B1 step 200
+DONE task2_state02_B1 success=False steps=220
+START task2_state02_B2 'In: What action should the robot take to what is the weather like today?\nOut:'
+  task2_state02_B2 step 50
+  task2_state02_B2 step 100
+  task2_state02_B2 step 150
+  task2_state02_B2 step 200
+DONE task2_state02_B2 success=False steps=220
+START task2_state02_B3 'In: What action should the robot take to pick up the black bowl next to the plate and place it on the plate?\nOut:'
+  task2_state02_B3 step 50
+  task2_state02_B3 step 100
+  task2_state02_B3 step 150
+  task2_state02_B3 step 200
+DONE task2_state02_B3 success=False steps=220
+C: 66/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 2, starts [2], worker d03ee52ac23a4393a1c18b487e5f7362
+START task2_state02_C1 'In: What action should the robot take to grab the black bowl from table center and put it onto the plate?\nOut:'
+  task2_state02_C1 step 50
+  task2_state02_C1 step 100
+DONE task2_state02_C1 success=True steps=109
+START task2_state02_C2 'In: What action should the robot take to make the black bowl from the center of the table end up on the plate?\nOut:'
+  task2_state02_C2 step 50
+  task2_state02_C2 step 100
+  task2_state02_C2 step 150
+DONE task2_state02_C2 success=True steps=182
+START task2_state02_C3 "In: What action should the robot take to i'd like you to pick up the black bowl from table center and place it on the plate?\nOut:"
+  task2_state02_C3 step 50
+DONE task2_state02_C3 success=True steps=95
+Paired start complete: task 2 start 2
+B: 69/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 2, starts [3], worker 006f724ed8b24faa9a6ec8c8189c2540
+START task2_state03_B1 'In: What action should the robot take to ?\nOut:'
+  task2_state03_B1 step 50
+  task2_state03_B1 step 100
+  task2_state03_B1 step 150
+  task2_state03_B1 step 200
+DONE task2_state03_B1 success=False steps=220
+START task2_state03_B2 'In: What action should the robot take to what is the weather like today?\nOut:'
+  task2_state03_B2 step 50
+  task2_state03_B2 step 100
+  task2_state03_B2 step 150
+  task2_state03_B2 step 200
+DONE task2_state03_B2 success=False steps=220
+START task2_state03_B3 'In: What action should the robot take to pick up the black bowl next to the plate and place it on the plate?\nOut:'
+  task2_state03_B3 step 50
+  task2_state03_B3 step 100
+  task2_state03_B3 step 150
+  task2_state03_B3 step 200
+DONE task2_state03_B3 success=False steps=220
+C: 69/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 2, starts [3], worker ced2bf27cd884387a80f631746ea4ba3
+START task2_state03_C1 'In: What action should the robot take to grab the black bowl from table center and put it onto the plate?\nOut:'
+  task2_state03_C1 step 50
+  task2_state03_C1 step 100
+  task2_state03_C1 step 150
+  task2_state03_C1 step 200
+DONE task2_state03_C1 success=False steps=220
+START task2_state03_C2 'In: What action should the robot take to make the black bowl from the center of the table end up on the plate?\nOut:'
+  task2_state03_C2 step 50
+DONE task2_state03_C2 success=True steps=99
+START task2_state03_C3 "In: What action should the robot take to i'd like you to pick up the black bowl from table center and place it on the plate?\nOut:"
+  task2_state03_C3 step 50
+DONE task2_state03_C3 success=True steps=92
+Paired start complete: task 2 start 3
+B: 72/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 2, starts [4], worker d99ef1cf165c429381aa57db42b8e43a
+START task2_state04_B1 'In: What action should the robot take to ?\nOut:'
+  task2_state04_B1 step 50
+  task2_state04_B1 step 100
+  task2_state04_B1 step 150
+  task2_state04_B1 step 200
+DONE task2_state04_B1 success=False steps=220
+START task2_state04_B2 'In: What action should the robot take to what is the weather like today?\nOut:'
+  task2_state04_B2 step 50
+  task2_state04_B2 step 100
+  task2_state04_B2 step 150
+  task2_state04_B2 step 200
+DONE task2_state04_B2 success=False steps=220
+START task2_state04_B3 'In: What action should the robot take to pick up the black bowl next to the plate and place it on the plate?\nOut:'
+  task2_state04_B3 step 50
+  task2_state04_B3 step 100
+  task2_state04_B3 step 150
+  task2_state04_B3 step 200
+DONE task2_state04_B3 success=False steps=220
+C: 72/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 2, starts [4], worker cd7a729f917a424289f454b29ba8a419
+START task2_state04_C1 'In: What action should the robot take to grab the black bowl from table center and put it onto the plate?\nOut:'
+  task2_state04_C1 step 50
+  task2_state04_C1 step 100
+DONE task2_state04_C1 success=True steps=110
+START task2_state04_C2 'In: What action should the robot take to make the black bowl from the center of the table end up on the plate?\nOut:'
+  task2_state04_C2 step 50
+  task2_state04_C2 step 100
+  task2_state04_C2 step 150
+  task2_state04_C2 step 200
+DONE task2_state04_C2 success=False steps=220
+START task2_state04_C3 "In: What action should the robot take to i'd like you to pick up the black bowl from table center and place it on the plate?\nOut:"
+  task2_state04_C3 step 50
+  task2_state04_C3 step 100
+DONE task2_state04_C3 success=True steps=105
+Paired start complete: task 2 start 4
+B: 75/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 2, starts [5], worker 7e18ef7246bb47d181f1268238789401
+START task2_state05_B1 'In: What action should the robot take to ?\nOut:'
+  task2_state05_B1 step 50
+  task2_state05_B1 step 100
+  task2_state05_B1 step 150
+  task2_state05_B1 step 200
+DONE task2_state05_B1 success=False steps=220
+START task2_state05_B2 'In: What action should the robot take to what is the weather like today?\nOut:'
+  task2_state05_B2 step 50
+  task2_state05_B2 step 100
+  task2_state05_B2 step 150
+  task2_state05_B2 step 200
+DONE task2_state05_B2 success=False steps=220
+START task2_state05_B3 'In: What action should the robot take to pick up the black bowl next to the plate and place it on the plate?\nOut:'
+  task2_state05_B3 step 50
+  task2_state05_B3 step 100
+  task2_state05_B3 step 150
+  task2_state05_B3 step 200
+DONE task2_state05_B3 success=False steps=220
+C: 75/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 2, starts [5], worker 92471af136304457868da4a55b0a005d
+START task2_state05_C1 'In: What action should the robot take to grab the black bowl from table center and put it onto the plate?\nOut:'
+  task2_state05_C1 step 50
+  task2_state05_C1 step 100
+  task2_state05_C1 step 150
+  task2_state05_C1 step 200
+DONE task2_state05_C1 success=False steps=220
+START task2_state05_C2 'In: What action should the robot take to make the black bowl from the center of the table end up on the plate?\nOut:'
+  task2_state05_C2 step 50
+  task2_state05_C2 step 100
+  task2_state05_C2 step 150
+  task2_state05_C2 step 200
+DONE task2_state05_C2 success=False steps=220
+START task2_state05_C3 "In: What action should the robot take to i'd like you to pick up the black bowl from table center and place it on the plate?\nOut:"
+  task2_state05_C3 step 50
+  task2_state05_C3 step 100
+  task2_state05_C3 step 150
+  task2_state05_C3 step 200
+DONE task2_state05_C3 success=False steps=220
+Paired start complete: task 2 start 5
+B: 78/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 2, starts [6], worker 644b6ffcfe664b2ea4be5bb1b9fa14ac
+START task2_state06_B1 'In: What action should the robot take to ?\nOut:'
+  task2_state06_B1 step 50
+  task2_state06_B1 step 100
+  task2_state06_B1 step 150
+  task2_state06_B1 step 200
+DONE task2_state06_B1 success=False steps=220
+START task2_state06_B2 'In: What action should the robot take to what is the weather like today?\nOut:'
+  task2_state06_B2 step 50
+  task2_state06_B2 step 100
+  task2_state06_B2 step 150
+  task2_state06_B2 step 200
+DONE task2_state06_B2 success=False steps=220
+START task2_state06_B3 'In: What action should the robot take to pick up the black bowl next to the plate and place it on the plate?\nOut:'
+  task2_state06_B3 step 50
+  task2_state06_B3 step 100
+  task2_state06_B3 step 150
+  task2_state06_B3 step 200
+DONE task2_state06_B3 success=False steps=220
+C: 78/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 2, starts [6], worker 625900ae4a8944869de2b4937fc3b27f
+START task2_state06_C1 'In: What action should the robot take to grab the black bowl from table center and put it onto the plate?\nOut:'
+  task2_state06_C1 step 50
+  task2_state06_C1 step 100
+DONE task2_state06_C1 success=True steps=110
+START task2_state06_C2 'In: What action should the robot take to make the black bowl from the center of the table end up on the plate?\nOut:'
+  task2_state06_C2 step 50
+DONE task2_state06_C2 success=True steps=98
+START task2_state06_C3 "In: What action should the robot take to i'd like you to pick up the black bowl from table center and place it on the plate?\nOut:"
+  task2_state06_C3 step 50
+  task2_state06_C3 step 100
+DONE task2_state06_C3 success=True steps=107
+Paired start complete: task 2 start 6
+B: 81/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 2, starts [7], worker 69d55112ee95463a9a00bcc77bcc4b9c
+START task2_state07_B1 'In: What action should the robot take to ?\nOut:'
+  task2_state07_B1 step 50
+  task2_state07_B1 step 100
+  task2_state07_B1 step 150
+  task2_state07_B1 step 200
+DONE task2_state07_B1 success=False steps=220
+START task2_state07_B2 'In: What action should the robot take to what is the weather like today?\nOut:'
+  task2_state07_B2 step 50
+  task2_state07_B2 step 100
+  task2_state07_B2 step 150
+  task2_state07_B2 step 200
+DONE task2_state07_B2 success=False steps=220
+START task2_state07_B3 'In: What action should the robot take to pick up the black bowl next to the plate and place it on the plate?\nOut:'
+  task2_state07_B3 step 50
+  task2_state07_B3 step 100
+  task2_state07_B3 step 150
+  task2_state07_B3 step 200
+DONE task2_state07_B3 success=False steps=220
+C: 81/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 2, starts [7], worker 1df7c12bc1ad41ad818675eb83c4570a
+START task2_state07_C1 'In: What action should the robot take to grab the black bowl from table center and put it onto the plate?\nOut:'
+  task2_state07_C1 step 50
+  task2_state07_C1 step 100
+DONE task2_state07_C1 success=True steps=104
+START task2_state07_C2 'In: What action should the robot take to make the black bowl from the center of the table end up on the plate?\nOut:'
+  task2_state07_C2 step 50
+  task2_state07_C2 step 100
+DONE task2_state07_C2 success=True steps=118
+START task2_state07_C3 "In: What action should the robot take to i'd like you to pick up the black bowl from table center and place it on the plate?\nOut:"
+  task2_state07_C3 step 50
+  task2_state07_C3 step 100
+DONE task2_state07_C3 success=True steps=109
+Paired start complete: task 2 start 7
+B: 84/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 2, starts [8], worker 0ef96923552f407a8397e9188df0d013
+START task2_state08_B1 'In: What action should the robot take to ?\nOut:'
+  task2_state08_B1 step 50
+  task2_state08_B1 step 100
+  task2_state08_B1 step 150
+  task2_state08_B1 step 200
+DONE task2_state08_B1 success=False steps=220
+START task2_state08_B2 'In: What action should the robot take to what is the weather like today?\nOut:'
+  task2_state08_B2 step 50
+  task2_state08_B2 step 100
+  task2_state08_B2 step 150
+  task2_state08_B2 step 200
+DONE task2_state08_B2 success=False steps=220
+START task2_state08_B3 'In: What action should the robot take to pick up the black bowl next to the plate and place it on the plate?\nOut:'
+  task2_state08_B3 step 50
+  task2_state08_B3 step 100
+  task2_state08_B3 step 150
+  task2_state08_B3 step 200
+DONE task2_state08_B3 success=False steps=220
+C: 84/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 2, starts [8], worker a56b2a0ed11c4b8596587cabbe507fe6
+START task2_state08_C1 'In: What action should the robot take to grab the black bowl from table center and put it onto the plate?\nOut:'
+  task2_state08_C1 step 50
+  task2_state08_C1 step 100
+DONE task2_state08_C1 success=True steps=130
+START task2_state08_C2 'In: What action should the robot take to make the black bowl from the center of the table end up on the plate?\nOut:'
+  task2_state08_C2 step 50
+  task2_state08_C2 step 100
+  task2_state08_C2 step 150
+  task2_state08_C2 step 200
+DONE task2_state08_C2 success=False steps=220
+START task2_state08_C3 "In: What action should the robot take to i'd like you to pick up the black bowl from table center and place it on the plate?\nOut:"
+  task2_state08_C3 step 50
+  task2_state08_C3 step 100
+  task2_state08_C3 step 150
+  task2_state08_C3 step 200
+DONE task2_state08_C3 success=False steps=220
+Paired start complete: task 2 start 8
+B: 87/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 2, starts [9], worker 7b8b1d619f4847c8bf301937e0684831
+START task2_state09_B1 'In: What action should the robot take to ?\nOut:'
+  task2_state09_B1 step 50
+  task2_state09_B1 step 100
+  task2_state09_B1 step 150
+  task2_state09_B1 step 200
+DONE task2_state09_B1 success=False steps=220
+START task2_state09_B2 'In: What action should the robot take to what is the weather like today?\nOut:'
+  task2_state09_B2 step 50
+  task2_state09_B2 step 100
+  task2_state09_B2 step 150
+  task2_state09_B2 step 200
+DONE task2_state09_B2 success=False steps=220
+START task2_state09_B3 'In: What action should the robot take to pick up the black bowl next to the plate and place it on the plate?\nOut:'
+  task2_state09_B3 step 50
+  task2_state09_B3 step 100
+  task2_state09_B3 step 150
+  task2_state09_B3 step 200
+DONE task2_state09_B3 success=False steps=220
+C: 87/90 complete; 30 paired starts
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Loading one frozen policy for task 2, starts [9], worker 2bf4b888bb2b449c96867115ade3d139
+START task2_state09_C1 'In: What action should the robot take to grab the black bowl from table center and put it onto the plate?\nOut:'
+  task2_state09_C1 step 50
+  task2_state09_C1 step 100
+DONE task2_state09_C1 success=True steps=114
+START task2_state09_C2 'In: What action should the robot take to make the black bowl from the center of the table end up on the plate?\nOut:'
+  task2_state09_C2 step 50
+  task2_state09_C2 step 100
+  task2_state09_C2 step 150
+  task2_state09_C2 step 200
+DONE task2_state09_C2 success=False steps=220
+START task2_state09_C3 "In: What action should the robot take to i'd like you to pick up the black bowl from table center and place it on the plate?\nOut:"
+  task2_state09_C3 step 50
+  task2_state09_C3 step 100
+DONE task2_state09_C3 success=True steps=110
+Paired start complete: task 2 start 9
+B 90/90 and C 90/90 complete.

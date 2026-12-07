@@ -1,0 +1,51 @@
+{
+  "run_id": "task8_state02_para1",
+  "task_id": 8,
+  "task_language": "pick up the black bowl next to the plate and place it on the plate",
+  "initial_state_index": 2,
+  "condition": "para1",
+  "instruction": "place the black bowl located next to the plate onto the plate",
+  "prompt": "In: What action should the robot take to place the black bowl located next to the plate onto the plate?\nOut:",
+  "protocol_sha256": "4e0da1c6900c8b800fc8476380a0bc53043dfd72aa6120227bb1af08a2ae1285",
+  "evaluator_sha256": "4c619e981d30e7dfa04201cecbc31f72d848343a294c59df700e9550aa55e5b0",
+  "policy_code_sha256": "86d439f992c9e4532033305dacba2abeb2ed5d76feffec4ba5912b2a819a185b",
+  "base_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+  "model": "base",
+  "suite": "libero_spatial",
+  "model_seed": 7,
+  "environment_seed": 0,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "worker_id": "89c388f67bc64ed994f53d034a84bbe1",
+  "versions": {
+    "torch": "2.7.1+cu128",
+    "transformers": "4.40.1",
+    "bitsandbytes": "0.48.2",
+    "robosuite": "1.4.1",
+    "mujoco": "3.1.6"
+  },
+  "status": "complete",
+  "success": false,
+  "steps": 220,
+  "initial_image_sha256": "caafdf0132166b0c1c5e62ddf10a2c38b0be2f72ae8d6a1a731c0cd6bd97cf95",
+  "initial_sim_state_sha256": "496a23c34d6e134a7f5cec66e3d248daf56a9420bd315d7137e9fe200b01630d",
+  "start_matches_earlier_studies": null,
+  "goal": [
+    "on",
+    "akita_black_bowl_1",
+    "plate_1"
+  ],
+  "target_max_lift_cm": 1.6002174751950093e-05,
+  "other_bowl_max_lift_cm": 2.786076397365278e-05,
+  "other_bowl_on_plate": false,
+  "first_action": [
+    0.09601339429616929,
+    -0.0013865477898541423,
+    0.0339810906672009,
+    4.831982009551039e-05,
+    4.201572315365443e-05,
+    0.00012604848426930881,
+    -1.0
+  ],
+  "peak_torch_allocated_gib": 4.722248077392578,
+  "wall_seconds": 78.44
+}

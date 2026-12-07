@@ -1,0 +1,4 @@
+*.py text eol=lf
+*.csv text eol=lf
+inputs/* -text
+environment/pip-freeze.txt -text

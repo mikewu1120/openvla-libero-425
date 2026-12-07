@@ -1,0 +1,3 @@
+Confirmed identical historical files: 549
+All A1/A3 pairs share their per-start worker.
+Groups B and C have zero rollouts.

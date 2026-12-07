@@ -1,0 +1,31 @@
+﻿task_id,task_key,init_state_idx,b3_location,b3_reference_ambiguous,target_to_anchor_xy_cm,other_to_anchor_xy_cm,A1_success,A1_other_on_plate,A1_other_on_plate_final,A1_other_first_on_plate_step,A1_steps,A2_success,A2_other_on_plate,A2_other_on_plate_final,A2_other_first_on_plate_step,A2_steps,B1_success,B1_other_on_plate,B1_other_on_plate_final,B1_other_first_on_plate_step,B1_steps,B2_success,B2_other_on_plate,B2_other_on_plate_final,B2_other_first_on_plate_step,B2_steps,B3_success,B3_other_on_plate,B3_other_on_plate_final,B3_other_first_on_plate_step,B3_steps,B3_outcome
+0,between_plate_ramekin,0,next to the ramekin,False,13.45276,13.14924,True,False,False,,80,False,False,False,,220,False,False,False,,220,False,False,False,,220,False,False,False,,220,neither
+0,between_plate_ramekin,1,next to the ramekin,True,13.74587,14.38554,True,False,False,,81,False,False,False,,220,False,False,False,,220,False,False,False,,220,True,False,False,,92,original_only
+0,between_plate_ramekin,2,next to the ramekin,True,9.32875,12.92406,True,False,False,,79,False,False,False,,220,False,False,False,,220,False,False,False,,220,False,False,False,,220,neither
+0,between_plate_ramekin,3,next to the ramekin,False,16.63938,11.59603,True,False,False,,76,True,False,False,,80,True,False,False,,159,False,False,False,,220,False,False,False,,220,neither
+0,between_plate_ramekin,4,next to the ramekin,False,14.43322,11.69582,True,False,False,,77,True,False,False,,79,False,False,False,,220,False,False,False,,220,True,False,False,,76,original_only
+0,between_plate_ramekin,5,next to the ramekin,False,14.53872,10.40014,True,False,False,,77,True,False,False,,78,False,False,False,,220,False,False,False,,220,False,False,False,,220,neither
+0,between_plate_ramekin,6,next to the ramekin,False,14.28054,11.35492,True,False,False,,70,True,False,False,,95,True,False,False,,111,True,False,False,,162,False,False,False,,220,neither
+0,between_plate_ramekin,7,next to the ramekin,False,15.45096,13.34265,True,False,False,,78,True,False,False,,91,False,False,False,,220,False,False,False,,220,False,False,False,,220,neither
+0,between_plate_ramekin,8,next to the ramekin,True,13.66097,14.09344,True,False,False,,90,True,False,False,,98,False,False,False,,220,False,False,False,,220,False,False,False,,220,neither
+0,between_plate_ramekin,9,next to the ramekin,False,14.4203,10.9046,True,False,False,,78,True,False,False,,76,False,False,False,,220,False,False,False,,220,False,False,False,,220,neither
+1,next_to_ramekin,0,next to the cookie box,False,38.43041,13.79027,True,False,False,,119,False,False,False,,220,False,False,False,,220,False,False,False,,220,False,True,True,124,220,other_only
+1,next_to_ramekin,1,next to the cookie box,False,36.88652,10.14295,True,False,False,,101,False,False,False,,220,False,False,False,,220,False,False,False,,220,False,False,False,,220,neither
+1,next_to_ramekin,2,next to the cookie box,False,36.9659,12.81664,True,False,False,,124,True,False,False,,120,False,False,False,,220,False,False,False,,220,False,False,False,,220,neither
+1,next_to_ramekin,3,next to the cookie box,False,38.2834,14.26921,True,False,False,,117,False,False,False,,220,False,False,False,,220,False,False,False,,220,False,True,True,107,220,other_only
+1,next_to_ramekin,4,next to the cookie box,False,38.30188,13.01363,True,False,False,,117,False,False,False,,220,False,False,False,,220,False,False,False,,220,False,True,True,109,220,other_only
+1,next_to_ramekin,5,next to the cookie box,False,37.73955,13.18978,True,False,False,,101,False,False,False,,220,False,False,False,,220,False,False,False,,220,False,True,False,113,220,other_only
+1,next_to_ramekin,6,next to the cookie box,False,36.90258,11.07073,True,False,False,,123,False,False,False,,220,False,False,False,,220,False,False,False,,220,False,False,False,,220,neither
+1,next_to_ramekin,7,next to the cookie box,False,37.65295,13.96238,True,False,False,,130,False,False,False,,220,False,False,False,,220,False,False,False,,220,False,True,True,153,220,other_only
+1,next_to_ramekin,8,next to the cookie box,False,38.60945,12.16223,False,False,False,,220,False,False,False,,220,False,False,False,,220,False,False,False,,220,False,True,False,191,220,other_only
+1,next_to_ramekin,9,next to the cookie box,False,38.04318,11.85641,True,False,False,,121,False,False,False,,220,False,False,False,,220,False,False,False,,220,False,True,True,104,220,other_only
+2,table_center,0,next to the plate,False,23.63772,12.96236,False,False,False,,220,False,False,False,,220,False,False,False,,220,False,False,False,,220,False,True,True,115,220,other_only
+2,table_center,1,next to the plate,False,23.76789,12.88089,True,False,False,,102,True,False,False,,132,False,False,False,,220,False,False,False,,220,False,True,True,105,220,other_only
+2,table_center,2,next to the plate,False,23.49062,12.13598,True,False,False,,101,True,False,False,,109,False,False,False,,220,False,False,False,,220,False,True,True,103,220,other_only
+2,table_center,3,next to the plate,False,23.11975,12.2055,True,False,False,,89,False,False,False,,220,False,False,False,,220,False,False,False,,220,False,True,True,152,220,other_only
+2,table_center,4,next to the plate,False,25.60755,17.76501,True,False,False,,99,True,False,False,,183,False,False,False,,220,False,False,False,,220,False,False,False,,220,neither
+2,table_center,5,next to the plate,False,25.30075,12.37032,False,False,False,,220,False,False,False,,220,False,False,False,,220,False,False,False,,220,False,False,False,,220,neither
+2,table_center,6,next to the plate,False,22.93048,13.21191,True,False,False,,103,True,False,False,,116,False,False,False,,220,False,False,False,,220,False,True,True,123,220,other_only
+2,table_center,7,next to the plate,False,23.82967,14.16496,True,False,False,,104,True,False,False,,141,False,False,False,,220,False,False,False,,220,False,False,False,,220,neither
+2,table_center,8,next to the plate,False,22.38567,12.3477,False,False,False,,220,False,False,False,,220,False,False,False,,220,False,False,False,,220,False,True,True,114,220,other_only
+2,table_center,9,next to the plate,False,24.01347,13.53954,False,False,False,,220,False,False,False,,220,False,False,False,,220,False,False,False,,220,False,True,True,109,220,other_only

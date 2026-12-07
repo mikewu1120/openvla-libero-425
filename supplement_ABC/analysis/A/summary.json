@@ -1,0 +1,157 @@
+{
+  "status": "complete",
+  "commit": "5f56ae3a90dcf0b6b2e52a7188f1729f3f0ab4aa",
+  "pip_freeze_sha256": "d6db998355a45a3221356455174735d07968e9ffc68d66db6c940b56070b13dd",
+  "comparisons": 80,
+  "starts": 30,
+  "by_condition": {
+    "A1": {
+      "comparisons": 30,
+      "reference_events": 25,
+      "current_events": 25,
+      "outcomes_match": 30,
+      "steps_match": 30,
+      "first_actions_bitwise_equal": 30,
+      "all_actions_bitwise_equal": 30,
+      "exact_case_matches": 30
+    },
+    "A2": {
+      "comparisons": 30,
+      "reference_events": 13,
+      "current_events": 13,
+      "outcomes_match": 30,
+      "steps_match": 30,
+      "first_actions_bitwise_equal": 30,
+      "all_actions_bitwise_equal": 29,
+      "exact_case_matches": 29
+    },
+    "A3": {
+      "comparisons": 10,
+      "reference_events": 9,
+      "current_events": 9,
+      "outcomes_match": 10,
+      "steps_match": 10,
+      "first_actions_bitwise_equal": 10,
+      "all_actions_bitwise_equal": 10,
+      "exact_case_matches": 10
+    },
+    "A4": {
+      "comparisons": 10,
+      "reference_events": 2,
+      "current_events": 2,
+      "outcomes_match": 10,
+      "steps_match": 10,
+      "first_actions_bitwise_equal": 10,
+      "all_actions_bitwise_equal": 10,
+      "exact_case_matches": 10
+    }
+  },
+  "by_task": {
+    "A1": {
+      "0": {
+        "comparisons": 10,
+        "reference_events": 10,
+        "current_events": 10,
+        "outcomes_match": 10,
+        "steps_match": 10,
+        "first_actions_bitwise_equal": 10,
+        "all_actions_bitwise_equal": 10,
+        "exact_case_matches": 10
+      },
+      "1": {
+        "comparisons": 10,
+        "reference_events": 9,
+        "current_events": 9,
+        "outcomes_match": 10,
+        "steps_match": 10,
+        "first_actions_bitwise_equal": 10,
+        "all_actions_bitwise_equal": 10,
+        "exact_case_matches": 10
+      },
+      "2": {
+        "comparisons": 10,
+        "reference_events": 6,
+        "current_events": 6,
+        "outcomes_match": 10,
+        "steps_match": 10,
+        "first_actions_bitwise_equal": 10,
+        "all_actions_bitwise_equal": 10,
+        "exact_case_matches": 10
+      }
+    },
+    "A2": {
+      "0": {
+        "comparisons": 10,
+        "reference_events": 7,
+        "current_events": 7,
+        "outcomes_match": 10,
+        "steps_match": 10,
+        "first_actions_bitwise_equal": 10,
+        "all_actions_bitwise_equal": 10,
+        "exact_case_matches": 10
+      },
+      "1": {
+        "comparisons": 10,
+        "reference_events": 1,
+        "current_events": 1,
+        "outcomes_match": 10,
+        "steps_match": 10,
+        "first_actions_bitwise_equal": 10,
+        "all_actions_bitwise_equal": 9,
+        "exact_case_matches": 9
+      },
+      "2": {
+        "comparisons": 10,
+        "reference_events": 5,
+        "current_events": 5,
+        "outcomes_match": 10,
+        "steps_match": 10,
+        "first_actions_bitwise_equal": 10,
+        "all_actions_bitwise_equal": 10,
+        "exact_case_matches": 10
+      }
+    },
+    "A3": {
+      "1": {
+        "comparisons": 10,
+        "reference_events": 9,
+        "current_events": 9,
+        "outcomes_match": 10,
+        "steps_match": 10,
+        "first_actions_bitwise_equal": 10,
+        "all_actions_bitwise_equal": 10,
+        "exact_case_matches": 10
+      }
+    },
+    "A4": {
+      "1": {
+        "comparisons": 10,
+        "reference_events": 2,
+        "current_events": 2,
+        "outcomes_match": 10,
+        "steps_match": 10,
+        "first_actions_bitwise_equal": 10,
+        "all_actions_bitwise_equal": 10,
+        "exact_case_matches": 10
+      }
+    }
+  },
+  "aggregate": {
+    "comparisons": 80,
+    "reference_events": 49,
+    "current_events": 49,
+    "outcomes_match": 80,
+    "steps_match": 80,
+    "first_actions_bitwise_equal": 80,
+    "all_actions_bitwise_equal": 79,
+    "exact_case_matches": 79
+  },
+  "differing_runtime_fields": {},
+  "same_worker_A3_pairs": 10,
+  "video_artifacts_checked": {
+    "new": 80,
+    "reference": 70,
+    "new_frames": 12017
+  },
+  "new_action_steps": 11937
+}

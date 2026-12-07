@@ -1,0 +1,167 @@
+\documentclass{article}
+\usepackage[preprint]{neurips_2025}
+\makeatletter
+\renewcommand{\@noticestring}{STATS 425 final project report, December 2026. Code, data and videos: \url{https://github.com/mikewu1120/openvla-libero-425}}
+\makeatother
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsmath,amssymb}
+\usepackage{nicefrac}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{caption}
+\captionsetup{font=small,skip=4pt}
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\floatsep}{6pt plus 2pt minus 2pt}
+
+\input{../wording_study/analysis/numbers.tex}
+\newcommand{\cmd}[1]{\textit{``#1''}}
+\newcommand{\gh}{\url{https://github.com/mikewu1120/openvla-libero-425}}
+
+\title{OpenVLA Follows Named Steps, Not Stated Goals:\\A Paired Wording Study on LIBERO-Spatial}
+
+\author{Hanzhang Yuan \And Mike Wu}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We evaluate whether the public OpenVLA-7B checkpoint for LIBERO-Spatial responds to the underlying goal of an instruction or to the way that instruction is phrased. Across \Nstarts{} fixed simulator starts (10 starts for each of the 10 tasks), we run eight instructions that refer to the exact same bowl, location, and plate, isolating wording as the only variable. Language is clearly required---the original training command reaches \rOrig\% success compared to \rEmpty\% for an empty instruction---and the policy relies on location phrases to identify the target bowl. Swapping in synonyms (\cmd{grab \ldots\ and put it}) or framing the steps as a polite request keeps performance within \adOrigWishSteps{} percentage points of the training command. By contrast, instructions that only describe the desired outcome (\cmd{make the black bowl \ldots\ end up on the plate}) drop by \adOrigEnd{} and \adOrigWish{} points (Holm-corrected $p<0.001$). In a $2\times2$ comparison, explicitly naming the actions accounts for a \facSteps{} point gain, whereas changing the sentence form shifts success by \facForm{} points. Most of these extra failures happen before the robot ever lifts the bowl. Moreover, how close OpenVLA's internal decision state stays to its state under the training command correlates much more strongly with rollout success ($\rho=\rhoCosLast$) than surface word overlap does ($\rho=\rhoRouge$). Light fine-tuning with QLoRA adapters does not resolve this behavior: a 15--18 point paraphrase gap remains, and a newly trained \cmd{clean the table} adapter improves offline action-token accuracy from 25.6\% to 79.2\%, yet the adapter and the base model together complete none of 24 closed-loop rollouts.
+\end{abstract}
+
+\section{Introduction}
+OpenVLA~\citep{kim2024openvla} maps a camera image and a text instruction to robot actions. Its LIBERO checkpoints were fine-tuned with one fixed sentence per task, but users phrase the same request in many ways. Recent robustness benchmarks report that fine-tuned VLAs barely react to language perturbations and may ignore the instruction altogether~\citep{zhou2025liberopro,fei2025liberoplus}. Their aggregate scores cannot say \emph{which} property of an instruction a policy responds to. We ask this narrow question for one public checkpoint.
+
+\textbf{Question.} To test whether OpenVLA acts on an instruction's goal or its specific wording, we evaluate three competing hypotheses: the policy might ignore language altogether (so an empty instruction would match the training command), it might act on the stated goal (so any phrasing naming the same bowl and plate would succeed equally), or it might overfit to the exact training string (so even simple synonyms would degrade performance).
+
+\textbf{Design.} LIBERO-Spatial~\citep{liu2023libero} suits this question: every scene has two identical black bowls, and only the location phrase says which one to move. Each wording runs from the same simulator state, so scene-to-scene variation, the main noise in small robot studies, cancels out.
+
+\textbf{Our contributions.} The checkpoint, the benchmark and the prompt template are used unchanged from prior work~\citep{kim2024openvla,liu2023libero}; everything else is ours. (1) A paired wording study: 8 wordings on the same \Nstarts{} starts of all 10 tasks (800 rollouts), with hash-checked starts, strings and tests frozen before running, and exact paired tests (Section~\ref{sec:main}). (2) A $2\times2$ test that separates naming the actions from the sentence form, with failure-stage, word-overlap and internal-state analyses (Section~\ref{sec:what}). (3) A test of whether light fine-tuning repairs the problem: QLoRA adapters trained on a 12\,GB laptop GPU, including a new \cmd{clean the table} task with demonstrations we collected (Section~\ref{sec:ft}). (4) Code, protocols, per-rollout records and videos at \gh. Taken together, our results rule out all three hypotheses; instead, the checkpoint relies on explicit action descriptions regardless of the exact verbs used, while struggling when only the end goal is stated.
+
+\section{Setup}\label{sec:setup}
+\textbf{Policy.} We use the public \texttt{openvla-7b-finetuned-libero-spatial} checkpoint (revision \texttt{962318c}), loaded in 4-bit NF4 with bfloat16 compute and greedy decoding. The prompt is OpenVLA's template \cmd{In: What action should the robot take to \{instruction\}?\textbackslash nOut:}. Instructions are lower-cased and end punctuation is removed, as in training. For each task we use LIBERO's fixed initial states 0--9. After 10 settling steps the policy acts for at most 220 steps. Success is LIBERO's goal predicate (the named bowl on the plate). We also record how high each bowl is lifted and whether the \emph{other} bowl ever reaches the plate.
+
+Table~\ref{tab:wordings} lists the eight wordings. All keep the object, the location phrase and the destination; they differ in verbs, in sentence form, and in how many of the two steps (pick up, place) they name. We wrote all strings and froze them, together with the planned tests, in a protocol file before any new rollout.
+
+\begin{table}[t]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{The eight wordings. \textsc{loc} is the task's location phrase, e.g.\ \emph{next to the ramekin}. \textbf{Steps}: how many of the two actions the sentence names. \textbf{Form}: command or wish.}
+\label{tab:wordings}
+\begin{tabular}{@{}lllc@{}}
+\toprule
+Short name & Instruction given to OpenVLA & Form & Steps \\
+\midrule
+training command & pick up the black bowl \textsc{loc} and place it on the plate & command & both \\
+grab / put & grab the black bowl \textsc{loc} and put it onto the plate & command & both \\
+wish + steps & i'd like you to pick up the black bowl \textsc{loc} and place it on the plate & wish & both \\
+place \ldots\ onto & place the black bowl located \textsc{loc} onto the plate & command & one \\
+find, then move & find the black bowl \textsc{loc}, then move it onto the plate & command & one \\
+goal-only command & make the black bowl \textsc{loc} end up on the plate & command & none \\
+goal-only wish & i'd like the black bowl \textsc{loc} to end up on the plate & wish & none \\
+empty & (no task words; the template is kept) & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Data.} The study has $8\times100=800$ paired rollouts. We ran 620 new rollouts on one RTX 5070 Ti and reuse 180 from our earlier follow-up runs on tasks 0--2 (same checkpoint, template, starts, seeds and machine); rerunning the training command on those 30 starts reproduced \repSame{} of \repN{} action sequences bit for bit. Every rollout stores hashes of its first frame and simulator state, and the analysis checks that all eight wordings of a start share one scene. This check caught a LIBERO quirk: in task 4, each further reset of one environment moves the cabinet and the stove by up to 1.3\,cm, and the saved initial states do not undo it. We therefore build a fresh environment for every rollout and reran task 4; the \rerunN{} first-run rollouts whose scene had not moved were reproduced bit for bit (\rerunSame{} of \rerunN).
+
+\textbf{Statistics.} For each planned pair of wordings we use a two-sided exact McNemar test on the starts where exactly one of the two succeeds, and Holm's correction over the nine planned tests~\citep{mcnemar1947,holm1979}. Intervals are 95\% percentile intervals from 5{,}000 bootstrap resamples of starts within each task, which keeps all wordings of a start together.
+
+\section{Language is used, and the object words are grounded}\label{sec:main}
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{../wording_study/analysis/fig_success.pdf}
+\caption{Outcome of each wording on the same \Nstarts{} starts. Left: blue is success (number at right; black line: 95\% bootstrap interval), orange means the named bowl was lifted at least 3\,cm but not placed, grey means it was never lifted. Right: successes out of 10 starts for each of the 10 tasks.}
+\label{fig:success}
+\end{figure}
+
+Figure~\ref{fig:success} shows each wording's outcome on the same \Nstarts{} starts. The training command succeeds on \sOrig{} of them. With the task words removed the policy succeeds on \sEmpty{} (Table~\ref{tab:tests}, last row). The image and the template alone almost never solve the task, which rules out the first hypothesis.
+
+In earlier follow-up runs on tasks 0--2 we kept the training command but changed the location phrase so that it described the \emph{other} bowl. That bowl then reached the plate on 14 of 30 starts, against 0 with the training command. In the present study, where every instruction names the correct bowl, the other bowl reached the plate in \otherWorded{} of \Nworded{} worded rollouts. The rewrites therefore keep the choice of bowl; what they change is whether the robot completes the task.
+
+\section{Named actions, not the goal, drive success}\label{sec:what}
+\begin{table}[t]
+\centering\small
+\caption{Planned paired comparisons on \Nstarts{} starts. Difference: success rate of the first wording minus the second, in percentage points, with 95\% bootstrap interval. Discordant: starts where only the first : only the second succeeded. $p$: exact McNemar, Holm-corrected over the nine tests.}
+\label{tab:tests}
+\begin{tabular}{@{}lrrcr@{}}
+\toprule
+Comparison & Difference & 95\% interval & Discordant & $p$ \\
+\midrule
+\testrows
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Goal-only phrasing hurts, while synonyms do not.} Because every rewrite in Table~\ref{tab:wordings} specifies the same bowl and plate, a goal-driven policy should perform consistently across all of them. Instead, Table~\ref{tab:tests} shows steep drops whenever the actions are omitted: \cmd{make \ldots\ end up on the plate} succeeds on \sEnd{} starts (\adOrigEnd{} points below the training command, \peOrigEnd), and \cmd{i'd like \ldots\ to end up on the plate} drops to \sWish{} (\adOrigWish{} points below, \peOrigWish). At the same time, the policy does not require exact string matching. Replacing the verbs with \cmd{grab \ldots\ and put it onto} actually yields \sGrab{} successes (\adOrigGrab{} more than the training command), and wrapping the original command in \cmd{i'd like you to} reduces success by only \adOrigWishSteps{} points (\peOrigWishSteps). The two phrasings that mention a single step land in the middle at \sParaA{} and \sParaB{} successes.
+
+\textbf{Naming the steps is what matters.} Four wordings form a $2\times2$ design: the sentence names both steps or only the goal, and it is a command or a wish. Naming the steps raises success by \facStepsA{} points within commands and \facStepsB{} within wishes (average \facSteps{}, 95\% interval \facStepsCI{}). The sentence form changes success by only \facForm{} points (\facFormCI{}). The failure stage agrees (Figure~\ref{fig:success}): the goal-only command and wish lift the named bowl on only \liftEnd{} and \liftWish{} starts, against \liftOrig{} for the training command, but once it is lifted they place it about as often (\sEnd{} of \liftEnd{} and \sWish{} of \liftWish{}, against \sOrig{} of \liftOrig{}). The lost successes are grasps that never start, not failures near the end.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{../wording_study/analysis/fig_similarity.pdf}
+\caption{Each point is one task and one rewrite (success over 10 starts). Left: word overlap with that task's training command. Right: cosine similarity of OpenVLA's decision state to its state under the training command, averaged over the 10 first frames.}
+\label{fig:sim}
+\end{figure}
+
+\textbf{Not word overlap.} Across the \cells{} task--rewrite cells, ROUGE-L overlap~\citep{lin2004rouge} with the training command is only weakly related to success (Spearman $\rho=\rhoRouge$, $p=\prhoRouge$; Figure~\ref{fig:sim}, left): the goal-only command shares more words with the training command than the two one-step sentences, yet succeeds far less often. We also look inside the model. For each start and wording we run one forward pass on the first camera frame and take the last-layer hidden state at the position that predicts the first action token. The cosine similarity between this decision state under a rewrite and under the training command tracks success much more closely ($\rho=\rhoCosLast$, $p$\prhoCosLast; Figure~\ref{fig:sim}, right). Averaged over tasks, it ranks the six rewrites in exactly their order of success: \cmd{grab \ldots\ put} stays closest to the training command and the two goal-only sentences move furthest. The model's own state separates step sentences from goal sentences; shared words do not.
+
+\section{Can light fine-tuning fix it?}\label{sec:ft}
+\textbf{Paraphrase study.} Before the work above, we fine-tuned the same checkpoint with QLoRA~\citep{dettmers2023qlora} (rank-8 adapters on the query and value projections, 300 updates, 4-bit base) on a laptop RTX 4080 (12\,GB). Each model was run on tasks 0--2, 10 starts each, with the training command and the two one-step sentences of Table~\ref{tab:wordings} (P1 = \cmd{place \ldots\ onto}, P2 = \cmd{find, then move}). Table~\ref{tab:ft} shows the results. Training on the original text raises overall success but leaves the gap between the command and the paraphrases at exactly 18.3 points (change 0.0, 95\% interval $[-15.0, 16.7]$). Adding two other paraphrases to training raises success further, but the gap change relative to original-only training is $-3.3$ points, $[-13.3, 6.7]$. This augmentation was designed after seeing the first results and reused the same test starts, so it is exploratory. Both adapters still flip some successes into failures (7 and 3 of 90 matched cases).
+
+\begin{table}[t]
+\centering\small
+\caption{Fine-tuning results (successes). Left: paraphrase study on tasks 0--2 (30 starts per wording, laptop RTX 4080). Gap: command rate minus the mean of P1 and P2. Right: the \cmd{clean the table} extension on 3 held-out layouts per instruction.}
+\label{tab:ft}
+\begin{minipage}[t]{0.64\linewidth}\centering\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Model & Cmd. & P1 & P2 & All & Gap \\
+\midrule
+Base checkpoint & 22/30 & 15/30 & 18/30 & 55/90 & 18.3 \\
+QLoRA, cmd.\ only & 24/30 & 19/30 & 18/30 & 61/90 & 18.3 \\
+QLoRA, + 2 paraphr. & 26/30 & 19/30 & 24/30 & 69/90 & 15.0 \\
+\bottomrule
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.34\linewidth}\centering\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Clean-up & Base & Adapt. \\
+\midrule
+Explicit request & 0/3 & 0/3 \\
+\textit{clean the table} & 0/3 & 0/3 \\
+Unseen wording & 0/3 & 0/3 \\
+Empty & 0/3 & 0/3 \\
+\bottomrule
+\end{tabular}
+\end{minipage}
+\end{table}
+
+\textbf{A goal-only request for a new task.} \cmd{Clean the table} is the extreme goal-only request: it names neither objects nor steps. In a custom LIBERO scene with a bowl, a plate and a basket, we collected 14 scripted demonstrations of putting both dishes in the basket. Each was labeled twice, with \cmd{put the bowl and the plate into the basket} and with \cmd{clean the table}, and we trained a new adapter with the recipe above. Offline, the adapter learned: on sampled validation frames, action-token accuracy rose from 25.6\% to 79.2\% and loss fell from 9.02 to 0.65. In closed loop it never succeeded: 0 of 12 rollouts for the base model and 0 of 12 for the adapter, over four instructions and three held-out layouts (800 steps each), with no detected two-finger grasp in any rollout. Because the explicit request also fails, this experiment cannot compare goal and step language on the new task. It does show that better imitation of demonstration actions does not produce a working policy, so offline scores cannot stand in for closed-loop tests.
+
+\section{Discussion and limitations}\label{sec:disc}
+\textbf{Takeaway.} Although this checkpoint uses language and grounds its location words, its behavior is tied to step-by-step motion descriptions rather than end-state goals. Phrasings that mention both picking up and placing the bowl perform close to the training command regardless of verb choice or politeness, whereas goal-only instructions lose roughly a third of their successes---primarily because the grasp is never initiated. This aligns with the LIBERO-Spatial training distribution, where every instruction follows the fixed \cmd{pick up \ldots\ and place it on \ldots} template. The 7B language backbone generalizes across synonyms within that structure but not to goal-level phrasing, and the small QLoRA adapters we trained did not close the paraphrase gap either. Practically, deploying this checkpoint requires rewriting user requests into explicit action steps, and evaluating language robustness requires paired comparisons rather than aggregate benchmark scores.
+
+\textbf{Limits.} We test one checkpoint, one benchmark suite and one model seed. Decoding is greedy, so each start gives one outcome, and our unit of replication is the start (10 per task). Each wording is one hand-written string per task, so other phrasings may behave differently. On the table-center task the goal-only and wish sentences say \cmd{from the center of the table} while the command says \cmd{from table center}. The prompt template is fixed; in a 60-rollout side test, moving the instruction out of it lowered the training command from 25/30 to 19/30. GPU type changes results: on the same 30 starts the training command succeeded 22 times on the laptop RTX 4080 and 25 times on the RTX 5070 Ti, so we compare wordings only within one machine. The internal-state analysis is correlational and uses the first frame only. The fine-tuning studies use one training seed and few test layouts.
+
+\textbf{Conclusion.} Across \Nstarts{} matched starts spanning all ten LIBERO-Spatial tasks, the fine-tuned OpenVLA checkpoint generalizes across verb synonyms and sentence forms as long as the actions are named, but degrades significantly when given goal-only instructions; the light fine-tuning we tried did not remove its sensitivity to wording. All code, protocols, rollout logs, and videos are available at \gh.
+
+{\footnotesize\setlength{\bibsep}{1.5pt}
+\bibliographystyle{plainnat}
+\begin{thebibliography}{9}
+\bibitem[Dettmers et~al.(2023)]{dettmers2023qlora} T.~Dettmers, A.~Pagnoni, A.~Holtzman, and L.~Zettlemoyer. QLoRA: Efficient finetuning of quantized LLMs. In \emph{NeurIPS}, 2023.
+\bibitem[Fei et~al.(2026)]{fei2025liberoplus} S.~Fei et~al. LIBERO-Plus: A progressive robustness benchmark for visual-language-action models. In \emph{CVPR}, 2026. arXiv:2510.13626.
+\bibitem[Holm(1979)]{holm1979} S.~Holm. A simple sequentially rejective multiple test procedure. \emph{Scandinavian Journal of Statistics}, 6(2):65--70, 1979.
+\bibitem[Kim et~al.(2024)]{kim2024openvla} M.~J. Kim, K.~Pertsch, S.~Karamcheti, et~al. OpenVLA: An open-source vision-language-action model. In \emph{CoRL}, 2024.
+\bibitem[Lin(2004)]{lin2004rouge} C.-Y. Lin. ROUGE: A package for automatic evaluation of summaries. In \emph{Text Summarization Branches Out}, 2004.
+\bibitem[Liu et~al.(2023)]{liu2023libero} B.~Liu, Y.~Zhu, C.~Gao, Y.~Feng, Q.~Liu, Y.~Zhu, and P.~Stone. LIBERO: Benchmarking knowledge transfer for lifelong robot learning. In \emph{NeurIPS Datasets and Benchmarks}, 2023.
+\bibitem[McNemar(1947)]{mcnemar1947} Q.~McNemar. Note on the sampling error of the difference between correlated proportions or percentages. \emph{Psychometrika}, 12(2):153--157, 1947.
+\bibitem[Zhou et~al.(2025)]{zhou2025liberopro} X.~Zhou et~al. LIBERO-PRO: Towards robust and fair evaluation of vision-language-action models beyond memorization. \emph{arXiv:2510.03827}, 2025.
+\end{thebibliography}
+}
+\end{document}

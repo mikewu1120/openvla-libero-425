@@ -1,0 +1,3 @@
+# The runner records exact protocol/evaluator bytes to keep paired runs comparable.
+protocol.json text eol=lf
+run.py text eol=lf

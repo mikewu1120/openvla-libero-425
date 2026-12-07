@@ -1,0 +1,3 @@
+run.py text eol=lf
+design.py text eol=lf
+run_and_analyze.cmd text eol=crlf

@@ -1,0 +1,19 @@
+Prior HEAD: 68c56dcb83f0f6878505469e815b906a524417f3
+## codex/indirect-instruction-study
+ m LIBERO
+?? supplement_ABC/
+ 8f1084e3132a39270c3a13ebe37270a43ece2a01 LIBERO (heads/master)
+ c8f03f48af692657d3060c19588038c7220e9af9 openvla (heads/main)
+diff --git a/libero/libero/envs/env_wrapper.py b/libero/libero/envs/env_wrapper.py
+index b5a732b..cfe3cdb 100644
+--- a/libero/libero/envs/env_wrapper.py
++++ b/libero/libero/envs/env_wrapper.py
+@@ -95,8 +95,6 @@ class ControlEnv:
+                 success = True
+             except RandomizationError:
+                 pass
+-            finally:
+-                continue
+ 
+         return ret
+ 

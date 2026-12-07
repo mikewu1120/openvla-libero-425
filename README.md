@@ -1,12 +1,15 @@
 # Language Robustness and Task Execution in OpenVLA
 
-**Mike · STATS 425 final project · RTX 4080 Laptop GPU (12,282 MiB VRAM)**
+**Hanzhang Yuan and Mike Wu · STATS 425 final project · RTX 5070 Ti (wording study) and RTX 4080 Laptop GPU (fine-tuning, 12,282 MiB VRAM)**
 
-The final project contains **270 paired LIBERO-Spatial rollouts and 24 custom cleanup trials**, comparing familiar-task paraphrases and explicit dish collection with “clean the table.” All results are local simulation results.
+The final report is a paired wording study: eight instructions that name the same bowl and plate, run from the same 100 LIBERO-Spatial starts (800 rollouts; see [`wording_study/`](wording_study/README.md)). Sentences that name the pick-up and place steps work about as well as the training command; sentences that state only the goal lose 24–27 points. The fine-tuning and cleanup studies below are Section 5 of the report.
+
+The fine-tuning studies contain **270 paired LIBERO-Spatial rollouts and 24 custom cleanup trials**, comparing familiar-task paraphrases and explicit dish collection with “clean the table.” All results are local simulation results.
 
 ## Final deliverables
 
-- [Final report: five body pages plus references](final_project/OpenVLA_Final_Report.pdf)
+- [Final report: five pages including references](report/main.pdf) ([LaTeX source](report/main.tex))
+- [Earlier report draft on the fine-tuning and cleanup studies](final_project/OpenVLA_Final_Report.pdf)
 - [Editable PowerPoint: 16 slides, two embedded videos](final_project/OpenVLA_Final.pptx)
 - [Static slide PDF: 16 pages](final_project/OpenVLA_Slides.pdf)
 - [Browser presentation](https://mikewu1120.github.io/openvla-libero-425/final_project/presentation.html)
@@ -37,7 +40,10 @@ Each adapter starts independently from `openvla/openvla-7b-finetuned-libero-spat
 
 ## Repository map
 
-- `final_project/`: final report, slides, notes, figures, comparison videos, 270 rollout videos, and original-study evidence.
+- `report/`: the final report (PDF and LaTeX); every number in it is read from `wording_study/analysis/numbers.tex`.
+- `wording_study/`: the main 800-rollout paired wording study, internal-state probe, statistics and figures.
+- `intent_study/`, `template_study/`, `supplement_ABC/`: earlier paired follow-up runs (indirect requests, prompt template, wording controls); the wording study reuses 180 rollouts from `supplement_ABC/`.
+- `final_project/`: earlier report draft, slides, notes, figures, comparison videos, 270 rollout videos, and original-study evidence.
 - `cleanup_experiment/`: task/collection/evaluation source, accepted demonstration arrays, all collection-attempt records including failures, adapter/logs, and 24 evaluation records/videos.
 - `language_experiment/`: original paired-study source and recorded summaries restored from the existing source archive.
 - `improvement/`: relevant paraphrase-augmentation source and summaries; this is part of the final language study.

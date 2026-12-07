@@ -1,0 +1,18 @@
+{
+  "previous_HEAD": "68c56dcb83f0f6878505469e815b906a524417f3",
+  "python": "3.11.15 | packaged by Anaconda, Inc. | (main, Mar 11 2026, 17:12:15) [MSC v.1942 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti, 610.88, 16303 MiB",
+  "packages": {
+    "torch": "2.7.1+cu128",
+    "torchvision": "0.22.1+cu128",
+    "transformers": "4.40.1",
+    "bitsandbytes": "0.48.2",
+    "robosuite": "1.4.1",
+    "mujoco": "3.1.6",
+    "numpy": "1.26.4",
+    "tensorflow": "2.15.1",
+    "imageio-ffmpeg": "0.6.0"
+  },
+  "checkpoint_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873"
+}

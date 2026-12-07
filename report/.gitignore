@@ -1,0 +1,5 @@
+# Local Overleaf bundle (rebuilt from main.tex) and TeX build artifacts
+overleaf_upload.zip
+*.aux
+*.log
+*.out

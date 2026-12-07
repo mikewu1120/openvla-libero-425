@@ -1,0 +1,5 @@
+﻿first,second,contrast,n,both,first_only,second_only,neither,difference_first_minus_second_pp,p_exact,p_holm,reject_at_0_05
+C0,C3,句型，均含原动作短语,30,18,7,1,4,20.0,0.0703125,0.2109375,False
+C2,C4,句型，均只给终点,30,10,4,3,13,3.3333333333333335,1.0,1.0,False
+C0,C2,动作步骤，均为祈使句,30,13,12,1,4,36.666666666666664,0.00341796875,0.013671875,True
+C0,C1,原动词与近义改写，均为含动作的祈使句,30,21,4,3,2,3.3333333333333335,1.0,1.0,False

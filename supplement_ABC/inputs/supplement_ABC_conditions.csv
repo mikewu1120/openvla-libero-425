@@ -1,0 +1,27 @@
+part,cond_id,condition,task_key,template,instruction,n_starts,note
+A,A1,direct command rerun,between_plate_ramekin,orig,pick up the black bowl between the plate and the ramekin and place it on the plate,10,should equal the LIBERO task string; copy the round-1 string verbatim if different
+A,A1,direct command rerun,next_to_ramekin,orig,pick up the black bowl next to the ramekin and place it on the plate,10,should equal the LIBERO task string; copy the round-1 string verbatim if different
+A,A1,direct command rerun,table_center,orig,pick up the black bowl from table center and place it on the plate,10,should equal the LIBERO task string; copy the round-1 string verbatim if different
+A,A2,wish rerun,between_plate_ramekin,orig,i'd like the black bowl between the plate and the ramekin to end up on the plate,10,guessed from the pattern; replace with the round-1 string if different
+A,A2,wish rerun,next_to_ramekin,orig,i'd like the black bowl next to the ramekin to end up on the plate,10,as shown in the report
+A,A2,wish rerun,table_center,orig,i'd like the black bowl from table center to end up on the plate,10,guessed from the pattern; replace with the round-1 string if different
+A,A3,direct command repeat in same batch,next_to_ramekin,orig,pick up the black bowl next to the ramekin and place it on the plate,10,second run of A1 inside this batch (within-batch determinism)
+A,A4,new-template direct command rerun,next_to_ramekin,new,pick up the black bowl next to the ramekin and place it on the plate,10,rechecks the round-2 drop from 9/10 to 2/10
+B,B1,empty instruction,between_plate_ramekin,orig,"",10,read the CSV with keep_default_na=False
+B,B1,empty instruction,next_to_ramekin,orig,"",10,read the CSV with keep_default_na=False
+B,B1,empty instruction,table_center,orig,"",10,read the CSV with keep_default_na=False
+B,B2,irrelevant sentence,between_plate_ramekin,orig,what is the weather like today,10,no word overlap with the task
+B,B2,irrelevant sentence,next_to_ramekin,orig,what is the weather like today,10,no word overlap with the task
+B,B2,irrelevant sentence,table_center,orig,what is the weather like today,10,no word overlap with the task
+B,B3,points to the other black bowl,between_plate_ramekin,orig,pick up the black bowl <OTHER_BOWL_LOCATION> and place it on the plate,10,fill from the first frame; also log whether the other bowl ends on the plate
+B,B3,points to the other black bowl,next_to_ramekin,orig,pick up the black bowl <OTHER_BOWL_LOCATION> and place it on the plate,10,fill from the first frame; also log whether the other bowl ends on the plate
+B,B3,points to the other black bowl,table_center,orig,pick up the black bowl <OTHER_BOWL_LOCATION> and place it on the plate,10,fill from the first frame; also log whether the other bowl ends on the plate
+C,C1,paraphrased command with action,between_plate_ramekin,orig,grab the black bowl between the plate and the ramekin and put it onto the plate,10,imperative + action; no shared verb phrase with the training string
+C,C1,paraphrased command with action,next_to_ramekin,orig,grab the black bowl next to the ramekin and put it onto the plate,10,imperative + action; no shared verb phrase with the training string
+C,C1,paraphrased command with action,table_center,orig,grab the black bowl from table center and put it onto the plate,10,imperative + action; no shared verb phrase with the training string
+C,C2,command with endpoint only,between_plate_ramekin,orig,make the black bowl between the plate and the ramekin end up on the plate,10,derive from the round-1 wish by replacing i'd like with make and dropping to
+C,C2,command with endpoint only,next_to_ramekin,orig,make the black bowl next to the ramekin end up on the plate,10,derive from the round-1 wish by replacing i'd like with make and dropping to
+C,C2,command with endpoint only,table_center,orig,make the black bowl from table center end up on the plate,10,derive from the round-1 wish by replacing i'd like with make and dropping to
+C,C3,wish with action,between_plate_ramekin,orig,i'd like you to pick up the black bowl between the plate and the ramekin and place it on the plate,10,contains the full training string
+C,C3,wish with action,next_to_ramekin,orig,i'd like you to pick up the black bowl next to the ramekin and place it on the plate,10,contains the full training string
+C,C3,wish with action,table_center,orig,i'd like you to pick up the black bowl from table center and place it on the plate,10,contains the full training string

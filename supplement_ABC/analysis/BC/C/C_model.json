@@ -1,0 +1,70 @@
+{
+  "formula": "success ~ mood * action + task + (1 | task_and_state)",
+  "reference": "imperative with endpoint only (C2), between_plate_ramekin",
+  "cells": [
+    "C2",
+    "C4",
+    "C0",
+    "C3"
+  ],
+  "n_observations": 120,
+  "n_starts": 30,
+  "all_success_starts": 9,
+  "all_failure_starts": 3,
+  "optimizer": "marginal maximum likelihood, Gauss-Hermite quadrature, L-BFGS-B",
+  "status": "fitted",
+  "random_intercept_sd": 2.3414727875609875,
+  "zero_variance_boundary": false,
+  "log_likelihood": -59.76344365879008,
+  "quadrature_order": 128,
+  "coefficients": [
+    {
+      "term": "intercept_C2_task0",
+      "estimate": 1.1664173791815144,
+      "se": 1.0551964775668623,
+      "odds_ratio": 3.210470113368424,
+      "wald95_lower_or": 0.40586701858561536,
+      "wald95_upper_or": 25.3953089973918
+    },
+    {
+      "term": "wish_vs_imperative_given_endpoint",
+      "estimate": -0.2724862408296722,
+      "se": 0.740253347187906,
+      "odds_ratio": 0.7614839064898968,
+      "wald95_lower_or": 0.17846618405969414,
+      "wald95_upper_or": 3.2491182735725475
+    },
+    {
+      "term": "explicit_vs_endpoint_given_imperative",
+      "estimate": 3.292672655698594,
+      "se": 1.0010175388979528,
+      "odds_ratio": 26.914701344356896,
+      "wald95_lower_or": 3.7837452711174087,
+      "wald95_upper_or": 191.45082360208625
+    },
+    {
+      "term": "wish_x_explicit",
+      "estimate": -1.6618290194508991,
+      "se": 1.1482969767051785,
+      "odds_ratio": 0.18979153005185098,
+      "wald95_lower_or": 0.019991467182320918,
+      "wald95_upper_or": 1.8018099697693526
+    },
+    {
+      "term": "task1_vs_task0",
+      "estimate": -2.8005408133054743,
+      "se": 1.3676365762510705,
+      "odds_ratio": 0.060777184625474726,
+      "wald95_lower_or": 0.004164915687367965,
+      "wald95_upper_or": 0.8869005877363617
+    },
+    {
+      "term": "task2_vs_task0",
+      "estimate": -1.3751545891508123,
+      "se": 1.3352496577915114,
+      "odds_ratio": 0.2528005125673394,
+      "wald95_lower_or": 0.018459136481996808,
+      "wald95_upper_or": 3.462139153510191
+    }
+  ]
+}

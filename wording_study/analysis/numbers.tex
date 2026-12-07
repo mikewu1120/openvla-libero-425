@@ -1,0 +1,153 @@
+\newcommand{\Nstarts}{100}
+\newcommand{\Ntasks}{10}
+\newcommand{\sOrig}{77}
+\newcommand{\rOrig}{77}
+\newcommand{\ciOrig}{[70, 84]}
+\newcommand{\liftOrig}{85}
+\newcommand{\liftfailOrig}{8}
+\newcommand{\noliftOrig}{15}
+\newcommand{\failOrig}{23}
+\newcommand{\otherOrig}{0}
+\newcommand{\ptOrig}{10, 9, 6, 9, 5, 10, 10, 4, 6, 8}
+\newcommand{\sGrab}{80}
+\newcommand{\rGrab}{80}
+\newcommand{\ciGrab}{[73, 87]}
+\newcommand{\liftGrab}{84}
+\newcommand{\liftfailGrab}{4}
+\newcommand{\noliftGrab}{16}
+\newcommand{\failGrab}{20}
+\newcommand{\otherGrab}{0}
+\newcommand{\ptGrab}{8, 8, 8, 9, 8, 10, 10, 6, 4, 9}
+\newcommand{\sParaA}{64}
+\newcommand{\rParaA}{64}
+\newcommand{\ciParaA}{[56, 72]}
+\newcommand{\liftParaA}{71}
+\newcommand{\liftfailParaA}{7}
+\newcommand{\noliftParaA}{29}
+\newcommand{\failParaA}{36}
+\newcommand{\otherParaA}{0}
+\newcommand{\ptParaA}{7, 4, 7, 10, 5, 4, 9, 7, 5, 6}
+\newcommand{\sParaB}{72}
+\newcommand{\rParaB}{72}
+\newcommand{\ciParaB}{[64, 80]}
+\newcommand{\liftParaB}{79}
+\newcommand{\liftfailParaB}{7}
+\newcommand{\noliftParaB}{21}
+\newcommand{\failParaB}{28}
+\newcommand{\otherParaB}{0}
+\newcommand{\ptParaB}{9, 7, 5, 8, 5, 10, 8, 8, 6, 6}
+\newcommand{\sEnd}{53}
+\newcommand{\rEnd}{53}
+\newcommand{\ciEnd}{[45, 61]}
+\newcommand{\liftEnd}{59}
+\newcommand{\liftfailEnd}{6}
+\newcommand{\noliftEnd}{41}
+\newcommand{\failEnd}{47}
+\newcommand{\otherEnd}{0}
+\newcommand{\ptEnd}{6, 2, 6, 8, 6, 8, 9, 1, 3, 4}
+\newcommand{\sWish}{50}
+\newcommand{\rWish}{50}
+\newcommand{\ciWish}{[41, 59]}
+\newcommand{\liftWish}{59}
+\newcommand{\liftfailWish}{9}
+\newcommand{\noliftWish}{41}
+\newcommand{\failWish}{50}
+\newcommand{\otherWish}{0}
+\newcommand{\ptWish}{7, 1, 5, 8, 5, 5, 8, 3, 5, 3}
+\newcommand{\sWishSteps}{70}
+\newcommand{\rWishSteps}{70}
+\newcommand{\ciWishSteps}{[62, 78]}
+\newcommand{\liftWishSteps}{76}
+\newcommand{\liftfailWishSteps}{6}
+\newcommand{\noliftWishSteps}{24}
+\newcommand{\failWishSteps}{30}
+\newcommand{\otherWishSteps}{0}
+\newcommand{\ptWishSteps}{7, 5, 7, 6, 4, 8, 9, 9, 6, 9}
+\newcommand{\sEmpty}{2}
+\newcommand{\rEmpty}{2}
+\newcommand{\ciEmpty}{[0, 5]}
+\newcommand{\liftEmpty}{5}
+\newcommand{\liftfailEmpty}{3}
+\newcommand{\noliftEmpty}{95}
+\newcommand{\failEmpty}{98}
+\newcommand{\otherEmpty}{0}
+\newcommand{\ptEmpty}{2, 0, 0, 0, 0, 0, 0, 0, 0, 0}
+\newcommand{\otherWorded}{0}
+\newcommand{\Nworded}{700}
+\newcommand{\dOrigGrab}{$-$3}
+\newcommand{\pOrigGrab}{1.00}
+\newcommand{\peOrigGrab}{$p=1.00$}
+\newcommand{\discOrigGrab}{10:13}
+\newcommand{\adOrigGrab}{3}
+\newcommand{\dOrigParaA}{+13}
+\newcommand{\pOrigParaA}{0.15}
+\newcommand{\peOrigParaA}{$p=0.15$}
+\newcommand{\discOrigParaA}{22:9}
+\newcommand{\adOrigParaA}{13}
+\newcommand{\dOrigParaB}{+5}
+\newcommand{\pOrigParaB}{1.00}
+\newcommand{\peOrigParaB}{$p=1.00$}
+\newcommand{\discOrigParaB}{13:8}
+\newcommand{\adOrigParaB}{5}
+\newcommand{\dOrigEnd}{+24}
+\newcommand{\pOrigEnd}{$<$0.001}
+\newcommand{\peOrigEnd}{$p<0.001$}
+\newcommand{\discOrigEnd}{31:7}
+\newcommand{\adOrigEnd}{24}
+\newcommand{\dOrigWish}{+27}
+\newcommand{\pOrigWish}{$<$0.001}
+\newcommand{\peOrigWish}{$p<0.001$}
+\newcommand{\discOrigWish}{32:5}
+\newcommand{\adOrigWish}{27}
+\newcommand{\dOrigWishSteps}{+7}
+\newcommand{\pOrigWishSteps}{1.00}
+\newcommand{\peOrigWishSteps}{$p=1.00$}
+\newcommand{\discOrigWishSteps}{19:12}
+\newcommand{\adOrigWishSteps}{7}
+\newcommand{\dWishStepsWish}{+20}
+\newcommand{\pWishStepsWish}{0.013}
+\newcommand{\peWishStepsWish}{$p=0.013$}
+\newcommand{\discWishStepsWish}{30:10}
+\newcommand{\adWishStepsWish}{20}
+\newcommand{\dEndWish}{+3}
+\newcommand{\pEndWish}{1.00}
+\newcommand{\peEndWish}{$p=1.00$}
+\newcommand{\discEndWish}{16:13}
+\newcommand{\adEndWish}{3}
+\newcommand{\dWishEmpty}{+48}
+\newcommand{\pWishEmpty}{$<$0.001}
+\newcommand{\peWishEmpty}{$p<0.001$}
+\newcommand{\discWishEmpty}{48:0}
+\newcommand{\adWishEmpty}{48}
+\newcommand{\facSteps}{+22}
+\newcommand{\facStepsCI}{[+15, +30]}
+\newcommand{\facStepsA}{+24}
+\newcommand{\facStepsB}{+20}
+\newcommand{\facForm}{+5}
+\newcommand{\facFormCI}{[$-$2, +12]}
+\newcommand{\facFormA}{+7}
+\newcommand{\facFormB}{+3}
+\newcommand{\repN}{30}
+\newcommand{\repSame}{30}
+\newcommand{\repOutcome}{30}
+\newcommand{\rerunN}{11}
+\newcommand{\rerunSame}{11}
+\newcommand{\rhoRouge}{0.25}
+\newcommand{\prhoRouge}{0.051}
+\newcommand{\cells}{60}
+\newcommand{\rhoCosLast}{0.51}
+\newcommand{\prhoCosLast}{$<$0.001}
+\newcommand{\rhoCosMid}{0.51}
+\newcommand{\prhoCosMid}{$<$0.001}
+\newcommand{\rhoCosText}{0.34}
+\newcommand{\prhoCosText}{0.008}
+\newcommand{\testrows}{%
+training command vs.\ grab / put & $-$3 & [$-$12, +6] & 10:13 & 1.00 \\
+training command vs.\ place ... onto & +13 & [+4, +22] & 22:9 & 0.15 \\
+training command vs.\ find, then move & +5 & [$-$4, +14] & 13:8 & 1.00 \\
+training command vs.\ goal-only command & +24 & [+14, +34] & 31:7 & $<$0.001 \\
+training command vs.\ goal-only wish & +27 & [+17, +37] & 32:5 & $<$0.001 \\
+training command vs.\ wish + steps & +7 & [$-$2, +17] & 19:12 & 1.00 \\
+wish + steps vs.\ goal-only wish & +20 & [+10, +30] & 30:10 & 0.013 \\
+goal-only command vs.\ goal-only wish & +3 & [$-$7, +13] & 16:13 & 1.00 \\
+goal-only wish vs.\ empty & +48 & [+39, +57] & 48:0 & $<$0.001 \\}

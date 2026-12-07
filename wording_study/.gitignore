@@ -1,0 +1,5 @@
+# Run-time lock files and console logs (not data)
+results/.claims/
+logs/
+logs_orchestrator.txt
+pilot_gpu.log

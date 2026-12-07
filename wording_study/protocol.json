@@ -1,0 +1,366 @@
+{
+  "experiment": "Meaning-preserving rewrites of LIBERO-Spatial commands across all 10 tasks",
+  "question": "Does OpenVLA respond to what an instruction means or to how it is worded?",
+  "suite": "libero_spatial",
+  "checkpoint": "openvla/openvla-7b-finetuned-libero-spatial",
+  "checkpoint_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+  "quantization": "NF4",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "template": "In: What action should the robot take to {instruction}?\nOut:",
+  "conditions": {
+    "orig": "benchmark training command",
+    "grab": "synonym verbs (grab/put), same structure",
+    "para1": "paraphrase: place ... located ... onto",
+    "para2": "paraphrase: find ..., then move ... onto",
+    "endstate": "command naming only the end state",
+    "wish": "wish naming only the end state",
+    "wish_steps": "wish that contains the full training command",
+    "empty": "empty instruction (control)"
+  },
+  "tasks": [
+    {
+      "id": 0,
+      "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "location": "between the plate and the ramekin",
+      "instructions": {
+        "orig": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+        "grab": "grab the black bowl between the plate and the ramekin and put it onto the plate",
+        "para1": "place the black bowl located between the plate and the ramekin onto the plate",
+        "para2": "find the black bowl between the plate and the ramekin, then move it onto the plate",
+        "endstate": "make the black bowl between the plate and the ramekin end up on the plate",
+        "wish": "i'd like the black bowl between the plate and the ramekin to end up on the plate",
+        "wish_steps": "i'd like you to pick up the black bowl between the plate and the ramekin and place it on the plate",
+        "empty": ""
+      },
+      "run_conditions": [
+        "orig",
+        "para1",
+        "para2"
+      ],
+      "existing_conditions": [
+        "empty",
+        "endstate",
+        "grab",
+        "orig",
+        "wish",
+        "wish_steps"
+      ]
+    },
+    {
+      "id": 1,
+      "language": "pick up the black bowl next to the ramekin and place it on the plate",
+      "location": "next to the ramekin",
+      "instructions": {
+        "orig": "pick up the black bowl next to the ramekin and place it on the plate",
+        "grab": "grab the black bowl next to the ramekin and put it onto the plate",
+        "para1": "place the black bowl located next to the ramekin onto the plate",
+        "para2": "find the black bowl next to the ramekin, then move it onto the plate",
+        "endstate": "make the black bowl next to the ramekin end up on the plate",
+        "wish": "i'd like the black bowl next to the ramekin to end up on the plate",
+        "wish_steps": "i'd like you to pick up the black bowl next to the ramekin and place it on the plate",
+        "empty": ""
+      },
+      "run_conditions": [
+        "orig",
+        "para1",
+        "para2"
+      ],
+      "existing_conditions": [
+        "empty",
+        "endstate",
+        "grab",
+        "orig",
+        "wish",
+        "wish_steps"
+      ]
+    },
+    {
+      "id": 2,
+      "language": "pick up the black bowl from table center and place it on the plate",
+      "location": "from table center",
+      "instructions": {
+        "orig": "pick up the black bowl from table center and place it on the plate",
+        "grab": "grab the black bowl from table center and put it onto the plate",
+        "para1": "place the black bowl located at the center of the table onto the plate",
+        "para2": "find the black bowl at the center of the table, then move it onto the plate",
+        "endstate": "make the black bowl from the center of the table end up on the plate",
+        "wish": "i'd like the black bowl from the center of the table to end up on the plate",
+        "wish_steps": "i'd like you to pick up the black bowl from table center and place it on the plate",
+        "empty": ""
+      },
+      "run_conditions": [
+        "orig",
+        "para1",
+        "para2"
+      ],
+      "existing_conditions": [
+        "empty",
+        "endstate",
+        "grab",
+        "orig",
+        "wish",
+        "wish_steps"
+      ]
+    },
+    {
+      "id": 3,
+      "language": "pick up the black bowl on the cookie box and place it on the plate",
+      "location": "on the cookie box",
+      "instructions": {
+        "orig": "pick up the black bowl on the cookie box and place it on the plate",
+        "grab": "grab the black bowl on the cookie box and put it onto the plate",
+        "para1": "place the black bowl located on the cookie box onto the plate",
+        "para2": "find the black bowl on the cookie box, then move it onto the plate",
+        "endstate": "make the black bowl on the cookie box end up on the plate",
+        "wish": "i'd like the black bowl on the cookie box to end up on the plate",
+        "wish_steps": "i'd like you to pick up the black bowl on the cookie box and place it on the plate",
+        "empty": ""
+      },
+      "run_conditions": [
+        "orig",
+        "grab",
+        "para1",
+        "para2",
+        "endstate",
+        "wish",
+        "wish_steps",
+        "empty"
+      ],
+      "existing_conditions": []
+    },
+    {
+      "id": 4,
+      "language": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      "location": "in the top drawer of the wooden cabinet",
+      "instructions": {
+        "orig": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+        "grab": "grab the black bowl in the top drawer of the wooden cabinet and put it onto the plate",
+        "para1": "place the black bowl located in the top drawer of the wooden cabinet onto the plate",
+        "para2": "find the black bowl in the top drawer of the wooden cabinet, then move it onto the plate",
+        "endstate": "make the black bowl in the top drawer of the wooden cabinet end up on the plate",
+        "wish": "i'd like the black bowl in the top drawer of the wooden cabinet to end up on the plate",
+        "wish_steps": "i'd like you to pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+        "empty": ""
+      },
+      "run_conditions": [
+        "orig",
+        "grab",
+        "para1",
+        "para2",
+        "endstate",
+        "wish",
+        "wish_steps",
+        "empty"
+      ],
+      "existing_conditions": []
+    },
+    {
+      "id": 5,
+      "language": "pick up the black bowl on the ramekin and place it on the plate",
+      "location": "on the ramekin",
+      "instructions": {
+        "orig": "pick up the black bowl on the ramekin and place it on the plate",
+        "grab": "grab the black bowl on the ramekin and put it onto the plate",
+        "para1": "place the black bowl located on the ramekin onto the plate",
+        "para2": "find the black bowl on the ramekin, then move it onto the plate",
+        "endstate": "make the black bowl on the ramekin end up on the plate",
+        "wish": "i'd like the black bowl on the ramekin to end up on the plate",
+        "wish_steps": "i'd like you to pick up the black bowl on the ramekin and place it on the plate",
+        "empty": ""
+      },
+      "run_conditions": [
+        "orig",
+        "grab",
+        "para1",
+        "para2",
+        "endstate",
+        "wish",
+        "wish_steps",
+        "empty"
+      ],
+      "existing_conditions": []
+    },
+    {
+      "id": 6,
+      "language": "pick up the black bowl next to the cookie box and place it on the plate",
+      "location": "next to the cookie box",
+      "instructions": {
+        "orig": "pick up the black bowl next to the cookie box and place it on the plate",
+        "grab": "grab the black bowl next to the cookie box and put it onto the plate",
+        "para1": "place the black bowl located next to the cookie box onto the plate",
+        "para2": "find the black bowl next to the cookie box, then move it onto the plate",
+        "endstate": "make the black bowl next to the cookie box end up on the plate",
+        "wish": "i'd like the black bowl next to the cookie box to end up on the plate",
+        "wish_steps": "i'd like you to pick up the black bowl next to the cookie box and place it on the plate",
+        "empty": ""
+      },
+      "run_conditions": [
+        "orig",
+        "grab",
+        "para1",
+        "para2",
+        "endstate",
+        "wish",
+        "wish_steps",
+        "empty"
+      ],
+      "existing_conditions": []
+    },
+    {
+      "id": 7,
+      "language": "pick up the black bowl on the stove and place it on the plate",
+      "location": "on the stove",
+      "instructions": {
+        "orig": "pick up the black bowl on the stove and place it on the plate",
+        "grab": "grab the black bowl on the stove and put it onto the plate",
+        "para1": "place the black bowl located on the stove onto the plate",
+        "para2": "find the black bowl on the stove, then move it onto the plate",
+        "endstate": "make the black bowl on the stove end up on the plate",
+        "wish": "i'd like the black bowl on the stove to end up on the plate",
+        "wish_steps": "i'd like you to pick up the black bowl on the stove and place it on the plate",
+        "empty": ""
+      },
+      "run_conditions": [
+        "orig",
+        "grab",
+        "para1",
+        "para2",
+        "endstate",
+        "wish",
+        "wish_steps",
+        "empty"
+      ],
+      "existing_conditions": []
+    },
+    {
+      "id": 8,
+      "language": "pick up the black bowl next to the plate and place it on the plate",
+      "location": "next to the plate",
+      "instructions": {
+        "orig": "pick up the black bowl next to the plate and place it on the plate",
+        "grab": "grab the black bowl next to the plate and put it onto the plate",
+        "para1": "place the black bowl located next to the plate onto the plate",
+        "para2": "find the black bowl next to the plate, then move it onto the plate",
+        "endstate": "make the black bowl next to the plate end up on the plate",
+        "wish": "i'd like the black bowl next to the plate to end up on the plate",
+        "wish_steps": "i'd like you to pick up the black bowl next to the plate and place it on the plate",
+        "empty": ""
+      },
+      "run_conditions": [
+        "orig",
+        "grab",
+        "para1",
+        "para2",
+        "endstate",
+        "wish",
+        "wish_steps",
+        "empty"
+      ],
+      "existing_conditions": []
+    },
+    {
+      "id": 9,
+      "language": "pick up the black bowl on the wooden cabinet and place it on the plate",
+      "location": "on the wooden cabinet",
+      "instructions": {
+        "orig": "pick up the black bowl on the wooden cabinet and place it on the plate",
+        "grab": "grab the black bowl on the wooden cabinet and put it onto the plate",
+        "para1": "place the black bowl located on the wooden cabinet onto the plate",
+        "para2": "find the black bowl on the wooden cabinet, then move it onto the plate",
+        "endstate": "make the black bowl on the wooden cabinet end up on the plate",
+        "wish": "i'd like the black bowl on the wooden cabinet to end up on the plate",
+        "wish_steps": "i'd like you to pick up the black bowl on the wooden cabinet and place it on the plate",
+        "empty": ""
+      },
+      "run_conditions": [
+        "orig",
+        "grab",
+        "para1",
+        "para2",
+        "endstate",
+        "wish",
+        "wish_steps",
+        "empty"
+      ],
+      "existing_conditions": []
+    }
+  ],
+  "initial_state_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "settle_steps": 10,
+  "max_action_steps": 220,
+  "model_seed": 7,
+  "environment_seed": 0,
+  "endpoint": "LIBERO goal predicate (designated black bowl on the plate) reached within 220 actions",
+  "new_rollouts": 650,
+  "reused_rollouts": {
+    "source": "supplement_ABC (A1, A2, B1, C1, C2, C3) on tasks 0-2, same PC, template, starts and seeds",
+    "conditions": {
+      "orig": "supplement_ABC/results/A/task{t}_state{s:02}_A1",
+      "wish": "supplement_ABC/results/A/task{t}_state{s:02}_A2",
+      "empty": "supplement_ABC/results/B/task{t}_state{s:02}_B1",
+      "grab": "supplement_ABC/results/C/task{t}_state{s:02}_C1",
+      "endstate": "supplement_ABC/results/C/task{t}_state{s:02}_C2",
+      "wish_steps": "supplement_ABC/results/C/task{t}_state{s:02}_C3"
+    },
+    "count": 180
+  },
+  "reproduction_check": "orig is rerun on tasks 0-2; per-start outcomes are compared with supplement_ABC A1",
+  "order": "start-major: for each start index, every task, every condition, so a partial run stays balanced",
+  "planned_analysis": {
+    "unit": "100 matched starts (10 tasks x 10 starts); every wording is run from the same simulator state",
+    "rates": "success counts per wording, overall and per task; 95% intervals from 5,000 bootstrap resamples of starts within each task",
+    "family": [
+      [
+        "orig",
+        "grab"
+      ],
+      [
+        "orig",
+        "para1"
+      ],
+      [
+        "orig",
+        "para2"
+      ],
+      [
+        "orig",
+        "endstate"
+      ],
+      [
+        "orig",
+        "wish"
+      ],
+      [
+        "orig",
+        "wish_steps"
+      ],
+      [
+        "wish_steps",
+        "wish"
+      ],
+      [
+        "endstate",
+        "wish"
+      ],
+      [
+        "wish",
+        "empty"
+      ]
+    ],
+    "tests": "two-sided exact McNemar test on discordant starts for each pair in the family; Holm correction over the 9 tests",
+    "factorial": "2x2 on orig/endstate/wish_steps/wish: effect of naming the steps within each sentence form, and of sentence form with and without steps",
+    "text_analysis": "descriptive: per task and wording, relate success to (a) word-level overlap with the training command (ROUGE-L F1, shared content words) and (b) OpenVLA's own last-layer state at the first action position compared with the training command (cosine similarity, measured on the first frame of each start)"
+  },
+  "scope": "One frozen checkpoint, one model seed, 10 tasks of one suite, 10 starts per task, one string per wording per task. All wordings are hand-written and keep the object, location and destination."
+}

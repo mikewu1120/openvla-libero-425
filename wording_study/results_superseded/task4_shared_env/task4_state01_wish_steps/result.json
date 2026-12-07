@@ -1,0 +1,51 @@
+{
+  "run_id": "task4_state01_wish_steps",
+  "task_id": 4,
+  "task_language": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+  "initial_state_index": 1,
+  "condition": "wish_steps",
+  "instruction": "i'd like you to pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+  "prompt": "In: What action should the robot take to i'd like you to pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate?\nOut:",
+  "protocol_sha256": "4e0da1c6900c8b800fc8476380a0bc53043dfd72aa6120227bb1af08a2ae1285",
+  "evaluator_sha256": "4c619e981d30e7dfa04201cecbc31f72d848343a294c59df700e9550aa55e5b0",
+  "policy_code_sha256": "86d439f992c9e4532033305dacba2abeb2ed5d76feffec4ba5912b2a819a185b",
+  "base_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+  "model": "base",
+  "suite": "libero_spatial",
+  "model_seed": 7,
+  "environment_seed": 0,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "worker_id": "41af5151485f4c7d80a3f92c396b21cc",
+  "versions": {
+    "torch": "2.7.1+cu128",
+    "transformers": "4.40.1",
+    "bitsandbytes": "0.48.2",
+    "robosuite": "1.4.1",
+    "mujoco": "3.1.6"
+  },
+  "status": "complete",
+  "success": false,
+  "steps": 220,
+  "initial_image_sha256": "697af9e1503388d4a57192b2404884ac3d59d4551960fced05c6459ad2139d2f",
+  "initial_sim_state_sha256": "d084396352e72f8d42afbd05de9fc6e465b6fb025d894d09770b550ce5c86991",
+  "start_matches_earlier_studies": null,
+  "goal": [
+    "on",
+    "akita_black_bowl_1",
+    "plate_1"
+  ],
+  "target_max_lift_cm": 6.752109982244292e-09,
+  "other_bowl_max_lift_cm": 1.807443084089755e-11,
+  "other_bowl_on_plate": false,
+  "first_action": [
+    0.41280835173761143,
+    -0.08579831380470127,
+    0.17328781310249775,
+    -0.018989495582440327,
+    0.03915125815307391,
+    0.00012604848426930881,
+    -1.0
+  ],
+  "peak_torch_allocated_gib": 4.736248016357422,
+  "wall_seconds": 76.82
+}
